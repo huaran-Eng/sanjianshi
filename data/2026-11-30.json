@@ -1,0 +1,524 @@
+{
+ "date": "2026-11-30",
+ "date_cn": "11 月 30 日",
+ "weekday": "周一",
+ "issue_no": 36,
+ "one_liner": "阿里扩大北美AI人才招聘，Qwen团队今年新增数百人",
+ "lede": "扫描 288 条，从 26/26 个可用来源里留下 16 条：国际局势 5 条 · AI 发展 7 条 · 不为人知的知识 2 条。",
+ "cover_image": "assets/img/c2883ff012a23137.jpg",
+ "headline": [
+  {
+   "id": "c2883ff012a23137",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人",
+   "link": "https://www.tmtpost.com/8220872.html",
+   "published": "2026-11-29T12:09:19+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/2r4t3hrn3.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/c2883ff012a23137.jpg",
+   "summary": "阿里巴巴Qwen团队计划今年全球新增数百人，北美岗位覆盖模型研究、训练与推理、多模态、智能体及数据等方向，地点集中在西雅图、森尼韦尔一带。11月16日发布的Qwen4-Max总参数2.4T、激活参数71B，完成单个任务的平均费用较上一代降低58%。Qwen系列在Hugging Face上的累计下载量接近10亿次，衍生模型超过11万个。",
+   "why": "涉及国内公司直接在北美以数百人规模招募AI研究者，以及配套的扁平化组织安排和Qwen4-Max的架构与成本数据，适合关注AI发展的读者。",
+   "tags": [
+    "AI人才",
+    "Qwen",
+    "开源模型"
+   ],
+   "summary_mode": "llm",
+   "type": "tech",
+   "region": "cn",
+   "topic": "阿里扩大北美AI顶尖人才招聘，Qwen团队今年新增数百人",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "a78b97887ddcae23",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "泽连斯基：乌方愿沿当前战线停火并与俄方谈判",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739710.shtml",
+   "published": "2026-11-29T19:10:53+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "乌克兰总统泽连斯基11月29日接受采访时表示，乌方愿意沿军事接触线停火，并转向与俄罗斯进行外交谈判。他说，由于俄方拒绝从乌克兰领土撤军，乌方提议双方在现有阵地停止军事行动，通过外交途径解决冲突。泽连斯基称，沿军事接触线停火对乌方而言是\"非常大的妥协\"，并表示希望美国总统特朗普继续寻求结束俄乌冲突。",
+   "why": "俄乌冲突出现停火与谈判表述，属于国际局势的重要动向。",
+   "tags": [
+    "俄乌冲突",
+    "国际局势",
+    "停火谈判"
+   ],
+   "summary_mode": "llm",
+   "type": "world",
+   "region": "us",
+   "topic": "泽连斯基：乌方愿沿当前战线停火并与俄方谈判",
+   "type_label": "国际关系",
+   "region_label": "美国"
+  },
+  {
+   "id": "33711637d6d41c25",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流程",
+   "link": "https://www.leiphone.com/category/industrynews/mFpSlgs8pnwUk320.html",
+   "published": "2026-11-28T10:40:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261128/6b0a3d6671568.jpeg?imageView2/2/w/740",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/33711637d6d41c25.jpg",
+   "summary": "11月27日，共绩科技在深圳第28届中国国际高新技术成果交易会和北京2026东升全球创业者峰会上双城联动，发布升级后的共绩算力云平台。平台新增开发机、Job 批处理、分布式训练三类产品，并与弹性部署、Token 服务及裸金属产品协同，覆盖开发调试、数据处理、模型训练、推理部署等环节。原文称，按其预估测算，使用该平台有望使人工操作时间减少40%-60%，跨平台操作步骤减少约50%以上。",
+   "why": "这与读者关注的 AI 发展相关；不过，这是厂商发布的内容，效率数字是原文所述的预估测算结果。",
+   "tags": [
+    "AI算力",
+    "模型训练",
+    "产品发布"
+   ],
+   "summary_mode": "llm",
+   "type": "tech",
+   "region": "cn",
+   "topic": "双城联动首发｜共绩算力云平台，一站式跑通 AI 训推全流",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "54688e11ad4fa83e",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "AI破解黎曼猜想后，提问成了人类最后的堡垒",
+   "link": "https://www.tmtpost.com/8221788.html",
+   "published": "2026-11-29T12:13:09+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/wx/2026/11/20261129120640542615.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/54688e11ad4fa83e.jpg",
+   "summary": "文 | 字母AI 随着AI的发展，AI如井喷一样破解各类震古烁今的难题。从9月纳维-斯托克斯方程被破解开始，到10月OpenAI一口气公开722份数学手稿，再到11月的广义黎曼猜想被证实，以及Anthropic和OpenAI各自发布的VP≠VNP证明。证明正在变得廉价的同时，另一样事物却开始变得稀缺，那便是提出一个好问题。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "product",
+   "region": "us",
+   "topic": "AI破解黎曼猜想后，提问成了人类最后的堡垒",
+   "type_label": "产品发布",
+   "region_label": "美国"
+  },
+  {
+   "id": "7783d1e8e78388aa",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "美方被曝正施压以色列落实加沙停火协议",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739466.shtml",
+   "published": "2026-11-29T00:28:16+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "以色列方面28日消息称，美国主导的“和平委员会”加沙高级代表姆拉德诺夫致信以色列看守政府总理内塔尼亚胡，要求其履行“20点计划”及2025年10月签署的停火协议条款，并称执行进度严重滞后。库什纳警告，如果以色列继续阻挠该计划实施，将面临沦为“全球弃儿”的风险。以色列安全内阁将于29日开会，审议允许部署内部安全部队、建造安置国际维稳部队士兵设施等措施。",
+   "why": "涉及加沙停火协议的执行与美以之间的施压，属于国际局势动态。",
+   "tags": [
+    "加沙停火",
+    "美以关系",
+    "国际局势"
+   ],
+   "summary_mode": "llm",
+   "type": "world",
+   "region": "me",
+   "topic": "美方被曝正施压以色列落实加沙停火协议",
+   "type_label": "国际关系",
+   "region_label": "中东"
+  },
+  {
+   "id": "0c0ccfbbb9f10255",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "在混动和纯电渐成主流的今天，长城为什么还在做 HEV？丨广州车展",
+   "link": "https://www.ifanr.com/1696066?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-11-28T22:49:04+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/11/ifanr-1795877258178-1.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "img": "assets/img/0c0ccfbbb9f10255.jpg",
+   "summary": "11 月 27 日，长城汽车在广州车展发布第五代 HEV 混动技术，以及 H6L HEV、大狗 PLUS HEV、猛龙 HEV 三款车型，限时优惠换新价分别为 10.59 万至 11.99 万元、12.18 万至 13.18 万元、14.19 万至 15.19 万元。该技术分 Hi2 两驱和 Hi4 四驱两条路线，采用最高热效率 41.5% 的 1.5T 混动专用发动机，并引入智能解耦技术以减少高速巡航时电机被动旋转带来的损耗。三款车型按城市家庭 SUV、轻越野家庭 SUV 和四驱方盒子三个细分市场划分。",
+   "why": "展示国内车企在插混与纯电主流之外仍推进不插电混动路线的技术方案，可供关注汽车电动化路径的读者了解。",
+   "tags": [
+    "汽车",
+    "混动技术",
+    "广州车展"
+   ],
+   "summary_mode": "llm",
+   "type": "product",
+   "region": "cn",
+   "topic": "在混动和纯电渐成主流的今天，长城为什么还在做 HEV？丨",
+   "type_label": "产品发布",
+   "region_label": "中国"
+  },
+  {
+   "id": "bfb50b87c0d38c4b",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "全球半导体TOP10，Q3纷争开始",
+   "link": "https://www.tmtpost.com/8221756.html",
+   "published": "2026-11-29T12:10:29+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/11/29/c89a6d8cfdf4e2873779114af3cccc20_1795921816.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/bfb50b87c0d38c4b.jpg",
+   "summary": "2026年Q3全球半导体市值前十为英伟达、台积电、博通、三星、AMD、美光、SK海力士、ASML、长鑫和英特尔。英伟达Q3营收1158亿美元，同比增长103%，首次单季破千亿美元；三星半导体部门营业利润106.5万亿韩元，涵盖手机、电视和家电的DX部门营业亏损0.8万亿韩元。高盛研报认为，2028年传统DRAM和NAND价格可能双双下跌约20%。",
+   "why": "这条报道涉及AI芯片与存储周期的供需和价格判断，属于读者关注的AI发展与国际产业局势。",
+   "tags": [
+    "半导体",
+    "AI芯片",
+    "存储周期"
+   ],
+   "summary_mode": "llm",
+   "type": "business",
+   "region": "us",
+   "topic": "全球半导体TOP10，Q3纷争开始",
+   "type_label": "商业资本",
+   "region_label": "美国"
+  },
+  {
+   "id": "e353946dddf050fc",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "西班牙人民党宣布赢得议会选举 桑切斯回应",
+   "link": "https://www.chinanews.com.cn/gj/2026/11-30/10739802.shtml",
+   "published": "2026-11-30T06:43:53+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "当地时间11月29日晚，西班牙人民党在社交媒体上宣布将赢得本次议会选举，该党领导人费霍有望成为下一任首相。西班牙内政部公布的数据显示，在已统计约80%选票的情况下，人民党获133席，工人社会党117席，极右翼呼声党51席；人民党维持众议院第一大党地位，但没有获得单独组建政府所需的绝对多数席位。据BBC援引西班牙媒体报道，西班牙首相桑切斯已致电费霍表示祝贺并承认败选，预计很快将向支持者发表讲话。",
+   "why": "属于国际局势类信息，呈现西班牙选举结果与组阁所需席位不足的情况。",
+   "tags": [
+    "国际局势",
+    "西班牙",
+    "议会选举"
+   ],
+   "summary_mode": "llm",
+   "type": "world",
+   "region": "eu",
+   "topic": "西班牙人民党宣布赢得议会选举 桑切斯回应",
+   "type_label": "国际关系",
+   "region_label": "欧洲"
+  }
+ ],
+ "quick": [
+  {
+   "title": "ArcZip：更关心「下一步」的解压工具",
+   "title_cn": "",
+   "link": "https://sspai.com/post/119133",
+   "source_name": "少数派",
+   "source_kind": "社区",
+   "id": "2b2340eb8c0666cb",
+   "type": "other",
+   "type_label": "其他",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "Turnout reaches levels rarely seen in 50 years.",
+   "title_cn": "投票率达到50年来罕见水平",
+   "link": "https://www.nytimes.com/live/2026/11/29/world/spain-election-results/spain-election-voter-turnout",
+   "source_name": "NYT World",
+   "source_kind": "市场化媒体",
+   "id": "a982e57c7df758c6",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "【子午播报】2026年11月28日",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/11/1143275",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "3e815f2f5f2d8fd9",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "24.98 万元起，2027 款坦克 400 上市，硬派越野车也开始卷 AI 了丨广州车展",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1696077?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "1a94f78899b12580",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "世界首富摧残最贫困儿童？马斯克怒怼《纽约时报》",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15387562.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "c2dc65487f153c3f",
+   "type": "other",
+   "type_label": "其他",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "前沿 AI 实验室可能找到了 RSA 的弱点",
+   "title_cn": "",
+   "link": "https://www.solidot.org/story?sid=86019",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "id": "7174c22fca627feb",
+   "type": "research",
+   "type_label": "研究进展",
+   "region": "us",
+   "region_label": "美国"
+  }
+ ],
+ "challenge": {
+  "question": "两家报道的事实范围有何不同",
+  "a": "A只报道7名法国籍成员因加入“伊斯兰国”被判终身监禁，来源为央视新闻客户端。",
+  "b": "B在同一判决外补充：另2名法国籍成员获刑15年，已有35名法国籍人员获刑，均系从叙利亚转移至伊拉克。",
+  "diff": "B补充A未提的15年刑期、35人获刑及人员来源",
+  "mode": "llm",
+  "pair": [
+   {
+    "id": "8894e298a3a1958e",
+    "source_id": "chinanews_world",
+    "source_name": "中国新闻网·国际",
+    "source_kind": "通讯社",
+    "title": "伊拉克判处7名法国籍“伊斯兰国”成员终身监禁",
+    "link": "https://www.chinanews.com.cn/gj/2026/11-29/10739779.shtml",
+    "published": "2026-11-29T22:59:05+08:00",
+    "image_url": null,
+    "type": "policy",
+    "region": "eu",
+    "topic": "伊拉克判处7名法国籍“伊斯兰国”成员终身监禁",
+    "type_label": "政策监管",
+    "region_label": "欧洲"
+   },
+   {
+    "id": "6791a64477ea261f",
+    "source_id": "jiemian",
+    "source_name": "界面新闻",
+    "source_kind": "市场化媒体",
+    "title": "伊拉克判处7名法国籍“伊斯兰国”成员终身监禁",
+    "link": "https://www.jiemian.com/article/15387443.html",
+    "published": "2026-11-29T20:37:28+08:00",
+    "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+    "type": "other",
+    "region": "eu",
+    "topic": "伊拉克判处7名法国籍“伊斯兰国”成员终身监禁",
+    "type_label": "其他",
+    "region_label": "欧洲"
+   }
+  ],
+  "kind": "同一事件"
+ },
+ "counts": {
+  "ai": 7,
+  "world": 5,
+  "know": 2,
+  "other": 2
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 288 条原始条目，26/26 个来源可用。按方向：国际局势 5 条、AI 发展 7 条、不为人知的知识 2 条。按事件类型：国际关系 4 条、产品发布 3 条、技术进展 3 条等。按地区：美国 5 条、中国 4 条、欧洲 3 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 7
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 5
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 2
+   }
+  ],
+  "types": [
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 4
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 3
+   },
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 3
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 3
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 1
+   },
+   {
+    "key": "business",
+    "label": "商业资本",
+    "n": 1
+   },
+   {
+    "key": "research",
+    "label": "研究进展",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 5
+   },
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 4
+   },
+   {
+    "key": "eu",
+    "label": "欧洲",
+    "n": 3
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 3
+   },
+   {
+    "key": "me",
+    "label": "中东",
+    "n": 1
+   }
+  ],
+  "confirmed": [
+   {
+    "title": "伊拉克判处7名法国籍“伊斯兰国”成员终身监禁",
+    "n": 2
+   }
+  ],
+  "confirmed_n": 1,
+  "source_kinds": [
+   {
+    "kind": "市场化媒体",
+    "n": 6
+   },
+   {
+    "kind": "通讯社",
+    "n": 4
+   },
+   {
+    "kind": "垂直媒体",
+    "n": 4
+   },
+   {
+    "kind": "社区",
+    "n": 1
+   },
+   {
+    "kind": "公共媒体",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 288,
+  "selected": 16,
+  "raw": 2974,
+  "clusters": 272,
+  "dedup": 283,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash ×13",
+  "llm_calls": 13,
+  "cost": 0.0464,
+  "generated_at": "2026-11-30 06:59",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-11-29",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-11-28",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-11-27",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-11-26",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-11-25",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-11-24",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-11-23",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-11-22",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-11-21",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-11-20",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-11-19",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-11-18",
+   "weekday": "周三"
+  }
+ ]
+}
