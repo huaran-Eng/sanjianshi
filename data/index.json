@@ -1,6 +1,38 @@
 {
- "updated": "2026-11-29 22:59",
+ "updated": "2026-12-01 07:32",
  "issues": [
+  {
+   "date": "2026-12-01",
+   "weekday": "周二",
+   "issue_no": 37,
+   "one_liner": "OpenAI、谷歌、英伟达分别就“AI造AI”表态，引发关注。",
+   "selected": 16,
+   "sources_ok": 26,
+   "groups": {
+    "ai": 7,
+    "world": 4,
+    "know": 3,
+    "other": 2
+   },
+   "types": {
+    "policy": 5,
+    "product": 4,
+    "world": 2,
+    "research": 1,
+    "security": 1,
+    "society": 1,
+    "industry": 1,
+    "tech": 1
+   },
+   "regions": {
+    "us": 6,
+    "cn": 5,
+    "me": 2,
+    "global": 2,
+    "asia": 1
+   },
+   "head": "AI 安全与模型进展为本期主线：DeepMind 称递归式自我改进推动 Gemini 4 系列连发，Anthropic 将预训练推迟至少六周"
+  },
   {
    "date": "2026-11-30",
    "weekday": "周一",
@@ -1094,25 +1126,25 @@
   }
  ],
  "aggregate": {
-  "issues": 36,
-  "items": 576,
+  "issues": 37,
+  "items": 592,
   "first": "2026-10-26",
-  "last": "2026-11-30",
+  "last": "2026-12-01",
   "types": [
    {
     "key": "world",
     "label": "国际关系",
-    "n": 145
+    "n": 147
    },
    {
     "key": "product",
     "label": "产品发布",
-    "n": 101
+    "n": 105
    },
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 69
+    "n": 70
    },
    {
     "key": "business",
@@ -1127,49 +1159,49 @@
    {
     "key": "research",
     "label": "研究进展",
-    "n": 44
+    "n": 45
    },
    {
     "key": "industry",
     "label": "行业观察",
-    "n": 41
+    "n": 42
    },
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 27
+    "n": 32
    },
    {
     "key": "society",
     "label": "社会民生",
-    "n": 21
+    "n": 22
    },
    {
     "key": "security",
     "label": "安全事件",
-    "n": 17
+    "n": 18
    }
   ],
   "regions": [
    {
     "key": "cn",
     "label": "中国",
-    "n": 161
+    "n": 166
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 143
+    "n": 149
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 138
+    "n": 140
    },
    {
     "key": "me",
     "label": "中东",
-    "n": 64
+    "n": 66
    },
    {
     "key": "eu",
@@ -1179,7 +1211,7 @@
    {
     "key": "asia",
     "label": "亚太",
-    "n": 22
+    "n": 23
    }
   ]
  }

@@ -1,0 +1,534 @@
+{
+ "date": "2026-12-01",
+ "date_cn": "12 月 1 日",
+ "weekday": "周二",
+ "issue_no": 37,
+ "one_liner": "OpenAI、谷歌、英伟达分别就“AI造AI”表态，引发关注。",
+ "lede": "扫描 347 条，从 26/26 个可用来源里留下 16 条：国际局势 4 条 · AI 发展 7 条 · 不为人知的知识 3 条。",
+ "cover_image": "assets/img/4c0893e9b7df4b8e.jpg",
+ "headline": [
+  {
+   "id": "4c0893e9b7df4b8e",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "OpenAI警示、谷歌确认、英伟达表态：“AI造AI”这次是真的",
+   "link": "https://www.tmtpost.com/8223854.html",
+   "published": "2026-12-01T10:30:23+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/838a6fac0f29d353539f8232a7599aa6_1796092227.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/4c0893e9b7df4b8e.jpg",
+   "summary": "谷歌DeepMind负责人卡武克丘奥卢11月29日接受采访时表示，近期模型能力的跃升和发布节奏的加快，主要得益于递归式自我改进技术的进展。2026年9月30日至11月18日，DeepMind连发四款Gemini 4系列模型。DeepMind在10月随Argon发布的安全报告中称，由AI写出七成五以上代码的代码变更占比，从4月的44.3%升到9月的91.3%。",
+   "why": "属于读者关注的AI发展方向：这篇文章转述了谷歌、OpenAI、英伟达三家对“AI参与改进AI”的判断以及相关披露数据。",
+   "tags": [
+    "AI",
+    "谷歌DeepMind",
+    "递归自我改进"
+   ],
+   "summary_mode": "llm",
+   "type": "tech",
+   "region": "us",
+   "topic": "DeepMind称递归自我改进见效",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "754771cb190d16d0",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "48小时，150 个复杂具身任务，自变量举办的黑客松更像是一场开发者大会",
+   "link": "https://www.ifanr.com/1696839?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-01T11:10:14+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ZB-T.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/754771cb190d16d0.jpg",
+   "summary": "自变量机器人在深圳举办具亮计划·全球具身智能黑客松，30支队伍在48小时内提交了近150个机器人操作任务，涵盖叠衣服、煮饺子、货架补货等场景。比赛为参赛者提供机器人硬件和WALL-OSS-1.0具身智能基础模型API，参赛者需要学习的是如何调用一个已具备一定通用能力的机器人，这与过去训练机器人的方式不同。自变量联合创始人、CTO王昊称，相比过去针对具体任务进行数据采集和模型训练的方式，选手能节省100倍的时间、100倍算力，任务完成度还更高。",
+   "why": "这条讲具身智能开发范式的变化（从训练模型转向调用模型、Agent+具身模型分工），涉及AI发展，适合关注AI技术走向的读者。",
+   "tags": [
+    "具身智能",
+    "AI开发范式",
+    "机器人"
+   ],
+   "summary_mode": "llm",
+   "type": "industry",
+   "region": "cn",
+   "topic": "自变量办具身智能黑客松",
+   "type_label": "行业观察",
+   "region_label": "中国"
+  },
+  {
+   "id": "a3435e0935d0b82a",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "姚顺雨带队近一年，腾讯混元追上来了吗？我们实测了Hy4",
+   "link": "https://www.leiphone.com/category/yanxishe/NdUwajJCKIlUG9Bg.html",
+   "published": "2026-12-01T10:41:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261201/6b0e33a62e188.png?imageMogr2/quality/90",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/a3435e0935d0b82a.jpg",
+   "summary": "姚顺雨带队近一年，腾讯混元追上来了吗？我们实测了Hy4 | 雷峰网 您正在使用IE低版浏览器，为了您的雷峰网账号安全和更好的产品体验，强烈建议使用更快更安全的浏览器 此为临时链接，仅用于文章预览，将在 时失效 人工智能开发者 正文 发私信给 李娜 发送 0 姚顺雨带队近一年，腾讯混元追上来了吗？我们实测了Hy4 本文作者： 李娜 2026-12-01 10:41 导语：Hy4 在同一道 3D 发动机任务中，比 Kimi K3.1 Pro",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "product",
+   "region": "cn",
+   "topic": "腾讯混元Hy4实测",
+   "type_label": "产品发布",
+   "region_label": "中国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "acdd21d8d76de02b",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "阿莫迪、奥特曼同时发长文：RSI太危险，Anthropic主动暂停6周训练",
+   "link": "https://www.tmtpost.com/8223909.html",
+   "published": "2026-12-01T12:17:30+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/r24qtgreshtg3.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/acdd21d8d76de02b.jpg",
+   "summary": "Anthropic下一代模型预训练原定11月启动，现推迟到明年1月，至少延后六周；阿莫迪称这是公司主动抬高安全标准，若1月对安全进展仍不满意还会继续推迟。OpenAI官网同期发布署名奥特曼、布罗克曼的文章，主张超级智能相对人类的聪明程度应设上限，模型能力每越过一道门槛都要先证明保障措施已就位。两家方案在限制对象、由谁执行、具体数字三处不同：阿莫迪主张立法由政府机构执行并给出14天、60至90天等期限，OpenAI讲开发者共同建立标准，未说明困惑度低于多少时应暂停。",
+   "why": "涉及AI前沿公司主动放缓训练与监管思路分歧，契合同一位读者对AI发展的关注。",
+   "tags": [
+    "AI监管",
+    "Anthropic",
+    "OpenAI"
+   ],
+   "summary_mode": "llm",
+   "type": "policy",
+   "region": "us",
+   "topic": "Anthropic推迟预训练六周",
+   "type_label": "政策监管",
+   "region_label": "美国"
+  },
+  {
+   "id": "c6f9fe24974eede8",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "警惕日本数智化“洗白”新套路",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740446.shtml",
+   "published": "2026-12-01T10:20:25+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "有文章指出，用日文在国际主流大模型中查询二战史实，得到的答案可能已被人为篡改，例如七七事变被称作「日中军事冲突」，南京大屠杀被淡化为「南京陷落」。文章称，日本右翼势力持续向大模型投喂歪曲的历史语料，并形成了民间以奖励机制批量生产涉华负面内容、官方在构建基准语料库时未系统纳入核心侵略史料的官民联动链条。文章还认为，这将造成日本年轻一代历史认知错位，并冲击地区和解基础与全球正确二战史观。",
+   "why": "涉及日本右翼借助人工智能篡改历史叙事的具体做法，与该读者关注的国际局势和 AI 发展两条线都直接相关。",
+   "tags": [
+    "日本",
+    "大模型",
+    "历史叙事"
+   ],
+   "summary_mode": "llm",
+   "type": "society",
+   "region": "asia",
+   "topic": "警惕日本篡改大模型史实语料",
+   "type_label": "社会民生",
+   "region_label": "亚太"
+  },
+  {
+   "id": "fb8a45328a5f1b1d",
+   "source_id": "sspai",
+   "source_name": "少数派",
+   "source_kind": "社区",
+   "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+   "link": "https://sspai.com/post/119669",
+   "published": "2026-11-30T14:57:52+08:00",
+   "image_url": "https://rssfile.sspai.com/2026/11/27/9453a12eca6d44b187efbe71305cc665.png?imageMogr2/auto-orient/format/webp/ignore-error/1",
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "img": "assets/img/fb8a45328a5f1b1d.jpg",
+   "summary": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+   "why": "属于你关注的「不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "product",
+   "region": "global",
+   "topic": "AI卡片工作台整理旧笔记",
+   "type_label": "产品发布",
+   "region_label": "全球"
+  },
+  {
+   "id": "6528ba8c69082d0c",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "21 人，8 张 Crypto 熟面孔，Anthropic 工程师揭开了怎样一份名单？",
+   "link": "https://www.tmtpost.com/8223159.html",
+   "published": "2026-12-01T10:21:34+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/r24qtgreshtg3.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/6528ba8c69082d0c.jpg",
+   "summary": "Anthropic 软件工程师 Steve Weis 于 11 月 29 日在 X 上分享密码学事件审查小组 CIRG 的网站，随后澄清该小组是独立组织，并非 Anthropic 旗下。CIRG 网站列出 21 位成员，分别来自斯坦福大学、麻省理工学院、约翰斯·霍普金斯大学、IBM Research 等机构，网站称「即将发布的声明」尚未发布。官网介绍称，CIRG 希望评估密码分析研究的进展，并就破解结果的披露、与受影响者的沟通以及密码系统的应对准备提供建议。",
+   "why": "读者关注 AI 发展，而这条介绍的机构正是要评估 AI 时代的密码分析进展与披露机制；名单中还有多位 Zcash、StarkWare 相关研究者。",
+   "tags": [
+    "AI 与密码学",
+    "CIRG",
+    "Zcash"
+   ],
+   "summary_mode": "llm",
+   "type": "security",
+   "region": "us",
+   "topic": "CIRG密码学审查小组名单",
+   "type_label": "安全事件",
+   "region_label": "美国"
+  },
+  {
+   "id": "05fc654fabd50de5",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "美国对进口自中国的胆碱盐作出反补贴初裁",
+   "link": "https://www.jiemian.com/article/15395272.html",
+   "published": "2026-12-01T15:07:01+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "美国商务部于2026年11月24日发布公告，对进口自中国的胆碱盐作出反补贴初裁。初裁对山东丰银饲料科技有限公司定的补贴税率为86.40%，对郑州龙骨贸易有限公司定的补贴税率为146.68%，对上海霖赛贸易有限公司等四家企业定的补贴税率均为184.39%，对中国其他企业定的补贴税率为142.27%。2026年7月15日，美国商务部宣布对进口自中国的胆碱盐发起反倾销和反补贴调查。",
+   "why": "涉及中美贸易救济措施的最新进展，属于国际经贸局势相关内容。",
+   "tags": [
+    "中美贸易",
+    "反补贴",
+    "化工"
+   ],
+   "summary_mode": "llm",
+   "type": "policy",
+   "region": "us",
+   "topic": "美对华胆碱盐反补贴初裁",
+   "type_label": "政策监管",
+   "region_label": "美国"
+  }
+ ],
+ "quick": [
+  {
+   "title": "上海：扩大绿色建材应用覆盖面",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15395314.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "3744a4141af21e91",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "百度开源文心Unlimited SVG，像人一样画出原始图像，0.5B 本地一键跑",
+   "title_cn": "",
+   "link": "https://www.leiphone.com/category/industrynews/gu8oO7GkK7kxTTHG.html",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "id": "18f8c3f0b1138514",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "特朗普认为以色列组建新政府前不应打击伊朗",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-01/10740355.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "4b03293d62809948",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "me",
+   "region_label": "中东"
+  },
+  {
+   "title": "ArcZip：更关心「下一步」的解压工具",
+   "title_cn": "",
+   "link": "https://sspai.com/post/119133",
+   "source_name": "少数派",
+   "source_kind": "社区",
+   "id": "2b2340eb8c0666cb",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "FAST 最佳论文得主、微软亚研刘璟，将入职犹他大学，正招募 PhD 和 RA",
+   "title_cn": "",
+   "link": "https://www.leiphone.com/category/academic/rmJZq02GgM9YQiAS.html",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "id": "365ce86ed131327b",
+   "type": "research",
+   "type_label": "研究进展",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "以色列空袭加沙诊所致两名无国界医生组织工作人员死亡 联合国予以谴责",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/11/1143278",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "d8c3f497412646c9",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "me",
+   "region_label": "中东"
+  }
+ ],
+ "challenge": {
+  "question": "两家报道内容是否有分歧",
+  "a": "主张 AI 应最大化人类赋能，让人掌控未来，并对超级智能设限",
+  "b": "同上，文字与 A 完全一致，同样主张人类掌控未来并设限",
+  "diff": "两段原文文字完全相同，分歧点原文未说明",
+  "mode": "llm",
+  "pair": [
+   {
+    "id": "75d0c2765887d327",
+    "source_id": "hn_front",
+    "source_name": "Hacker News 首页",
+    "source_kind": "社区",
+    "title": "People must remain in control of the future",
+    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+    "published": "2026-12-01T02:49:06+08:00",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+    "type": "policy",
+    "region": "us",
+    "topic": "OpenAI提AI安全标准主张",
+    "type_label": "政策监管",
+    "region_label": "美国"
+   },
+   {
+    "id": "a6c41d53aeab979e",
+    "source_id": "openai_blog",
+    "source_name": "OpenAI 官方博客",
+    "source_kind": "厂商官方",
+    "title": "People must remain in control of the future",
+    "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "published": "2026-11-30T08:00:00+08:00",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+    "type": "policy",
+    "region": "us",
+    "topic": "OpenAI倡议人类掌控AI未来",
+    "type_label": "政策监管",
+    "region_label": "美国"
+   }
+  ],
+  "kind": "同一事件"
+ },
+ "counts": {
+  "ai": 7,
+  "world": 4,
+  "know": 3,
+  "other": 2
+ },
+ "report": {
+  "mode": "llm",
+  "overview": "AI 安全与模型进展为本期主线：DeepMind 称递归式自我改进推动 Gemini 4 系列连发，Anthropic 将预训练推迟至少六周，OpenAI 发布 AI 安全标准主张；国内腾讯混元 Hy4、百度文心 SVG 模型亮相，自变量机器人办具身智能黑客松。另有美国对华胆碱盐反补贴初裁、上海绿色建材方案。",
+  "signals": [
+   "头部 AI 公司同期谈自我改进与安全，Anthropic 主动延后训练。",
+   "国产模型密集发布，腾讯混元 Hy4 与百度文心 SVG 相继亮相。",
+   "具身智能转向任务实操，黑客松 48 小时提交近 150 个任务。"
+  ],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 7
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 4
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 3
+   }
+  ],
+  "types": [
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 5
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 4
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 2
+   },
+   {
+    "key": "research",
+    "label": "研究进展",
+    "n": 1
+   },
+   {
+    "key": "security",
+    "label": "安全事件",
+    "n": 1
+   },
+   {
+    "key": "society",
+    "label": "社会民生",
+    "n": 1
+   },
+   {
+    "key": "industry",
+    "label": "行业观察",
+    "n": 1
+   },
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 6
+   },
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 5
+   },
+   {
+    "key": "me",
+    "label": "中东",
+    "n": 2
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 2
+   },
+   {
+    "key": "asia",
+    "label": "亚太",
+    "n": 1
+   }
+  ],
+  "confirmed": [
+   {
+    "title": "People must remain in control of the future",
+    "n": 2
+   }
+  ],
+  "confirmed_n": 1,
+  "source_kinds": [
+   {
+    "kind": "市场化媒体",
+    "n": 5
+   },
+   {
+    "kind": "垂直媒体",
+    "n": 4
+   },
+   {
+    "kind": "社区",
+    "n": 3
+   },
+   {
+    "kind": "通讯社",
+    "n": 2
+   },
+   {
+    "kind": "公共媒体",
+    "n": 1
+   },
+   {
+    "kind": "厂商官方",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 347,
+  "selected": 16,
+  "raw": 2973,
+  "clusters": 330,
+  "dedup": 344,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash ×12",
+  "llm_calls": 12,
+  "cost": 0.0465,
+  "generated_at": "2026-12-01 15:32",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-11-30",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-11-29",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-11-28",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-11-27",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-11-26",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-11-25",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-11-24",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-11-23",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-11-22",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-11-21",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-11-20",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-11-19",
+   "weekday": "周四"
+  }
+ ]
+}
