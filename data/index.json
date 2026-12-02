@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-01 07:32",
+ "updated": "2026-12-02 14:19",
  "issues": [
+  {
+   "date": "2026-12-02",
+   "weekday": "周三",
+   "issue_no": 38,
+   "one_liner": "清华系具身大脑公司以75.7%拿下LADDER-Lite最高公开成绩，成今日头条。",
+   "selected": 16,
+   "sources_ok": 26,
+   "groups": {
+    "ai": 7,
+    "world": 6,
+    "know": 3
+   },
+   "types": {
+    "tech": 6,
+    "world": 4,
+    "business": 3,
+    "other": 2,
+    "policy": 1
+   },
+   "regions": {
+    "global": 6,
+    "us": 4,
+    "me": 3,
+    "cn": 2,
+    "asia": 1
+   },
+   "head": "本期入选 16 条，扫描 413 条原始条目，26/26 个来源可用。按方向：国际局势 6 条、AI 发展 7 条、不为人知的知识 3 条。"
+  },
   {
    "date": "2026-12-01",
    "weekday": "周二",
@@ -1126,15 +1154,15 @@
   }
  ],
  "aggregate": {
-  "issues": 37,
-  "items": 592,
+  "issues": 38,
+  "items": 608,
   "first": "2026-10-26",
-  "last": "2026-12-01",
+  "last": "2026-12-02",
   "types": [
    {
     "key": "world",
     "label": "国际关系",
-    "n": 147
+    "n": 151
    },
    {
     "key": "product",
@@ -1144,17 +1172,17 @@
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 70
+    "n": 76
    },
    {
     "key": "business",
     "label": "商业资本",
-    "n": 61
+    "n": 64
    },
    {
     "key": "other",
     "label": "其他",
-    "n": 50
+    "n": 52
    },
    {
     "key": "research",
@@ -1169,7 +1197,7 @@
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 32
+    "n": 33
    },
    {
     "key": "society",
@@ -1186,22 +1214,22 @@
    {
     "key": "cn",
     "label": "中国",
-    "n": 166
+    "n": 168
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 149
+    "n": 153
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 140
+    "n": 146
    },
    {
     "key": "me",
     "label": "中东",
-    "n": 66
+    "n": 69
    },
    {
     "key": "eu",
@@ -1211,7 +1239,7 @@
    {
     "key": "asia",
     "label": "亚太",
-    "n": 23
+    "n": 24
    }
   ]
  }

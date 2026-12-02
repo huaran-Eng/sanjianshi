@@ -1,0 +1,518 @@
+{
+ "date": "2026-12-02",
+ "date_cn": "12 月 2 日",
+ "weekday": "周三",
+ "issue_no": 38,
+ "one_liner": "清华系具身大脑公司以75.7%拿下LADDER-Lite最高公开成绩，成今日头条。",
+ "lede": "扫描 413 条，从 26/26 个可用来源里留下 16 条：国际局势 6 条 · AI 发展 7 条 · 不为人知的知识 3 条。",
+ "cover_image": "assets/img/4b1dad640ba73578.jpg",
+ "headline": [
+  {
+   "id": "4b1dad640ba73578",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
+   "link": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
+   "published": "2026-12-02T18:23:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261202/6b0ff14de8b45.jpg?imageMogr2/quality/90",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/4b1dad640ba73578.jpg",
+   "summary": "清华系具身大脑公司千诀科技研发的机器人操作智能体 PoliAct1-Preview，在 LADDER-Lite 榜单上取得 75.7% 的任务成功率，是官网展示的最高公开成绩。LADDER 由 INSAIT 和 NVIDIA 联合推出，主打长程任务加真机复测。该成绩目前展示在官网 Community Submissions 板块，正式主榜收录还在推进中。",
+   "why": "这条呈现了具身智能从单点动作转向「大模型编排＋技能库调用」的架构变化，以及一个新公开成绩的评测口径细节，适合关注 AI 发展的读者。",
+   "tags": [
+    "具身智能",
+    "AI",
+    "评测榜单"
+   ],
+   "summary_mode": "llm",
+   "type": "tech",
+   "region": "global",
+   "topic": "75.7%！清华系具身大脑公司拿下 LADDER-Lit",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  },
+  {
+   "id": "68295da49b2e7f49",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "大模型研发要放缓？两派吵起来了",
+   "link": "https://www.tmtpost.com/8226096.html",
+   "published": "2026-12-02T17:56:48+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/4t3qwhtrnh3.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/68295da49b2e7f49.jpg",
+   "summary": "Anthropic与OpenAI两家公司的首席执行官在12月初先后发声，呼吁放缓前沿AI研发速度。Anthropic已将下一代前沿模型的预训练推迟至少六周至明年1月，OpenAI则提及曾在今年9月暂停最强模型的训练与评估。Meta首席AI科学家杨立昆、Hugging Face CEO德朗格等人反对由少数闭源巨头替全人类决定AI发展的边界。",
+   "why": "这条新闻呈现了头部AI公司以安全为由呼吁减速，同期又继续发布新产品的立场矛盾，也涉及算力成本与竞争格局，适合关注AI发展的读者。",
+   "tags": [
+    "AI监管",
+    "大模型",
+    "算力成本"
+   ],
+   "summary_mode": "llm",
+   "type": "tech",
+   "region": "us",
+   "topic": "大模型研发要放缓？两派吵起来了",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "1b1387289438ba2e",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "Anthropic推出Claude Managed Agents预览版，支持在AWS环境中运行自主AI智能体",
+   "link": "https://www.jiemian.com/article/15402101.html",
+   "published": "2026-12-02T21:51:07+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "当地时间12月1日，Anthropic宣布面向Amazon Bedrock推出Claude Managed Agents预览版。该服务由AWS托管，支持开发者构建可长期运行的自主AI智能体，用于任务规划、代码编写与运行、工具调用及多步骤工作流程。智能体的数据和代码运行在用户自己的AWS账户中，权限由AWS IAM控制，活动可通过CloudTrail和CloudWatch审计追踪；服务已在全球14个AWS区域开放预览，不额外收费，用户仅需支付所用Claude模型及AWS资源费用。",
+   "why": "这条消息与这位读者关注的AI发展直接相关：它涉及自主AI智能体的托管方式、运行位置和审计机制。",
+   "tags": [
+    "AI智能体",
+    "Anthropic",
+    "AWS"
+   ],
+   "summary_mode": "llm",
+   "type": "tech",
+   "region": "us",
+   "topic": "Anthropic推出Claude Managed Ag",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "719295873e766a4c",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "巴菲特给AI时代留下的最扎心一课",
+   "link": "https://www.tmtpost.com/8226128.html",
+   "published": "2026-12-02T17:56:53+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/235y4u65jyhtgr3.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/719295873e766a4c.jpg",
+   "summary": "美国当地时间2026年12月1日，96岁的沃伦·巴菲特去世。文章指出，AI能复述他的投资原则，却复制不了他的能力，因为信息差被抹平后，差距出现在信息之外。文章还提到，2025年三季度伯克希尔建仓谷歌母公司Alphabet，季末持有约1785万股A类股，市值约43亿美元。",
+   "why": "这条内容涉及AI与投资方法论：文章说明AI能提高信息处理效率，却无法替代承担决策后果的能力，适合关注AI发展边界的读者。",
+   "tags": [
+    "巴菲特",
+    "AI",
+    "投资方法论"
+   ],
+   "summary_mode": "llm",
+   "type": "business",
+   "region": "us",
+   "topic": "巴菲特给AI时代留下的最扎心一课",
+   "type_label": "商业资本",
+   "region_label": "美国"
+  },
+  {
+   "id": "88d68f9f803221f8",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "阿联酋宣布退出苏丹问题“四方安全对话”机制",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741669.shtml",
+   "published": "2026-12-02T21:33:32+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "阿联酋外交部12月2日发表声明，宣布退出苏丹问题“四方安全对话”机制，并已通知美国、沙特阿拉伯和埃及，该决定即刻生效。声明称，各方分歧在于解决冲突的优先事项，即实现立即且无条件的停火并向独立的文职政府过渡，双方在解决方式上不一致，但目标一致。阿联酋表示，此后不再参与任何有关苏丹未来的讨论，其在苏丹的参与仅限于人道主义领域。",
+   "why": "关注国际局势的读者可以留意：一个斡旋机制内部出现公开分歧，且原文未说明这将对停火斡旋产生何种具体影响。",
+   "tags": [
+    "国际",
+    "苏丹",
+    "阿联酋"
+   ],
+   "summary_mode": "llm",
+   "type": "world",
+   "region": "me",
+   "topic": "阿联酋宣布退出苏丹问题“四方安全对话”机制",
+   "type_label": "国际关系",
+   "region_label": "中东"
+  },
+  {
+   "id": "fb8a45328a5f1b1d",
+   "source_id": "sspai",
+   "source_name": "少数派",
+   "source_kind": "社区",
+   "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+   "link": "https://sspai.com/post/119669",
+   "published": "2026-11-30T14:57:52+08:00",
+   "image_url": "https://rssfile.sspai.com/2026/11/27/9453a12eca6d44b187efbe71305cc665.png?imageMogr2/auto-orient/ignore-error/1",
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "img": "assets/img/fb8a45328a5f1b1d.jpg",
+   "summary": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+   "why": "属于你关注的「不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  },
+  {
+   "id": "71991a087a87233d",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+   "link": "https://www.leiphone.com/category/industrynews/2wl3n54Lod7WYjLx.html",
+   "published": "2026-12-02T11:50:00+08:00",
+   "image_url": null,
+   "source_count": 2,
+   "pr": 0,
+   "group": "ai",
+   "summary": "OmAI联汇宣布完成新一轮融资，本轮获得多家产业资本及专业投资机构的共同支持。这是公司继今年8月数亿元融资后再度获得资本市场认可。公司称本轮融资后将深化底层模型创新与产业生态建设。",
+   "why": "属于AI发展方向的融资动态，涉及端侧多模态基础模型与物理AI，与读者对AI发展的关注直接相关。",
+   "tags": [
+    "AI融资",
+    "物理AI",
+    "端侧模型"
+   ],
+   "summary_mode": "llm",
+   "type": "business",
+   "region": "global",
+   "topic": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI",
+   "type_label": "商业资本",
+   "region_label": "全球"
+  },
+  {
+   "id": "e0459dfb94c7cdba",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "联合国粮农组织：全球农业生产率增速降至60年来最低水平",
+   "link": "https://www.jiemian.com/article/15402102.html",
+   "published": "2026-12-02T21:53:18+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "联合国粮农组织12月2日在罗马发布《2026年粮食及农业状况》报告，指出全球农业生产率年增长率已降至0.5%以下，为60年来最低水平，主要受气候变化、新出现的病虫害及公共科研资金减少等因素影响。报告显示，2000年至2024年全球农业产出增长62%，土地使用量减少2%，同期粮食和农业贸易规模扩大至约2万亿美元。报告警告，农业粮食供应链对关键运输通道、物流枢纽和加工中心的依赖，可能使局部中断演变为全球价格和供应冲击；2026年霍尔木兹海峡运输受阻限制了能源和化肥流通，推高了其他地区的农业生产成本。",
+   "why": "粮食与农业供应链的脆弱性涉及全球价格与供应稳定，属于国际局势层面的重要动向。",
+   "tags": [
+    "联合国粮农组织",
+    "农业生产率",
+    "供应链"
+   ],
+   "summary_mode": "llm",
+   "type": "business",
+   "region": "global",
+   "topic": "联合国粮农组织：全球农业生产率增速降至60年来最低水平",
+   "type_label": "商业资本",
+   "region_label": "全球"
+  }
+ ],
+ "quick": [
+  {
+   "title": "重庆刀片岩山坡现大量垃圾压缩块？官方通报",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15401960.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "34d7b2657e88fff5",
+   "type": "other",
+   "type_label": "其他",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "48小时，150 个复杂具身任务，自变量举办的黑客松更像是一场开发者大会",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1696839?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "754771cb190d16d0",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "黎巴嫩：联合国人权报告指控以色列犯有战争罪和危害人类罪",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143287",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "a5c36e5068c3293d",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "me",
+   "region_label": "中东"
+  },
+  {
+   "title": "高市早苗账号致歉承认此前帖文配图未经授权，遭日本民众批评",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-02/10741480.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "b9917d0b6f9f0a6d",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "asia",
+   "region_label": "亚太"
+  },
+  {
+   "title": "亚马逊发布其首个开放权重模型 Ergo",
+   "title_cn": "",
+   "link": "https://www.solidot.org/story?sid=86048",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "id": "5265856ba3e49d75",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "安理会讨论加沙局势 各方呼吁落实停火安排、推进政治过渡并扩大人道主义援助",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/11/1143280",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "6a9354014f9f3d6a",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "me",
+   "region_label": "中东"
+  }
+ ],
+ "challenge": {
+  "question": "扎哈罗娃：俄罗斯不会向乌克兰进行任何“赔偿”",
+  "a": "扎哈罗娃：俄罗斯不会向乌克兰进行任何“赔偿”|界面新闻 · 快讯 天下快讯 扎哈罗娃：俄罗斯不会向乌克兰进行任何“赔偿” 原创新闻 界面快报 · 来源：界面新闻 俄罗斯外交部发言人扎哈罗娃在12月2日的例行记者会上表示，欧盟正在协调的援乌新贷款规定，若基辅方面从俄方获得“赔偿”，或因违反民主原则、确认存在腐败事实，就须偿还贷款。对此，她表示，俄罗斯不打算向乌克兰支付任何赔偿，同时认为，欧盟不会承认基辅违反民主原则和存在腐败行为。",
+  "b": "联合国乌克兰人权监测团周一表示，成千上万逃离被占领土的乌克兰人，如今面临其为躲避战事、占领或俄罗斯实施的其他胁迫措施而遗留的房屋及其他住宅房产被没收的风险。",
+  "diff": "两家来源类型不同（市场化媒体 / 公共媒体），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "b136b0361b955d06",
+    "source_id": "jiemian",
+    "source_name": "界面新闻",
+    "source_kind": "市场化媒体",
+    "title": "扎哈罗娃：俄罗斯不会向乌克兰进行任何“赔偿”",
+    "link": "https://www.jiemian.com/article/15402032.html",
+    "published": "2026-12-02T21:35:14+08:00",
+    "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+    "source_count": 1,
+    "pr": 0,
+    "group": "world",
+    "type": "other",
+    "region": "global",
+    "topic": "扎哈罗娃：俄罗斯不会向乌克兰进行任何“赔偿”",
+    "type_label": "其他",
+    "region_label": "全球"
+   },
+   {
+    "id": "93bb535d3baa2e76",
+    "source_id": "un_news_zh",
+    "source_name": "联合国新闻·中文",
+    "source_kind": "公共媒体",
+    "title": "联合国：被占领土上超过5.64万户乌克兰家庭面临房产被俄罗斯没收的风险",
+    "link": "https://news.un.org/feed/view/zh/story/2026/11/1143282",
+    "published": "2026-11-30T20:00:00+08:00",
+    "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-12-2023-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg",
+    "source_count": 1,
+    "pr": 0,
+    "group": "world",
+    "type": "world",
+    "region": "global",
+    "topic": "联合国：被占领土上超过5.64万户乌克兰家庭面临房产被俄",
+    "type_label": "国际关系",
+    "region_label": "全球"
+   }
+  ],
+  "kind": "两个视角"
+ },
+ "counts": {
+  "ai": 7,
+  "world": 6,
+  "know": 3
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 413 条原始条目，26/26 个来源可用。按方向：国际局势 6 条、AI 发展 7 条、不为人知的知识 3 条。按事件类型：技术进展 6 条、国际关系 4 条、商业资本 3 条等。按地区：全球 6 条、美国 4 条、中东 3 条等。其中 1 条有多家媒体同时报道（多源确认），其余为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 7
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 6
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 3
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 6
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 4
+   },
+   {
+    "key": "business",
+    "label": "商业资本",
+    "n": 3
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 2
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 6
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 4
+   },
+   {
+    "key": "me",
+    "label": "中东",
+    "n": 3
+   },
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 2
+   },
+   {
+    "key": "asia",
+    "label": "亚太",
+    "n": 1
+   }
+  ],
+  "confirmed": [
+   {
+    "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+    "n": 2
+   }
+  ],
+  "confirmed_n": 1,
+  "source_kinds": [
+   {
+    "kind": "市场化媒体",
+    "n": 6
+   },
+   {
+    "kind": "垂直媒体",
+    "n": 4
+   },
+   {
+    "kind": "公共媒体",
+    "n": 3
+   },
+   {
+    "kind": "通讯社",
+    "n": 2
+   },
+   {
+    "kind": "社区",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 413,
+  "selected": 16,
+  "raw": 2984,
+  "clusters": 401,
+  "dedup": 411,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash ×12",
+  "llm_calls": 12,
+  "cost": 0.0418,
+  "generated_at": "2026-12-02 22:19",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-12-01",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-11-30",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-11-29",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-11-28",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-11-27",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-11-26",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-11-25",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-11-24",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-11-23",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-11-22",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-11-21",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-11-20",
+   "weekday": "周五"
+  }
+ ]
+}
