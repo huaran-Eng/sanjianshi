@@ -1,0 +1,537 @@
+{
+ "date": "2026-12-04",
+ "date_cn": "12 月 4 日",
+ "weekday": "周五",
+ "issue_no": 39,
+ "one_liner": "今天值得看：75.7%！清华系具身大脑公司拿下 L…；超40亿融资，对话OceanBase…",
+ "lede": "扫描 398 条，从 26/26 个可用来源里留下 16 条：国际局势 3 条 · AI 发展 10 条 · 不为人知的知识 3 条。",
+ "cover_image": "assets/img/4b1dad640ba73578.jpg",
+ "headline": [
+  {
+   "id": "4b1dad640ba73578",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "75.7%！清华系具身大脑公司拿下 LADDER-Lite 最高公开成绩",
+   "link": "https://www.leiphone.com/category/ai/mS9o3cNHf8D5m5Tb.html",
+   "published": "2026-12-02T18:23:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261202/6b0ff14de8b45.jpg?imageMogr2/quality/90",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/4b1dad640ba73578.jpg",
+   "summary": "千诀科技研发的机器人操作智能体 PoliAct1-Preview 在 LADDER-Lite 评测中任务成功率达到 75.7%，是官网展示的最高公开成绩；该成绩目前展示在官网 Community Submissions 板块，正式主榜收录仍在推进中。LADDER 由 INSAIT 和 NVIDIA 联合推出，主打长程任务与真机复测，完整评测有 145 项任务；LADDER-Lite 从完整基准中挑出 10 项任务、112 个回合。",
+   "why": "这条内容讲具身智能从单点动作转向「大模型编排＋技能库调用」的 Agentic 架构，属于 AI 发展方向的实质进展，数据与评测口径原文都有交代。",
+   "tags": [
+    "具身智能",
+    "AI 智能体",
+    "机器人评测"
+   ],
+   "summary_mode": "llm",
+   "type": "research",
+   "region": "cn",
+   "topic": "具身智能体评测成绩",
+   "type_label": "研究进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "3ddc5fa7e3cae81c",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "超40亿融资，对话OceanBase CTO 杨传辉：数据库如何被AGENT重做？",
+   "link": "https://www.tmtpost.com/8227256.html",
+   "published": "2026-12-03T18:48:29+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/wx/2026/12/20261203144646524518.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/3ddc5fa7e3cae81c.jpg",
+   "summary": "12月1日，恒生电子发布公告，参与蚂蚁集团旗下OceanBase的A1轮融资，这轮融资总额有望超过40亿元，创下中国数据库行业单轮融资规模的新纪录。这轮投资由超过20家机构参与，全部完成后投后估值有望超过240亿元。OceanBase的CTO杨传辉在对话中表示，到了AI时代，应用更多构建在数据+模型之上，Agent完成一个任务往往涉及多种不同类型的工作负载，因此一体化的需求变得更强。",
+   "why": "读者关注AI发展：这条讲的是数据库厂商在Agent时代如何整合交易、分析与多模态能力，并附有行业融资与竞争格局的最新事实。",
+   "tags": [
+    "数据库",
+    "AI基础设施",
+    "融资"
+   ],
+   "summary_mode": "llm",
+   "type": "business",
+   "region": "cn",
+   "topic": "OceanBase超40亿融资",
+   "type_label": "商业资本",
+   "region_label": "中国"
+  },
+  {
+   "id": "6eeeba863ac3a7fd",
+   "source_id": "qbitai",
+   "source_name": "量子位",
+   "source_kind": "垂直媒体",
+   "title": "OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型",
+   "link": "https://www.qbitai.com/2026/12/514400.html",
+   "published": "2026-12-02T14:04:44+08:00",
+   "image_url": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/6eeeba863ac3a7fd.jpg",
+   "summary": "OmAI联汇宣布完成新一轮融资，本轮融资获得多家产业资本及专业投资机构的共同支持。这是公司继今年8月数亿元融资后再度获得资本市场认可。本轮融资完成后，公司称将持续深化底层模型创新与产业生态建设。",
+   "why": "关注AI发展的读者可了解国内端侧多模态基础模型公司的融资与产品进展，但原文由该公司提供、属授权转载，数据与表述均来自企业自述。",
+   "tags": [
+    "AI",
+    "融资",
+    "多模态模型"
+   ],
+   "summary_mode": "llm",
+   "type": "business",
+   "region": "cn",
+   "topic": "OmAI联汇完成新融资",
+   "type_label": "商业资本",
+   "region_label": "中国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "c4684ed214dce771",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "给工程机械设备“换脑”：三一集团向AI原生机器人公司转型",
+   "link": "https://www.tmtpost.com/8227288.html",
+   "published": "2026-12-03T18:45:54+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/4t35y4hrtg3.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/c4684ed214dce771.jpg",
+   "summary": "三一集团在2026年上海宝马展上宣布，未来会发展成为一家AI原生机器人公司；原百度技术高管吴甜加入三一，担任耘AI总院院长兼人工智能研究院院长。三一在展会上按“辅助智能—单机智能—未来装备—服务智能—场景智能”五级路径布展，其中无人装载机已在十余个项目落地，累计运行超3000小时。三一将2026年确定为“智能化元年”，但原文也指出，目前智能化成果很大程度上仍建立在“人把规则写好、机器执行规则”的框架内。",
+   "why": "这条新闻涉及AI在重型制造与机器人场景的落地路径、组织转型和数据瓶颈，属于AI发展议题，而非明星八卦。",
+   "tags": [
+    "AI原生",
+    "工程机械",
+    "具身智能"
+   ],
+   "summary_mode": "llm",
+   "type": "business",
+   "region": "cn",
+   "topic": "三一转型AI原生机器人",
+   "type_label": "商业资本",
+   "region_label": "中国"
+  },
+  {
+   "id": "76d29a724d8eb187",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "也门冲突升级加剧人道主义危机 联合国呼吁紧急增加援助资金",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143294",
+   "published": "2026-12-02T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/02-12-2026-UN-Photo-SC-wideview.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/76d29a724d8eb187.jpg",
+   "summary": "联合国秘书长也门问题特使格伦德贝里和人道主义事务助理秘书长亚希亚周三向安理会通报也门局势，警告冲突持续升级、人道主义危机进一步恶化。目前也门超过2200万人亟需人道主义援助和保护，超过1800万人面临严重粮食不安全。两人呼吁冲突各方保护平民、确保人道主义援助畅通，并敦促国际社会紧急增加资金支持。",
+   "why": "国际局势类：联合国官方通报的也门人道数据与援助呼吁，来自公共媒体，事实清晰。",
+   "tags": [
+    "也门",
+    "人道主义危机",
+    "联合国"
+   ],
+   "summary_mode": "llm",
+   "type": "society",
+   "region": "me",
+   "topic": "也门人道危机升级",
+   "type_label": "社会民生",
+   "region_label": "中东"
+  },
+  {
+   "id": "289a93290d55dcb3",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "漫评：“一拖再拖”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-03/10742105.shtml",
+   "published": "2026-12-03T16:55:43+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "summary": "11月23日至27日，《禁止化学武器公约》第31届缔约国大会在荷兰海牙召开，日本遗弃在华化学武器问题再次受到国际关注。原文称，日方应在2007年完成中国境内所有日遗化武销毁，但销毁工作已4次逾期。原文称，日方长期消极敷衍，并呼吁日方履行义务、加快挖掘回收和销毁处置。",
+   "why": "涉及国际军控会议与日本遗弃在华化学武器问题，属于国际局势议题。",
+   "tags": [
+    "国际局势",
+    "禁止化学武器公约",
+    "日遗化武"
+   ],
+   "summary_mode": "llm",
+   "type": "world",
+   "region": "cn",
+   "topic": "日遗弃在华化武销毁逾期",
+   "type_label": "国际关系",
+   "region_label": "中国"
+  },
+  {
+   "id": "ff801e86fef91900",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "消费级小型机器人卖爆了，6月以来AI陪伴机器人销量同比增长超五成",
+   "link": "https://www.jiemian.com/article/15406761.html",
+   "published": "2026-12-03T22:26:16+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "央视财经报道，消费级小型机器人功能加快迭代，部分主打陪伴功能的产品销量快速增长。平台数据显示，今年6月以来，AI陪伴机器人浏览人次同比增长100%，销售数量同比增长超五成。今年6月，商务部等8部门联合发文，明确面向“一老一小”重点人群，加快陪伴机器人等新型人工智能产品的应用示范。",
+   "why": "AI落地消费硬件的具体数据点，反映陪伴机器人这一细分市场的增长与政策推动。",
+   "tags": [
+    "AI陪伴机器人",
+    "消费级机器人",
+    "产业数据"
+   ],
+   "summary_mode": "llm",
+   "type": "industry",
+   "region": "cn",
+   "topic": "AI陪伴机器人销量增长",
+   "type_label": "行业观察",
+   "region_label": "中国"
+  },
+  {
+   "id": "da876a9699a0503b",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "视频丨“不希望宫古岛成为战场” 冲绳居民反对日政府军事部署",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742403.shtml",
+   "published": "2026-12-04T00:47:46+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "2019年，日本陆上自卫队宫古岛驻屯地正式启用；此后，随着导弹部队进驻、军事设施建设以及日美联合军演推进，宫古岛的军事化程度日益加深。当地和平人士清水早子指出，日本政府反复强调的所谓“安全威胁”，与当地居民日常生活中的切身感受并不相符，日益强化的军事部署才是当地居民不安的来源。清水早子表示，不希望宫古岛成为一座军事化岛屿、成为战场。",
+   "why": "这条报道涉及日本西南诸岛军事部署与当地居民态度，属于读者关注的国际局势。",
+   "tags": [
+    "国际局势",
+    "冲绳",
+    "军事部署"
+   ],
+   "summary_mode": "llm",
+   "type": "world",
+   "region": "asia",
+   "topic": "冲绳居民反对军事部署",
+   "type_label": "国际关系",
+   "region_label": "亚太"
+  }
+ ],
+ "quick": [
+  {
+   "title": "海关总署：优化澳门居民携带宠物进入横琴粤澳深度合作区检疫监管措施",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15406723.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "81a2704b9db56069",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了",
+   "title_cn": "",
+   "link": "https://www.qbitai.com/2026/12/514404.html",
+   "source_name": "量子位",
+   "source_kind": "垂直媒体",
+   "id": "c1c1b391ffd81403",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "古特雷斯警告非洲之角饥饿威胁加剧 呼吁国际社会紧急采取行动",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143293",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "e5140be648536ddc",
+   "type": "society",
+   "type_label": "社会民生",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "从一只手机壳看东南亚3C消费：Shopee卖家如何找到品类机会？",
+   "title_cn": "",
+   "link": "https://www.leiphone.com/category/industrynews/YwNCXYKa5txM54k8.html",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "id": "85dfd2b327a2dd6d",
+   "type": "industry",
+   "type_label": "行业观察",
+   "region": "asia",
+   "region_label": "亚太"
+  },
+  {
+   "title": "PICO Space Pro 正式发布，分体式架构赋能全新空间智能体验",
+   "title_cn": "",
+   "link": "https://www.leiphone.com/category/industrynews/HlvCcrgt5Rw8oN1K.html",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "id": "1328fcd916b60d76",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "阶跃 Step 5 登场，实测后我发现它专治 AI「雷霆大思考」",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1697546?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "f184025b70f1bfa2",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "cn",
+   "region_label": "中国"
+  }
+ ],
+ "challenge": {
+  "question": "刚刚，OpenAI、Anthropic罕见联手，",
+  "a": "今天，OpenAI 和 Anthropic 再一次罕见地站在了同一条战线上。亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文，八家科技巨头共同发表了一份联合声明，呼吁各类组织尽快升级自己的密码体系。",
+  "b": "Blog Translate Anthropic & OpenAI should release their secret internal models Mr. Amodei, if you seek transparency, if you seek pacing for Anthropic and OpenAI, if you seek alignment, come here to this gap. Mr. Amodei, c",
+  "diff": "两家来源类型不同（垂直媒体 / 社区），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "27c68d41a39c4a46",
+    "source_id": "ifanr",
+    "source_name": "爱范儿",
+    "source_kind": "垂直媒体",
+    "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
+    "link": "https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign",
+    "published": "2026-12-03T16:05:08+08:00",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/1222084.jpg",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "security",
+    "region": "global",
+    "topic": "八大巨头呼吁升级密码",
+    "type_label": "安全事件",
+    "region_label": "全球"
+   },
+   {
+    "id": "62a81327438ae3ee",
+    "source_id": "hn_best",
+    "source_name": "Hacker News 精选",
+    "source_kind": "社区",
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "published": "2026-12-03T04:28:54+08:00",
+    "image_url": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "industry",
+    "region": "us",
+    "topic": "呼吁公开内部模型",
+    "type_label": "行业观察",
+    "region_label": "美国"
+   }
+  ],
+  "kind": "两个视角"
+ },
+ "counts": {
+  "ai": 10,
+  "world": 3,
+  "know": 3
+ },
+ "report": {
+  "mode": "llm",
+  "overview": "本期融资消息集中，OceanBase A1轮融资总额有望超40亿元，OmAI联汇完成新一轮融资。产品侧，PICO Space Pro、阶跃Step 5、亚马逊云首个开源大模型相继发布。国际上，联合国就也门与非洲之角人道危机发出警告。",
+  "signals": [
+   "AI与数据库公司融资密集，出现创行业纪录的单轮规模",
+   "机器人与具身智能在评测、融资、企业转型多线推进",
+   "联合国连续就也门、非洲之角人道状况发出警告"
+  ],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 10
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 3
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 3
+   }
+  ],
+  "types": [
+   {
+    "key": "business",
+    "label": "商业资本",
+    "n": 3
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 3
+   },
+   {
+    "key": "industry",
+    "label": "行业观察",
+    "n": 3
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 2
+   },
+   {
+    "key": "society",
+    "label": "社会民生",
+    "n": 2
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 1
+   },
+   {
+    "key": "research",
+    "label": "研究进展",
+    "n": 1
+   },
+   {
+    "key": "security",
+    "label": "安全事件",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 9
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 2
+   },
+   {
+    "key": "asia",
+    "label": "亚太",
+    "n": 2
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 2
+   },
+   {
+    "key": "me",
+    "label": "中东",
+    "n": 1
+   }
+  ],
+  "confirmed": [],
+  "confirmed_n": 0,
+  "source_kinds": [
+   {
+    "kind": "垂直媒体",
+    "n": 7
+   },
+   {
+    "kind": "市场化媒体",
+    "n": 4
+   },
+   {
+    "kind": "公共媒体",
+    "n": 2
+   },
+   {
+    "kind": "通讯社",
+    "n": 2
+   },
+   {
+    "kind": "社区",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 398,
+  "selected": 16,
+  "raw": 3001,
+  "clusters": 373,
+  "dedup": 393,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash ×12",
+  "llm_calls": 12,
+  "cost": 0.0407,
+  "generated_at": "2026-12-04 02:37",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-12-02",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-01",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-11-30",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-11-29",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-11-28",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-11-27",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-11-26",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-11-25",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-11-24",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-11-23",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-11-22",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-11-21",
+   "weekday": "周六"
+  }
+ ]
+}

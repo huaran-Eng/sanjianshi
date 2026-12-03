@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-02 14:19",
+ "updated": "2026-12-03 18:37",
  "issues": [
+  {
+   "date": "2026-12-04",
+   "weekday": "周五",
+   "issue_no": 39,
+   "one_liner": "今天值得看：75.7%！清华系具身大脑公司拿下 L…；超40亿融资，对话OceanBase…",
+   "selected": 16,
+   "sources_ok": 26,
+   "groups": {
+    "ai": 10,
+    "world": 3,
+    "know": 3
+   },
+   "types": {
+    "business": 3,
+    "product": 3,
+    "industry": 3,
+    "world": 2,
+    "society": 2,
+    "policy": 1,
+    "research": 1,
+    "security": 1
+   },
+   "regions": {
+    "cn": 9,
+    "us": 2,
+    "asia": 2,
+    "global": 2,
+    "me": 1
+   },
+   "head": "本期融资消息集中，OceanBase A1轮融资总额有望超40亿元，OmAI联汇完成新一轮融资。产品侧，PICO Space Pro、阶跃S"
+  },
   {
    "date": "2026-12-02",
    "weekday": "周三",
@@ -1154,20 +1185,20 @@
   }
  ],
  "aggregate": {
-  "issues": 38,
-  "items": 608,
+  "issues": 39,
+  "items": 624,
   "first": "2026-10-26",
-  "last": "2026-12-02",
+  "last": "2026-12-04",
   "types": [
    {
     "key": "world",
     "label": "国际关系",
-    "n": 151
+    "n": 153
    },
    {
     "key": "product",
     "label": "产品发布",
-    "n": 105
+    "n": 108
    },
    {
     "key": "tech",
@@ -1177,7 +1208,7 @@
    {
     "key": "business",
     "label": "商业资本",
-    "n": 64
+    "n": 67
    },
    {
     "key": "other",
@@ -1187,49 +1218,49 @@
    {
     "key": "research",
     "label": "研究进展",
-    "n": 45
+    "n": 46
    },
    {
     "key": "industry",
     "label": "行业观察",
-    "n": 42
+    "n": 45
    },
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 33
+    "n": 34
    },
    {
     "key": "society",
     "label": "社会民生",
-    "n": 22
+    "n": 24
    },
    {
     "key": "security",
     "label": "安全事件",
-    "n": 18
+    "n": 19
    }
   ],
   "regions": [
    {
     "key": "cn",
     "label": "中国",
-    "n": 168
+    "n": 177
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 153
+    "n": 155
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 146
+    "n": 148
    },
    {
     "key": "me",
     "label": "中东",
-    "n": 69
+    "n": 70
    },
    {
     "key": "eu",
@@ -1239,7 +1270,7 @@
    {
     "key": "asia",
     "label": "亚太",
-    "n": 24
+    "n": 26
    }
   ]
  }
