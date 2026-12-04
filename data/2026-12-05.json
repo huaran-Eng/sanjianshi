@@ -1,0 +1,517 @@
+{
+ "date": "2026-12-05",
+ "date_cn": "12 月 5 日",
+ "weekday": "周六",
+ "issue_no": 40,
+ "one_liner": "今天值得看：刚刚，OpenAI、Anthropic…；比特币币值跌至 5 万美元",
+ "lede": "扫描 390 条，从 26/26 个可用来源里留下 16 条：国际局势 7 条 · AI 发展 7 条 · 不为人知的知识 2 条。",
+ "cover_image": "assets/img/27c68d41a39c4a46.jpg",
+ "headline": [
+  {
+   "id": "27c68d41a39c4a46",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "刚刚，OpenAI、Anthropic罕见联手，八大巨头紧急呼吁升级密码体系",
+   "link": "https://www.ifanr.com/1698121?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-03T16:05:08+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/1222084.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/27c68d41a39c4a46.jpg",
+   "summary": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文八家科技公司共同发表联合声明，呼吁各类组织尽快迁移至NIST的后量子密码学标准算法。此前，美国ONCD、NSA和CISA联合发表声明，确认美国前沿AI公司近期已向政府披露了一些影响现有密码体系安全性的研究发现，但政府评估这些进展尚未构成迫在眉睫的大范围威胁。12月1日，Cloudflare发文指出，Anthropic提出的理论攻击方法即使最直接实现也需要至少数十亿个逻辑量子比特和极其庞大的计算资源。",
+   "why": "这条同时涉及AI能力进展与国际网络安全政策动向，属于读者关注的AI发展和国际局势两类议题。",
+   "tags": [
+    "AI安全",
+    "后量子密码",
+    "科技政策"
+   ],
+   "summary_mode": "llm",
+   "type": "security",
+   "region": "us",
+   "topic": "八巨头呼吁迁后量子密码",
+   "type_label": "安全事件",
+   "region_label": "美国"
+  },
+  {
+   "id": "992ee4cc639bd31c",
+   "source_id": "solidot",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "title": "比特币币值跌至 5 万美元",
+   "link": "https://www.solidot.org/story?sid=86075",
+   "published": "2026-12-04T15:53:51+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "标题显示比特币币值跌至 5 万美元。原文发布于 2026-12-04，来源为奇客 Solidot。正文未提供下跌原因、幅度或其他细节，原文未说明。",
+   "why": "这条不在读者关注的三类之内，但涉及比特币价格这一市场动态，可作简略了解。",
+   "tags": [
+    "比特币",
+    "市场动态",
+    "简短快讯"
+   ],
+   "summary_mode": "llm",
+   "type": "business",
+   "region": "global",
+   "topic": "比特币币值跌至5万美元",
+   "type_label": "商业资本",
+   "region_label": "全球"
+  },
+  {
+   "id": "724692ab991182fb",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "俄外交部：美国在太空测试武器暴露其谋求太空霸权",
+   "link": "https://www.jiemian.com/article/15411913.html",
+   "published": "2026-12-05T07:13:20+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "俄罗斯外交部发言人扎哈罗娃12月4日就美国领导层称美国正在太空测试武器发表评论。评论称，这一声明是在美军方证实拥有轨道武器并计划在近地和近月空间作战之后发表的，是美方谋求太空霸权的自我暴露。评论还称，西方近期炒作俄罗斯疑似在太空部署核武器，意在转移国际社会对美国破坏性太空图谋的注意力。",
+   "why": "涉及美俄太空军事动向与双方相互指责，属于国际局势与太空安全议题。",
+   "tags": [
+    "国际局势",
+    "太空安全",
+    "美俄"
+   ],
+   "summary_mode": "llm",
+   "type": "world",
+   "region": "global",
+   "topic": "俄指美太空测试武器",
+   "type_label": "国际关系",
+   "region_label": "全球"
+  }
+ ],
+ "featured": [
+  {
+   "id": "e2a9085b2060beb4",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "吉利汽车前11月出口破百万辆；霸王茶姬海外GMV增长105.1%；比亚迪匈牙利工厂拟2027年投产 ｜ 出海参考",
+   "link": "https://www.tmtpost.com/8229216.html",
+   "published": "2026-12-04T18:54:53+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/20261204180155800.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/e2a9085b2060beb4.jpg",
+   "summary": "科技出海 1 华为云灵衢昇腾950智算集群服务在海外商用 11月30日，华为云灵衢昇腾950智算集群服务面向全球市场商用，将国内已上线的AI算力服务拓展至海外。该服务以云方式提供训练和推理算力，支持千卡级超节点组网，并配套大容量记忆存储方案。针对昇腾硬件的海外拓展，轮值董事长徐直军表示，目前国内需求尚未得到充分满足，公司没有全面拓展海外市场的计划，已向少数有需求的国家开展测试和少量供给。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "business",
+   "region": "cn",
+   "topic": "车企出海与华为云商用",
+   "type_label": "商业资本",
+   "region_label": "中国"
+  },
+  {
+   "id": "217f6371d1b91d89",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "第18届中西亚经合组织峰会在德黑兰举行",
+   "link": "https://www.jiemian.com/article/15411906.html",
+   "published": "2026-12-05T07:12:48+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "第18届中西亚经济合作组织峰会于12月3日至4日在伊朗首都德黑兰举行，主题为“通过加强一体化和团结促进地区繁荣”，10个成员国及受邀国家高级官员出席。据伊朗方面消息，峰会通过了关于落实中西亚经合组织2035年经济合作目标的《德黑兰宣言》。伊朗总统佩泽希齐扬表示，该组织应聚焦贸易、交通运输和能源三大领域，并建议推进交通运输走廊商业化运营及成员国能源网络互联互通。",
+   "why": "涉及中西亚区域经济一体化与伊朗对外关系的公开表态，属于国际局势类信息。",
+   "tags": [
+    "国际局势",
+    "中西亚经合组织",
+    "区域经济合作"
+   ],
+   "summary_mode": "llm",
+   "type": "world",
+   "region": "me",
+   "topic": "中西亚经合峰会德黑兰",
+   "type_label": "国际关系",
+   "region_label": "中东"
+  },
+  {
+   "id": "a9c63dac26e25cc1",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "英吉利海峡偷渡再酿悲剧 一名女童身亡",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743137.shtml",
+   "published": "2026-12-05T06:35:33+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "summary": "当地时间12月4日，英吉利海峡发生一起偷渡险情，一名女童在小船跨海偷渡途中身亡。英国肯特郡警方通报，当天上午9时15分接报一艘偷渡小船突发意外，这名儿童被直升机送往医院后抢救无效宣告死亡。英国国家反犯罪局指出，相关船只普遍设备简陋、不具备跨海航行条件。",
+   "why": "涉及英吉利海峡偷渡与边境管控的国际新闻，属于读者关注的国际局势范畴。",
+   "tags": [
+    "英吉利海峡",
+    "偷渡",
+    "国际"
+   ],
+   "summary_mode": "llm",
+   "type": "society",
+   "region": "eu",
+   "topic": "英吉利海峡偷渡女童身亡",
+   "type_label": "社会民生",
+   "region_label": "欧洲"
+  },
+  {
+   "id": "40568373dafa6ee7",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "MiniMax M4模型上架百度词元所",
+   "link": "https://www.leiphone.com/category/industrynews/dptdLMaMcUDv90dX.html",
+   "published": "2026-12-04T15:57:00+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "12月4日，MiniMax新模型M4正式上线百度词元所模型市场。百度词元所已与MiniMax开展深度合作，开发者可在词元所接入原厂供应资源。据MiniMax官方介绍，M4拥有2.74万亿参数、单Token激活660亿参数，支持百万Token上下文，是原生多模态模型。",
+   "why": "关注AI发展的读者可了解一款新模型的上线渠道与官方公布的参数规格。",
+   "tags": [
+    "AI模型",
+    "MiniMax",
+    "百度词元所"
+   ],
+   "summary_mode": "llm",
+   "type": "product",
+   "region": "cn",
+   "topic": "MiniMax M4上架词元所",
+   "type_label": "产品发布",
+   "region_label": "中国"
+  },
+  {
+   "id": "91b5998bfadb5930",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "古特雷斯呼吁保护受武装冲突影响的海员 确保国际航道安全畅通",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143301",
+   "published": "2026-12-03T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/03-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/91b5998bfadb5930.jpg",
+   "summary": "联合国秘书长古特雷斯在安理会关于海上安全的公开辩论上表示，世界各地的武装冲突和安全局势恶化正威胁海上航运。数千名平民海员被卷入他们并未参与的冲突，面临袭击、伤亡和长期滞留等风险。他呼吁国际社会采取行动，保护海员和民用船舶，维护国际航行自由，并通过外交途径解决冲突。",
+   "why": "这条国际局势新闻涉及武装冲突对国际航道与平民海员的影响，符合读者对国际局势的关注。",
+   "tags": [
+    "联合国",
+    "海上安全",
+    "国际航道"
+   ],
+   "summary_mode": "llm",
+   "type": "world",
+   "region": "global",
+   "topic": "古特雷斯吁保护海员",
+   "type_label": "国际关系",
+   "region_label": "全球"
+  }
+ ],
+ "quick": [
+  {
+   "title": "第22批中国援圭医疗队专业救助骨折同胞",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-04/10742934.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "86bcfb86b8aa6dde",
+   "type": "society",
+   "type_label": "社会民生",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "大湾区最大 AI 顶会十年回顾：大模型高歌猛进，机器人久久为功丨GAIR 2026",
+   "title_cn": "",
+   "link": "https://www.leiphone.com/category/ai/IOrGSTvT3wAgCOgL.html",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "id": "d2589359d3fb7e16",
+   "type": "industry",
+   "type_label": "行业观察",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "俄外交部就网传通话记录召见英国和法国驻俄大使",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15411802.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "e0bfadef020e0b01",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "新王 MiniMax M4 突袭！3T，谁说国模掉队了？",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1698206?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "9aebd9a3e03ca2de",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "联合国对加沙暴雨洪灾造成的影响深感震惊 呼吁清除人道主义援助障碍",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143304",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "f6d2bb46ff3775fe",
+   "type": "society",
+   "type_label": "社会民生",
+   "region": "me",
+   "region_label": "中东"
+  },
+  {
+   "title": "入职要老板审批，上班是个「e 人」，豆包工作 AI 同事让我们离不开了",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1698035?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "11c3ce98ef0b5e4f",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "cn",
+   "region_label": "中国"
+  }
+ ],
+ "challenge": {
+  "question": "一架美F-16战机在霍尔木兹海峡附近坠毁",
+  "a": "一架美F-16战机在霍尔木兹海峡附近坠毁-中新网 即时 时政 财经 同心 东西问 国际 社会 理论·评论 中国侨网 大湾区 文娱 体育 教育 法治 健康 生活 铸牢中华民族共同体意识 宗教 一带一路 中国—东盟商贸资讯平台 中国新闻周刊 国是直通车 创意 直播 视频 图片 专栏 各地 安徽 | 北京 | 重庆 | 福建 | 甘肃 | 贵州 | 广东 | 广西 | 海南 | 河北 | 河南 | 湖北 | 湖南 | 黑龙江 | 江苏 | 江",
+  "b": "当地时间4日晚，伊朗伊斯兰革命卫队海军称，数小时前，在霍尔木兹海峡以东海域，一艘油轮在进行原油转运作业时发生爆炸。该船此前一直通过“非法航线”运输石油，并企图通过“船对船”转运方式将货物运出该地区，然而，在这一过程中发生了意外。",
+  "diff": "两家来源类型不同（通讯社 / 市场化媒体），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "a4ccf569e0ddebf8",
+    "source_id": "chinanews_world",
+    "source_name": "中国新闻网·国际",
+    "source_kind": "通讯社",
+    "title": "一架美F-16战机在霍尔木兹海峡附近坠毁",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743142.shtml",
+    "published": "2026-12-05T07:28:04+08:00",
+    "image_url": null,
+    "source_count": 1,
+    "pr": 0,
+    "group": "world",
+    "type": "security",
+    "region": "me",
+    "topic": "美军F-16海峡附近坠毁",
+    "type_label": "安全事件",
+    "region_label": "中东"
+   },
+   {
+    "id": "48d6e1aee383f5c6",
+    "source_id": "jiemian",
+    "source_name": "界面新闻",
+    "source_kind": "市场化媒体",
+    "title": "伊朗称一油轮在霍尔木兹海峡以东海域转运原油时爆炸",
+    "link": "https://www.jiemian.com/article/15411900.html",
+    "published": "2026-12-05T07:11:52+08:00",
+    "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+    "source_count": 1,
+    "pr": 0,
+    "group": "world",
+    "type": "security",
+    "region": "me",
+    "topic": "伊朗油轮转运时爆炸",
+    "type_label": "安全事件",
+    "region_label": "中东"
+   }
+  ],
+  "kind": "两个视角"
+ },
+ "counts": {
+  "ai": 7,
+  "world": 7,
+  "know": 2
+ },
+ "report": {
+  "mode": "llm",
+  "overview": "八家科技公司联合呼吁组织尽快迁移至后量子密码标准算法；MiniMax M4 发布并上线百度词元所模型市场。霍尔木兹海峡附近一架美军 F-16 坠毁、一艘油轮转运原油时爆炸；联合国就加沙暴雨洪灾及海员安全发声。",
+  "signals": [
+   "国产大模型同日发布与上架，模型分发渠道同步落地",
+   "霍尔木兹海峡周边军机坠毁与油轮爆炸同日出现",
+   "联合国与俄方表态集中于航道安全与冲突影响"
+  ],
+  "groups": [
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 7
+   },
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 7
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 2
+   }
+  ],
+  "types": [
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 4
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 3
+   },
+   {
+    "key": "security",
+    "label": "安全事件",
+    "n": 3
+   },
+   {
+    "key": "society",
+    "label": "社会民生",
+    "n": 3
+   },
+   {
+    "key": "business",
+    "label": "商业资本",
+    "n": 2
+   },
+   {
+    "key": "industry",
+    "label": "行业观察",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 6
+   },
+   {
+    "key": "me",
+    "label": "中东",
+    "n": 4
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 4
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 1
+   },
+   {
+    "key": "eu",
+    "label": "欧洲",
+    "n": 1
+   }
+  ],
+  "confirmed": [],
+  "confirmed_n": 0,
+  "source_kinds": [
+   {
+    "kind": "垂直媒体",
+    "n": 6
+   },
+   {
+    "kind": "市场化媒体",
+    "n": 5
+   },
+   {
+    "kind": "通讯社",
+    "n": 3
+   },
+   {
+    "kind": "公共媒体",
+    "n": 2
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 390,
+  "selected": 16,
+  "raw": 3012,
+  "clusters": 372,
+  "dedup": 389,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash ×12",
+  "llm_calls": 12,
+  "cost": 0.0366,
+  "generated_at": "2026-12-05 07:39",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-12-04",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-02",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-01",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-11-30",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-11-29",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-11-28",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-11-27",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-11-26",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-11-25",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-11-24",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-11-23",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-11-22",
+   "weekday": "周日"
+  }
+ ]
+}

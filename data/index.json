@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-03 18:37",
+ "updated": "2026-12-04 23:39",
  "issues": [
+  {
+   "date": "2026-12-05",
+   "weekday": "周六",
+   "issue_no": 40,
+   "one_liner": "今天值得看：刚刚，OpenAI、Anthropic…；比特币币值跌至 5 万美元",
+   "selected": 16,
+   "sources_ok": 26,
+   "groups": {
+    "ai": 7,
+    "world": 7,
+    "know": 2
+   },
+   "types": {
+    "world": 4,
+    "product": 3,
+    "security": 3,
+    "society": 3,
+    "business": 2,
+    "industry": 1
+   },
+   "regions": {
+    "cn": 6,
+    "me": 4,
+    "global": 4,
+    "us": 1,
+    "eu": 1
+   },
+   "head": "八家科技公司联合呼吁组织尽快迁移至后量子密码标准算法；MiniMax M4 发布并上线百度词元所模型市场。霍尔木兹海峡附近一架美军 F-16"
+  },
   {
    "date": "2026-12-04",
    "weekday": "周五",
@@ -1185,20 +1214,20 @@
   }
  ],
  "aggregate": {
-  "issues": 39,
-  "items": 624,
+  "issues": 40,
+  "items": 640,
   "first": "2026-10-26",
-  "last": "2026-12-04",
+  "last": "2026-12-05",
   "types": [
    {
     "key": "world",
     "label": "国际关系",
-    "n": 153
+    "n": 157
    },
    {
     "key": "product",
     "label": "产品发布",
-    "n": 108
+    "n": 111
    },
    {
     "key": "tech",
@@ -1208,7 +1237,7 @@
    {
     "key": "business",
     "label": "商业资本",
-    "n": 67
+    "n": 69
    },
    {
     "key": "other",
@@ -1223,7 +1252,7 @@
    {
     "key": "industry",
     "label": "行业观察",
-    "n": 45
+    "n": 46
    },
    {
     "key": "policy",
@@ -1233,39 +1262,39 @@
    {
     "key": "society",
     "label": "社会民生",
-    "n": 24
+    "n": 27
    },
    {
     "key": "security",
     "label": "安全事件",
-    "n": 19
+    "n": 22
    }
   ],
   "regions": [
    {
     "key": "cn",
     "label": "中国",
-    "n": 177
+    "n": 183
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 155
+    "n": 156
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 148
+    "n": 152
    },
    {
     "key": "me",
     "label": "中东",
-    "n": 70
+    "n": 74
    },
    {
     "key": "eu",
     "label": "欧洲",
-    "n": 48
+    "n": 49
    },
    {
     "key": "asia",
