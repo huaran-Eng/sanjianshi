@@ -1,0 +1,521 @@
+{
+ "date": "2026-12-06",
+ "date_cn": "12 月 6 日",
+ "weekday": "周日",
+ "issue_no": 41,
+ "one_liner": "今天值得看：【世界进行时】2026年12月4日；乌克兰首都遇袭已致2死 多方促俄确定和…",
+ "lede": "扫描 354 条，从 26/26 个可用来源里留下 16 条：国际局势 6 条 · AI 发展 5 条 · 不为人知的知识 3 条。",
+ "cover_image": "assets/img/086cad1a43946317.jpg",
+ "headline": [
+  {
+   "id": "086cad1a43946317",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "【世界进行时】2026年12月4日",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143313",
+   "published": "2026-12-04T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Graphics%20Library/24-00009ag_UNWeekly_YouTube_thumbnail_1280x720px_C.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/086cad1a43946317.jpg",
+   "summary": "联合国秘书长古特雷斯警告非洲之角饥饿威胁加剧。联合国人权报告指控以色列在黎巴嫩犯有战争罪和危害人类罪。加沙暴雨洪灾造成严重影响，国际刑事法院开庭审理菲律宾前总统杜特尔特案，《禁止核武器条约》缔约国举行首次审议会议。",
+   "why": "涵盖非洲之角饥荒预警、黎巴嫩战争罪指控、核武器条约审议等国际局势要点，符合读者对国际议题的关注。",
+   "tags": [
+    "国际局势",
+    "联合国",
+    "人道危机"
+   ],
+   "summary_mode": "llm",
+   "type": "world",
+   "region": "me",
+   "topic": "【世界进行时】2026年12月4日",
+   "type_label": "国际关系",
+   "region_label": "中东"
+  },
+  {
+   "id": "d14379e3187209c5",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "乌克兰首都遇袭已致2死 多方促俄确定和谈日期",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743203.shtml",
+   "published": "2026-12-05T11:03:17+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "乌克兰首都基辅当地时间4日遭弹道导弹和无人机袭击，造成至少2人死亡、12人受伤。欧盟、北约、乌克兰及五个欧洲国家的代表4日发表联合声明，呼吁俄罗斯尽快确定和平谈判的日期。美国代表并未签署该联合声明。",
+   "why": "这条消息涉及俄乌冲突和谈进展，属于国际局势要闻，可了解多方促谈的具体表态和美方未签声明的细节。",
+   "tags": [
+    "俄乌冲突",
+    "国际局势",
+    "和谈"
+   ],
+   "summary_mode": "llm",
+   "type": "world",
+   "region": "eu",
+   "topic": "乌克兰首都遇袭已致2死 多方促俄确定和谈日期",
+   "type_label": "国际关系",
+   "region_label": "欧洲"
+  },
+  {
+   "id": "ba443f528eb0bc09",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "大模型越强，机器人的“大脑”越不值钱",
+   "link": "https://www.tmtpost.com/8229539.html",
+   "published": "2026-12-05T16:01:34+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/mms_upload_image/2026/12/202612041934006b12a528cf096.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/ba443f528eb0bc09.jpg",
+   "summary": "DeepSeek、MiniMax、月之暗面近期密集招聘具身智能方向人才，岗位集中在“大脑”且规模不大，并优先要求真机经验。原文提到，GPT-6 Astra在RoboCurve实机测试中抓取方块放入碗的成功率为95%，上一代专用模型Fable 5.1为40%。原文还称，2026年10月具身智能融资33起、总额101亿元，较6月峰值308.92亿元下降67%。",
+   "why": "涉及AI大模型公司向具身智能“大脑”延伸的动向与融资降温数据，属于读者关注的AI发展议题。",
+   "tags": [
+    "具身智能",
+    "大模型",
+    "融资"
+   ],
+   "summary_mode": "llm",
+   "type": "tech",
+   "region": "cn",
+   "topic": "大模型越强，机器人的“大脑”越不值钱",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "08d70b3bc0c79170",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "云厂商和芯片厂商，开始互换身份",
+   "link": "https://www.tmtpost.com/8229993.html",
+   "published": "2026-12-05T18:38:32+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/05/416c8ddeb9bba3360ff90b320e21f87c_1796441035.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/08d70b3bc0c79170.jpg",
+   "summary": "亚马逊CEO安迪·贾西在第三季度财报电话会上表示，客户希望能在AWS之外使用Trainium芯片，亚马逊计划在2027年末推进这一安排。11月，微软宣布已在Azure实验室启动AMD Helios机架级AI计算方案的早期工作负载验证，并计划未来规模化部署。11月18日，微软和英特尔宣布扩大长期合作，微软将首次在Azure自研芯片中采用Intel Foundry的EMIB先进封装技术。",
+   "why": "涉及云厂商与芯片厂商的产业边界变化，属于国际科技产业动态，与读者关注的AI发展相关。",
+   "tags": [
+    "AI芯片",
+    "云计算",
+    "半导体"
+   ],
+   "summary_mode": "llm",
+   "type": "tech",
+   "region": "us",
+   "topic": "云厂商和芯片厂商，开始互换身份",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "e4f1804de5f3338f",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "伊朗外长：与美方谈判的所有渠道仍敞开",
+   "link": "https://www.jiemian.com/article/15412996.html",
+   "published": "2026-12-05T22:23:57+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "12月5日，伊朗外长阿拉格齐在多哈论坛表示，对伊朗而言「非战非和」的局面不可接受，当前局势无法长期持续。他说伊朗在保持防御准备的同时更倾向通过外交途径解决问题，是否继续这一进程取决于美国。他还表示，波斯湾地区安全须由区域内各国合作保障，美国主导的地区安全框架已经失败。",
+   "why": "涉及美伊谈判与波斯湾安全架构，属于国际局势类内容。",
+   "tags": [
+    "伊朗",
+    "美伊关系",
+    "波斯湾安全"
+   ],
+   "summary_mode": "llm",
+   "type": "world",
+   "region": "us",
+   "topic": "伊朗外长：与美方谈判的所有渠道仍敞开",
+   "type_label": "国际关系",
+   "region_label": "美国"
+  },
+  {
+   "id": "5b8f4a741e82f869",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "即梦上线全新桌面客户端，提供一站式 AI 创作体验",
+   "link": "https://www.leiphone.com/category/industrynews/w6xYSxHw91tx0Ixj.html",
+   "published": "2026-12-04T16:47:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261204/6b127e0a0585b.jpg?imageMogr2/quality/90",
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "img": "assets/img/5b8f4a741e82f869.jpg",
+   "summary": "12月3日，即梦AI上线全新桌面客户端，面向专业视频创作者，提供大屏高清创作、工程化项目管理、多任务批量生成能力。该客户端可联动飞书、百度网盘、ComfyUI、Blender等工具，并支持将画布、生成流和工作室的新产物以原始格式与质量自动保存在本地。目前桌面端已可通过官网下载，支持macOS与Windows系统。",
+   "why": "关注AI发展的读者可了解一款AI创作工具的产品形态与最新动向。",
+   "tags": [
+    "AI工具",
+    "即梦",
+    "桌面客户端"
+   ],
+   "summary_mode": "llm",
+   "type": "product",
+   "region": "cn",
+   "topic": "即梦上线全新桌面客户端，提供一站式 AI 创作体验",
+   "type_label": "产品发布",
+   "region_label": "中国"
+  },
+  {
+   "id": "40568373dafa6ee7",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "MiniMax M4模型上架百度词元所",
+   "link": "https://www.leiphone.com/category/industrynews/dptdLMaMcUDv90dX.html",
+   "published": "2026-12-04T15:57:00+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "12月4日，MiniMax新模型M4正式上线百度词元所模型市场。百度词元所已与MiniMax开展深度合作，开发者可在词元所接入原厂供应资源。据MiniMax官方介绍，M4拥有2.74万亿参数、单Token激活660亿参数、支持百万Token上下文的原生多模态模型。",
+   "why": "关注AI发展的读者可了解国内多模态大模型的最新上线与参数规模。",
+   "tags": [
+    "AI模型",
+    "MiniMax",
+    "百度词元所"
+   ],
+   "summary_mode": "llm",
+   "type": "tech",
+   "region": "cn",
+   "topic": "MiniMax M4模型上架百度词元所",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "02418d53463373b8",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "特朗普谈对伊军事行动：选举受损是“小代价”，暗示不排除再次动武",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743403.shtml",
+   "published": "2026-12-05T18:39:46+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "中新网 12月5日电 据《纽约时报》等美媒报道，当地时间4日，美国总统特朗普为对伊朗采取军事行动辩护，称即使这一行动对共和党中期选举造成不利影响，也是值得付出的“小代价”，并暗示美国可能再次对伊朗发动军事打击。据报道，特朗普表示，“我们不得不进行那次行动……即使这对选举产生不利影响。这是很小的代价。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "us",
+   "topic": "特朗普谈对伊军事行动：选举受损是“小代价”，暗示不排除再",
+   "type_label": "国际关系",
+   "region_label": "美国"
+  }
+ ],
+ "quick": [
+  {
+   "title": "胡塞武装：若沙特袭击也门萨那，将打击利雅得",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15413010.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "fa918a0b1b28040f",
+   "type": "business",
+   "type_label": "商业资本",
+   "region": "me",
+   "region_label": "中东"
+  },
+  {
+   "title": "Quoting Joint statement from OpenAI and Anthropic",
+   "title_cn": "引用OpenAI与Anthropic联合声明",
+   "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+   "source_name": "Simon Willison",
+   "source_kind": "个人",
+   "id": "bca1db1fc9fdca31",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "俄外交部：美国太空霸权图谋藏不住了",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-05/10743178.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "82d2d9254ff63b3d",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "花上万元找“求职教练”，我被坑惨了",
+   "title_cn": "",
+   "link": "https://www.tmtpost.com/8230129.html",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "id": "a682614812d737c0",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "Claude预训练loss曲线公开！烧掉的算力远低预期",
+   "title_cn": "",
+   "link": "https://www.qbitai.com/2026/12/515539.html",
+   "source_name": "量子位",
+   "source_kind": "垂直媒体",
+   "id": "7ad7ae7d7fd27b93",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "利比亚人权捍卫者拉姆卢姆获联合国难民署南森难民奖",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143308",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "e9f7a203373049f5",
+   "type": "other",
+   "type_label": "其他",
+   "region": "global",
+   "region_label": "全球"
+  }
+ ],
+ "challenge": {
+  "question": "Joint statement from Ope",
+  "a": "OpenAI December 5, 2026 Security Joint statement from OpenAI and Anthropic on recent advances in cryptography Share In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found ",
+  "b": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics ",
+  "diff": "两家来源类型不同（厂商官方 / 社区），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "83ac6b8c17afa8f1",
+    "source_id": "openai_blog",
+    "source_name": "OpenAI 官方博客",
+    "source_kind": "厂商官方",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "published": "2026-12-05T17:00:00+08:00",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+    "type": "tech",
+    "region": "us",
+    "topic": "Joint statement from OpenAI ",
+    "type_label": "技术进展",
+    "region_label": "美国"
+   },
+   {
+    "id": "a1deb665a706c588",
+    "source_id": "hn_front",
+    "source_name": "Hacker News 首页",
+    "source_kind": "社区",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "link": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "published": "2026-12-06T01:22:31+08:00",
+    "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+    "type": "tech",
+    "region": "us",
+    "topic": "Joint statement from Anthrop",
+    "type_label": "技术进展",
+    "region_label": "美国"
+   }
+  ],
+  "kind": "同一事件"
+ },
+ "counts": {
+  "world": 6,
+  "ai": 5,
+  "know": 3,
+  "other": 2
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 354 条原始条目，26/26 个来源可用。按方向：国际局势 6 条、AI 发展 5 条、不为人知的知识 3 条。按事件类型：技术进展 7 条、国际关系 5 条、产品发布 2 条等。按地区：美国 8 条、中国 4 条、中东 2 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 6
+   },
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 5
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 3
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 7
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 5
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 2
+   },
+   {
+    "key": "business",
+    "label": "商业资本",
+    "n": 1
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 8
+   },
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 4
+   },
+   {
+    "key": "me",
+    "label": "中东",
+    "n": 2
+   },
+   {
+    "key": "eu",
+    "label": "欧洲",
+    "n": 1
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 1
+   }
+  ],
+  "confirmed": [
+   {
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "n": 2
+   }
+  ],
+  "confirmed_n": 1,
+  "source_kinds": [
+   {
+    "kind": "市场化媒体",
+    "n": 5
+   },
+   {
+    "kind": "通讯社",
+    "n": 3
+   },
+   {
+    "kind": "垂直媒体",
+    "n": 3
+   },
+   {
+    "kind": "公共媒体",
+    "n": 2
+   },
+   {
+    "kind": "个人",
+    "n": 1
+   },
+   {
+    "kind": "厂商官方",
+    "n": 1
+   },
+   {
+    "kind": "社区",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 354,
+  "selected": 16,
+  "raw": 3001,
+  "clusters": 335,
+  "dedup": 353,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash ×13",
+  "llm_calls": 13,
+  "cost": 0.0368,
+  "generated_at": "2026-12-06 06:55",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-12-05",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-04",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-02",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-01",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-11-30",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-11-29",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-11-28",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-11-27",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-11-26",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-11-25",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-11-24",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-11-23",
+   "weekday": "周一"
+  }
+ ]
+}
