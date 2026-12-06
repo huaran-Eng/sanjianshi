@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-05 22:55",
+ "updated": "2026-12-06 23:04",
  "issues": [
+  {
+   "date": "2026-12-07",
+   "weekday": "周一",
+   "issue_no": 42,
+   "one_liner": "今天值得看：AI巨头发现加密漏洞：密码信任崩塌；阿曼湾多艘油轮接连遭袭，霍尔木兹海峡安…",
+   "selected": 16,
+   "sources_ok": 26,
+   "groups": {
+    "ai": 7,
+    "world": 5,
+    "know": 2,
+    "other": 2
+   },
+   "types": {
+    "world": 5,
+    "security": 4,
+    "tech": 3,
+    "research": 2,
+    "product": 1,
+    "society": 1
+   },
+   "regions": {
+    "me": 7,
+    "global": 7,
+    "cn": 1,
+    "us": 1
+   },
+   "head": "OpenAI与Anthropic称测试未发布模型时发现密码技术缺陷。阿曼湾72小时内发生5起油轮遇袭，美军称使一艘油轮丧失航行能力，伊朗外长"
+  },
   {
    "date": "2026-12-06",
    "weekday": "周日",
@@ -1243,25 +1272,25 @@
   }
  ],
  "aggregate": {
-  "issues": 41,
-  "items": 656,
+  "issues": 42,
+  "items": 672,
   "first": "2026-10-26",
-  "last": "2026-12-06",
+  "last": "2026-12-07",
   "types": [
    {
     "key": "world",
     "label": "国际关系",
-    "n": 162
+    "n": 167
    },
    {
     "key": "product",
     "label": "产品发布",
-    "n": 113
+    "n": 114
    },
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 83
+    "n": 86
    },
    {
     "key": "business",
@@ -1276,7 +1305,7 @@
    {
     "key": "research",
     "label": "研究进展",
-    "n": 46
+    "n": 48
    },
    {
     "key": "industry",
@@ -1291,34 +1320,34 @@
    {
     "key": "society",
     "label": "社会民生",
-    "n": 27
+    "n": 28
    },
    {
     "key": "security",
     "label": "安全事件",
-    "n": 22
+    "n": 26
    }
   ],
   "regions": [
    {
     "key": "cn",
     "label": "中国",
-    "n": 187
+    "n": 188
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 164
+    "n": 165
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 153
+    "n": 160
    },
    {
     "key": "me",
     "label": "中东",
-    "n": 76
+    "n": 83
    },
    {
     "key": "eu",
