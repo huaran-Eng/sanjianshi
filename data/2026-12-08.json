@@ -1,0 +1,525 @@
+{
+ "date": "2026-12-08",
+ "date_cn": "12 月 8 日",
+ "weekday": "周二",
+ "issue_no": 43,
+ "one_liner": "英伟达、OpenAI和微软正组建涉及人工智能的联盟。",
+ "lede": "扫描 356 条，从 26/26 个可用来源里留下 16 条：国际局势 5 条 · AI 发展 8 条 · 不为人知的知识 1 条。",
+ "cover_image": "",
+ "headline": [
+  {
+   "id": "f0957c65a9ec4f3b",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "涉人工智能，英伟达、OpenAI和微软正组建联盟",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744723.shtml",
+   "published": "2026-12-08T11:48:51+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "据路透社12月7日报道，英伟达、微软和OpenAI正组建一个联盟，帮助用户在不同人工智能智能体之间交换数据。相关公司已发布公开信，邀请其他公司加入这一倡议。生产力软件初创公司Notion也参与其中。",
+   "why": "直接涉及AI智能体之间的数据互通这一基础设施层面的动向，符合你对AI发展的关注。",
+   "tags": [
+    "AI",
+    "英伟达",
+    "OpenAI"
+   ],
+   "summary_mode": "llm",
+   "type": "business",
+   "region": "global",
+   "topic": "三家AI巨头组建联盟",
+   "type_label": "商业资本",
+   "region_label": "全球"
+  },
+  {
+   "id": "6c8e86a9fafef017",
+   "source_id": "solidot",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "title": "算得快不如不要算 - SonicBoom-0.1.0 发布",
+   "link": "https://www.solidot.org/story?sid=86106",
+   "published": "2026-12-08T12:57:54+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "标题显示 SonicBoom-0.1.0 已发布。正文内容只有站点版权声明、备案号与举报联系方式，未说明该版本的功能、变化或发布原因。原文未说明其他信息。",
+   "why": "标题可能与读者关注的技术/AI 领域有关，但原文未提供任何实质细节，实际可了解的信息很少。",
+   "tags": [
+    "软件发布",
+    "信息缺失"
+   ],
+   "summary_mode": "llm",
+   "type": "product",
+   "region": "global",
+   "topic": "SonicBoom版本发布",
+   "type_label": "产品发布",
+   "region_label": "全球"
+  },
+  {
+   "id": "bb08d6f09f8f4b46",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "北约秘书长：俄要求北约撤出东欧“绝对不可接受”",
+   "link": "https://www.jiemian.com/article/15421011.html",
+   "published": "2026-12-08T12:16:28+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "北约秘书长吕特12月7日接受采访时称，俄乌和平谈判不会涉及北约在其东部成员国的军事部署问题。他表示，俄罗斯要求北约撤出东欧“绝对不可接受”。据《政治报·欧洲版》报道，吕特称俄方这一诉求“不会被提上议程”，北约在东翼前沿地区的军队和武器部署“不在谈判范围内”。",
+   "why": "涉及俄乌谈判与北约东翼部署的明确表态，属于国际局势中谈判边界的关键信息。",
+   "tags": [
+    "国际局势",
+    "俄乌谈判",
+    "北约"
+   ],
+   "summary_mode": "llm",
+   "type": "world",
+   "region": "eu",
+   "topic": "北约拒绝俄撤军要求",
+   "type_label": "国际关系",
+   "region_label": "欧洲"
+  }
+ ],
+ "featured": [
+  {
+   "id": "a97212c82c586305",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "物理AI第一章，为什么是智驾？",
+   "link": "https://www.tmtpost.com/8232555.html",
+   "published": "2026-12-08T13:27:16+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/3b1aa9b2a480d5861fde16543e1f7d2f_1796707642.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/a97212c82c586305.jpg",
+   "summary": "物理AI成为热门概念，上半年国内具身智能赛道融资额接近1000亿元，超过2025年全年，百亿估值独角兽从3家增至至少22家。原文称，同时做到“大脑+本体”一体化并跑出规模化商业场景的玩家几乎只有智能驾驶一类。国内智驾算法赛道已收敛为车企全栈自研、独立第三方算法商、芯片+算法平台三类主体，第三方阵营份额已接近一半。",
+   "why": "涉及AI落地方向与国际智驾竞争格局，适合关注AI发展和国际局势的读者。",
+   "tags": [
+    "物理AI",
+    "智能驾驶",
+    "AI产业"
+   ],
+   "summary_mode": "llm",
+   "type": "industry",
+   "region": "cn",
+   "topic": "物理AI与智驾赛道",
+   "type_label": "行业观察",
+   "region_label": "中国"
+  },
+  {
+   "id": "108cbfbb9f4b86ae",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "特朗普：永远不会忘记日本偷袭珍珠港",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744751.shtml",
+   "published": "2026-12-08T12:41:02+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "12月7日，特朗普在社交媒体发文，纪念珍珠港遇袭85周年，称缅怀遇难者、永远不会忘记。原文提到，今年3月19日特朗普在白宫会晤日本首相高市早苗时，曾把美国袭击伊朗与日本偷袭珍珠港相提并论。另据共同社报道，特朗普2018年与安倍晋三会谈时也提过珍珠港袭击。",
+   "why": "涉及美国与日本领导人互动及二战历史话题，属国际局势动态。",
+   "tags": [
+    "国际局势",
+    "美日关系",
+    "珍珠港"
+   ],
+   "summary_mode": "llm",
+   "type": "world",
+   "region": "us",
+   "topic": "特朗普纪念珍珠港",
+   "type_label": "国际关系",
+   "region_label": "美国"
+  },
+  {
+   "id": "741ad9cace037a9b",
+   "source_id": "sspai",
+   "source_name": "少数派",
+   "source_kind": "社区",
+   "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+   "link": "https://sspai.com/post/120065",
+   "published": "2026-12-08T11:09:47+08:00",
+   "image_url": "https://rssfile.sspai.com/2026/12/05/7000133a5750e4e6c57edf9549dc08e5.jpg?imageMogr2/auto-orient/ignore-error/1",
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "img": "assets/img/741ad9cace037a9b.jpg",
+   "summary": "作者在少数派分享自己综述论文投稿的经历：稿件先经导师审核，来来回回修改多轮，导师指出表述不规范、小标题AI味重、空行与表格冗余、机理图逻辑不清等问题。投稿后两位审稿人共列出14条返修意见，其中不少是参考文献编号跳号、文末多出未引用文献、菌株英文名首次出现即用缩写、核心名词全篇叫法不统一等投稿前本可自行解决的小问题。作者据此整理出一套投稿前核查与改稿办法，使用现成的Word、Zotero和免费版ChatGPT，先建归档文件夹并用ChatGPT检查逻辑，再处理排版与引文。",
+   "why": "这篇讲的是投稿前自查与返修的具体方法，属于可复用的方法论，不是明星八卦。",
+   "tags": [
+    "论文投稿",
+    "写作方法",
+    "工具使用"
+   ],
+   "summary_mode": "llm",
+   "type": "other",
+   "region": "cn",
+   "topic": "论文投稿返修经验",
+   "type_label": "其他",
+   "region_label": "中国"
+  },
+  {
+   "id": "cba8eac3a47422ac",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "STEPX Neo 升级支持微信 A2A 能力：一句话让个人智能体给微信联系人发消息、打电话",
+   "link": "https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html",
+   "published": "2026-12-08T11:11:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261208/6b1774f5cc301.png?imageView2/2/w/740",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/cba8eac3a47422ac.jpg",
+   "summary": "阶跃终端旗下大模型原生智能体手机 STEPX Neo 正式支持微信 A2A 能力，经用户授权并确认后，个人智能体阶跃 Amoo 可以一句话向微信联系人发送消息、发起语音或视频通话。目前微信、QQ 音乐、微信读书、WorkBuddy 等腾讯产品均已接入阶跃 Amoo。AI 终端原生开发工具 Step Studio 上线移动端，阶跃全新旗舰模型 Step 5 也已接入 Step Studio。",
+   "why": "与读者关注的 AI 发展相关，呈现智能体终端与微信等应用打通的具体进展。",
+   "tags": [
+    "AI 智能体",
+    "STEPX Neo",
+    "微信"
+   ],
+   "summary_mode": "llm",
+   "type": "product",
+   "region": "cn",
+   "topic": "智能体接入微信能力",
+   "type_label": "产品发布",
+   "region_label": "中国"
+  },
+  {
+   "id": "b092cbb78d792e9b",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "泽连斯基：无法判断特朗普是不是“朋友”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744602.shtml",
+   "published": "2026-12-08T07:18:12+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "乌克兰总统泽连斯基12月7日在英国访问期间表示，美国应停止在俄乌之间采取平衡的外交策略，果断支持乌克兰。他说，乌克兰需要特朗普政府通过制裁和向乌克兰交付武器等方式对俄罗斯施压。谈及特朗普，泽连斯基称无法判断他是不是“朋友”。",
+   "why": "这条消息涉及美国对俄乌政策的走向，属于国际局势的重要变动。",
+   "tags": [
+    "俄乌",
+    "美乌关系",
+    "国际局势"
+   ],
+   "summary_mode": "llm",
+   "type": "world",
+   "region": "eu",
+   "topic": "泽连斯基谈特朗普",
+   "type_label": "国际关系",
+   "region_label": "欧洲"
+  }
+ ],
+ "quick": [
+  {
+   "title": "国产大模型的天花板，不该由英伟达决定",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1699315?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "0c9c2f75a0750102",
+   "type": "industry",
+   "type_label": "行业观察",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "日本考虑对富士山非登山季直升机救援收费",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15421094.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "ed72c63173f7b50f",
+   "type": "society",
+   "type_label": "社会民生",
+   "region": "asia",
+   "region_label": "亚太"
+  },
+  {
+   "title": "阿里来跟字节的Seedance抢生意了",
+   "title_cn": "",
+   "link": "https://www.tmtpost.com/8232182.html",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "id": "01294a05ff5feae8",
+   "type": "industry",
+   "type_label": "行业观察",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "How A.I. Is Transforming Schools in China",
+   "title_cn": "人工智能如何改变中国的学校",
+   "link": "https://www.nytimes.com/video/world/asia/100000011215193/china-schools-ai-changes.html",
+   "source_name": "NYT World",
+   "source_kind": "市场化媒体",
+   "id": "9c8db6e9f02f2491",
+   "type": "society",
+   "type_label": "社会民生",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "OmAI正式发布面向物理AI的VLX-Decide决策模型，构建完整端侧通用大脑底座",
+   "title_cn": "",
+   "link": "https://www.qbitai.com/2026/12/515914.html",
+   "source_name": "量子位",
+   "source_kind": "垂直媒体",
+   "id": "a898e84ce64ed34a",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "中国模型的大规模 RL 终于跑通了",
+   "title_cn": "",
+   "link": "https://www.leiphone.com/category/ai/v8xO6mPq2kFyRJ0N.html",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "id": "92915d4b67f6882f",
+   "type": "research",
+   "type_label": "研究进展",
+   "region": "cn",
+   "region_label": "中国"
+  }
+ ],
+ "challenge": {
+  "question": "日本2027财年防卫费或突破10万亿日元创新高 ",
+  "a": "中新网 12月8日电 据日本共同社援引相关人士7日报道，日本政府已开始协调2027财年防卫省预算案，规模或将突破10万亿日元，创历史新高。报道称，此前，日本防卫省提出的预算申请约为8.9万亿日元，但政府将批准未列明具体金额的“事项要求”项目，因此总金额将增加。",
+  "b": "日本2027财年防卫费或超10万亿日元|界面新闻 · 快讯 天下快讯 日本2027财年防卫费或超10万亿日元 原创新闻 界面快报 · 来源：界面新闻 据日本媒体12月7日报道，相关人士透露，日本政府已就2027财年防卫省预算案规模展开协调，拟将其定为10万亿日元以上，创历史新高。报道称，此前防卫省提出的预算申请约为8.9万亿日元，但日本政府方面决定批准部分未标明具体金额的项目并追加预算，包括用于导弹制导的“战术人工智能卫星”验证机试制等",
+  "diff": "两家来源类型不同（通讯社 / 市场化媒体），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "aaa6f86db2af7b75",
+    "source_id": "chinanews_world",
+    "source_name": "中国新闻网·国际",
+    "source_kind": "通讯社",
+    "title": "日本2027财年防卫费或突破10万亿日元创新高 民众广泛担忧",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-08/10744615.shtml",
+    "published": "2026-12-08T08:10:13+08:00",
+    "image_url": null,
+    "type": "world",
+    "region": "asia",
+    "topic": "日本防卫费拟创新高",
+    "type_label": "国际关系",
+    "region_label": "亚太"
+   },
+   {
+    "id": "35687aa937c33a7f",
+    "source_id": "jiemian",
+    "source_name": "界面新闻",
+    "source_kind": "市场化媒体",
+    "title": "日本2027财年防卫费或超10万亿日元",
+    "link": "https://www.jiemian.com/article/15421203.html",
+    "published": "2026-12-08T13:15:08+08:00",
+    "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+    "type": "world",
+    "region": "asia",
+    "topic": "日本防卫预算超10万亿",
+    "type_label": "国际关系",
+    "region_label": "亚太"
+   }
+  ],
+  "kind": "同一事件"
+ },
+ "counts": {
+  "ai": 8,
+  "world": 5,
+  "know": 1,
+  "other": 2
+ },
+ "report": {
+  "mode": "llm",
+  "overview": "本期AI条目集中：英伟达、微软、OpenAI组建智能体数据交换联盟，阿里与字节在视频生成模型上竞争，端侧决策模型发布。国际方面，北约秘书长回应俄方撤军要求，泽连斯基谈特朗普，日本防卫费拟创新高。",
+  "signals": [
+   "AI条目占比高，联盟、模型发布与厂商竞争同现",
+   "地缘政治条目集中于俄乌谈判与北约东翼部署",
+   "日本条目涉及防卫预算与救援收费两类事务"
+  ],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 8
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 5
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 1
+   }
+  ],
+  "types": [
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 5
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 3
+   },
+   {
+    "key": "industry",
+    "label": "行业观察",
+    "n": 3
+   },
+   {
+    "key": "society",
+    "label": "社会民生",
+    "n": 2
+   },
+   {
+    "key": "business",
+    "label": "商业资本",
+    "n": 1
+   },
+   {
+    "key": "research",
+    "label": "研究进展",
+    "n": 1
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 8
+   },
+   {
+    "key": "asia",
+    "label": "亚太",
+    "n": 3
+   },
+   {
+    "key": "eu",
+    "label": "欧洲",
+    "n": 2
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 2
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 1
+   }
+  ],
+  "confirmed": [
+   {
+    "title": "日本2027财年防卫费或突破10万亿日元创新高 民众广泛担忧",
+    "n": 2
+   }
+  ],
+  "confirmed_n": 1,
+  "source_kinds": [
+   {
+    "kind": "市场化媒体",
+    "n": 6
+   },
+   {
+    "kind": "垂直媒体",
+    "n": 5
+   },
+   {
+    "kind": "通讯社",
+    "n": 4
+   },
+   {
+    "kind": "社区",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 356,
+  "selected": 16,
+  "raw": 3012,
+  "clusters": 336,
+  "dedup": 349,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash ×13",
+  "llm_calls": 13,
+  "cost": 0.0386,
+  "generated_at": "2026-12-08 13:32",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-12-07",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-04",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-02",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-01",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-11-30",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-11-29",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-11-28",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-11-27",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-11-26",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-11-25",
+   "weekday": "周三"
+  }
+ ]
+}
