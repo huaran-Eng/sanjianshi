@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-08 05:32",
+ "updated": "2026-12-09 02:17",
  "issues": [
+  {
+   "date": "2026-12-09",
+   "weekday": "周三",
+   "issue_no": 44,
+   "one_liner": "今天值得看：连夜实测 Nano Banana 3…；苹果想让别家Agent给Siri当“小…",
+   "selected": 16,
+   "sources_ok": 25,
+   "groups": {
+    "ai": 9,
+    "world": 4,
+    "know": 3
+   },
+   "types": {
+    "tech": 8,
+    "policy": 3,
+    "research": 2,
+    "product": 1,
+    "security": 1,
+    "other": 1
+   },
+   "regions": {
+    "global": 8,
+    "cn": 4,
+    "us": 3,
+    "eu": 1
+   },
+   "head": "本期入选 16 条，扫描 371 条原始条目，25/26 个来源可用。按方向：国际局势 4 条、AI 发展 9 条、不为人知的知识 3 条。"
+  },
   {
    "date": "2026-12-08",
    "weekday": "周二",
@@ -1303,10 +1331,10 @@
   }
  ],
  "aggregate": {
-  "issues": 43,
-  "items": 688,
+  "issues": 44,
+  "items": 704,
   "first": "2026-10-26",
-  "last": "2026-12-08",
+  "last": "2026-12-09",
   "types": [
    {
     "key": "world",
@@ -1316,12 +1344,12 @@
    {
     "key": "product",
     "label": "产品发布",
-    "n": 117
+    "n": 118
    },
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 86
+    "n": 94
    },
    {
     "key": "business",
@@ -1331,12 +1359,12 @@
    {
     "key": "other",
     "label": "其他",
-    "n": 54
+    "n": 55
    },
    {
     "key": "research",
     "label": "研究进展",
-    "n": 49
+    "n": 51
    },
    {
     "key": "industry",
@@ -1346,7 +1374,7 @@
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 34
+    "n": 37
    },
    {
     "key": "society",
@@ -1356,24 +1384,24 @@
    {
     "key": "security",
     "label": "安全事件",
-    "n": 26
+    "n": 27
    }
   ],
   "regions": [
    {
     "key": "cn",
     "label": "中国",
-    "n": 196
-   },
-   {
-    "key": "us",
-    "label": "美国",
-    "n": 166
+    "n": 200
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 162
+    "n": 170
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 169
    },
    {
     "key": "me",
@@ -1383,7 +1411,7 @@
    {
     "key": "eu",
     "label": "欧洲",
-    "n": 52
+    "n": 53
    },
    {
     "key": "asia",

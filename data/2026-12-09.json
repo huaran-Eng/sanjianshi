@@ -1,0 +1,492 @@
+{
+ "date": "2026-12-09",
+ "date_cn": "12 月 9 日",
+ "weekday": "周三",
+ "issue_no": 44,
+ "one_liner": "今天值得看：连夜实测 Nano Banana 3…；苹果想让别家Agent给Siri当“小…",
+ "lede": "扫描 371 条，从 25/26 个可用来源里留下 16 条：国际局势 4 条 · AI 发展 9 条 · 不为人知的知识 3 条。",
+ "cover_image": "assets/img/1f596e944ccc1604.jpg",
+ "headline": [
+  {
+   "id": "1f596e944ccc1604",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」",
+   "link": "https://www.ifanr.com/1699718?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-09T10:05:18+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/12345-scaled.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/1f596e944ccc1604.jpg",
+   "summary": "尽管现在的 ChatGPT 时不时降智，但对于不少仍然保留订阅的用户来说，ChatGPT Images 2.6 依旧是一个很难割舍的理由。而现在，它迎来了一位重量级挑战者。就在刚刚，谷歌正式发布了新一代图像生成模型 Nano Banana 3，同时对 Gemini 的图像创作体验进行了全面改版。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "连夜实测 Nano Banana 3：质感不如 Chat",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "0adf26e9e9b11da0",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "苹果想让别家Agent给Siri当“小弟”",
+   "link": "https://www.tmtpost.com/8233348.html",
+   "published": "2026-12-09T09:56:54+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/2r34qtwhtrdn3.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/0adf26e9e9b11da0.jpg",
+   "summary": "文 | 字母AI Siri也要发展自己的“兵”了？古尔曼披露，苹果内部讨论过开一家AI智能体商店。按其中一种设想，各家App的AI助手会随App一起安装，用户有事先找Siri，再由Siri把任务交给相应的助手。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "苹果想让别家Agent给Siri当“小弟”",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "2f608e9985004a81",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "在个人终端上思考与行动｜MiniCPM5-15B-A2.5B 原生端侧智能体基座发布并开源",
+   "link": "https://www.leiphone.com/category/industrynews/k5KO6rkPvXUdDznE.html",
+   "published": "2026-12-08T14:29:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261208/6b17993ebd462.jpg?imageView2/2/w/740",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/2f608e9985004a81.jpg",
+   "summary": "在真实世界的工作流中，无论是构建一个代码工程，还是推进一项多阶段研究，模型面对的都不是单步的问答，而是环环相扣的决策链条。没有强大的推理作为支撑，长程规划极易在连续的交互中偏离轨道；而缺乏对真实工具环境的广泛经验，精妙的推演也只能停留在纸面。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "在个人终端上思考与行动｜MiniCPM5-15B-A2.",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  }
+ ],
+ "featured": [
+  {
+   "id": "0c9c2f75a0750102",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "国产大模型的天花板，不该由英伟达决定",
+   "link": "https://www.ifanr.com/1699315?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-07T18:47:24+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/deepseekminimax.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/0c9c2f75a0750102.jpg",
+   "summary": "上个月，我们在讨论 AI 算力问题时，提到了一个不太乐观的判断：如果算力规模跟不上海外厂商的增长速度，国产大模型原本三个月就能完成的追赶，未来可能需要六个月，甚至九个月。但最近发布的 MiniMax M4，又让我们看到了一点逆袭的希望。在 Artificial Analysis 的智能指数榜单上，MiniMax M4 已经追平了 Kimi K3.1 Pro。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "国产大模型的天花板，不该由英伟达决定",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "5e80f7e43a994ff0",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "美财政部制裁协助伊朗的全球运输网络",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745237.shtml",
+   "published": "2026-12-09T08:10:27+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "中新社 华盛顿12月8日电 美国财政部外国资产控制办公室当地时间8日宣布，对一个协助伊朗的全球非法运输网络实施制裁，包括与该网络相关的个人、实体和船只。美国财政部在声明中说，该运输网络负责人是一名俄罗斯籍商人。该网络通过由掩护公司和货运代理组成的网络，协助伊朗运输了价值数亿美元的石油。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "us",
+   "topic": "美财政部制裁协助伊朗的全球运输网络",
+   "type_label": "政策监管",
+   "region_label": "美国"
+  },
+  {
+   "id": "f95cd67e0d86cb80",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "马克龙宣布法国将新建8座核反应堆",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-09/10745240.shtml",
+   "published": "2026-12-09T08:10:33+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "summary": "中新社 巴黎12月8日电 (记者 李洋)法国总统马克龙当地时间8日宣布，法国将新建8座核反应堆，以减少对石油能源的依赖，加速能源转型。马克龙当天主持召开国家核能政策委员会会议后宣布，会议通过新建8座核反应堆的决定。他将这项涉及数百亿欧元投资、需招募数万名员工的建设计划形容为一项宏大的能源项目，并认为有关项目关系到提升竞争力、创造就业机会、应对气候变化以及低碳化进程。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "eu",
+   "topic": "马克龙宣布法国将新建8座核反应堆",
+   "type_label": "政策监管",
+   "region_label": "欧洲"
+  },
+  {
+   "id": "cba8eac3a47422ac",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "STEPX Neo 升级支持微信 A2A 能力：一句话让个人智能体给微信联系人发消息、打电话",
+   "link": "https://www.leiphone.com/category/industrynews/KbgPqacP88IniAfN.html",
+   "published": "2026-12-08T11:11:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261208/6b1774f5cc301.png?imageView2/2/w/740",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/cba8eac3a47422ac.jpg",
+   "summary": "12 月 8 日消息，阶跃终端旗下大模型原生智能体手机 STEPX Neo 正式支持微信 A2A 能力。经用户授权并确认后，个人智能体阶跃 Amoo 可以一句话向微信联系人发送消息、发起语音或视频通话。发布以来，STEPX Neo 保持高频升级，产品能力与生态边界持续拓展，作为 AI 时代智能体终端的进化样本，持续为用户带来更好的使用体验。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "STEPX Neo 升级支持微信 A2A 能力：一句话让",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  },
+  {
+   "id": "db3a13807c68cd76",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "古特雷斯：必须捍卫国际人道法 反对以强凌弱",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143319",
+   "published": "2026-12-07T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/07-12-2026-SG-Humanity-in-War.png/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/db3a13807c68cd76.jpg",
+   "summary": "联合国秘书长古特雷斯周一在约旦举行的“战争中的人道主义”高级别会议上表示，国际人道法正面临全面攻击，平民、医院和人道主义工作者不断遭受伤害，人道主义援助受到阻挠。他呼吁各国捍卫国际人道法，确保权力服从法律，不能让“以强凌弱”取代法治。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "security",
+   "region": "global",
+   "topic": "古特雷斯：必须捍卫国际人道法 反对以强凌弱",
+   "type_label": "安全事件",
+   "region_label": "全球"
+  }
+ ],
+ "quick": [
+  {
+   "title": "全维推演（15）｜基质‑意识符号映射假说：推(TUI)的拓扑、总线与演化范式",
+   "title_cn": "",
+   "link": "https://www.leiphone.com/category/industrynews/twPJlZof6kkwa1kw.html",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "id": "8b6c546854f74e41",
+   "type": "research",
+   "type_label": "研究进展",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "算得快不如不要算 - SonicBoom-0.1.0 发布",
+   "title_cn": "",
+   "link": "https://www.solidot.org/story?sid=86106",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "id": "6c8e86a9fafef017",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "安理会审议伊朗核问题 中俄与美英法德立场分歧明显",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143324",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "ad9751209f086844",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "论文写完只是开始：一份帮你少走弯路的投稿前核查与返修指南",
+   "title_cn": "",
+   "link": "https://sspai.com/post/120065",
+   "source_name": "少数派",
+   "source_kind": "社区",
+   "id": "741ad9cace037a9b",
+   "type": "research",
+   "type_label": "研究进展",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "DeepSeek连续落子！机器人板块翻红，机构：2027年关注物理AI主线",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15424959.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "68af76ee8c6e2766",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "US says Iran’s economic collapse in ‘acceleration phase’",
+   "title_cn": "",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/us-says-irans-economic-collapse-in-acceleration?traffic_source=rss",
+   "source_name": "Al Jazeera",
+   "source_kind": "通讯社",
+   "id": "470276baaadfe3cf",
+   "type": "other",
+   "type_label": "其他",
+   "region": "global",
+   "region_label": "全球"
+  }
+ ],
+ "challenge": {
+  "question": "阿里HappyWan45秒的胜利，和视频模型算不",
+  "a": "文 | 商业秀 12月8日凌晨，阿里巴巴发布了新一代视频生成大模型HappyWan，号称全球首个45秒。公开的价格是480P每秒0.3元，720P0.6元，1080P1.2元。",
+  "b": "国产模型接连迎来好消息。前几天 MiniMax M4 刷屏，圈里都在说「闫俊杰是个内行」。",
+  "diff": "两家来源类型不同（市场化媒体 / 垂直媒体），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "28cc19b71751f950",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体",
+    "source_kind": "市场化媒体",
+    "title": "阿里HappyWan45秒的胜利，和视频模型算不过来的账",
+    "link": "https://www.tmtpost.com/8232971.html",
+    "published": "2026-12-08T17:51:55+08:00",
+    "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/675859f3.png",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "cn",
+    "topic": "阿里HappyWan45秒的胜利，和视频模型算不过来的账",
+    "type_label": "技术进展",
+    "region_label": "中国"
+   },
+   {
+    "id": "c264eb1c5820cd1c",
+    "source_id": "ifanr",
+    "source_name": "爱范儿",
+    "source_kind": "垂直媒体",
+    "title": "LibTV 再度首发视频模型：HappyWan 45 秒一镜到底，杀入 AI 视频新顶流",
+    "link": "https://www.ifanr.com/1699511?utm_source=rss&utm_medium=rss&utm_campaign",
+    "published": "2026-12-08T10:34:14+08:00",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1796695981078-1.jpg",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "product",
+    "region": "cn",
+    "topic": "LibTV 再度首发视频模型：HappyWan 45 秒",
+    "type_label": "产品发布",
+    "region_label": "中国"
+   }
+  ],
+  "kind": "两个视角"
+ },
+ "counts": {
+  "ai": 9,
+  "world": 4,
+  "know": 3
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 371 条原始条目，25/26 个来源可用。按方向：国际局势 4 条、AI 发展 9 条、不为人知的知识 3 条。按事件类型：技术进展 8 条、政策监管 3 条、研究进展 2 条等。按地区：全球 8 条、中国 4 条、美国 3 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 9
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 4
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 3
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 8
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 3
+   },
+   {
+    "key": "research",
+    "label": "研究进展",
+    "n": 2
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 1
+   },
+   {
+    "key": "security",
+    "label": "安全事件",
+    "n": 1
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 8
+   },
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 4
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 3
+   },
+   {
+    "key": "eu",
+    "label": "欧洲",
+    "n": 1
+   }
+  ],
+  "confirmed": [],
+  "confirmed_n": 0,
+  "source_kinds": [
+   {
+    "kind": "垂直媒体",
+    "n": 7
+   },
+   {
+    "kind": "市场化媒体",
+    "n": 3
+   },
+   {
+    "kind": "通讯社",
+    "n": 3
+   },
+   {
+    "kind": "公共媒体",
+    "n": 2
+   },
+   {
+    "kind": "社区",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 371,
+  "selected": 16,
+  "raw": 2993,
+  "clusters": 352,
+  "dedup": 371,
+  "sources_ok": 25,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-09 10:17",
+  "errors": [
+   {
+    "name": "Hacker News 首页",
+    "error": "ConnectTimeout / ConnectionError"
+   }
+  ]
+ },
+ "archives": [
+  {
+   "date": "2026-12-08",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-04",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-02",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-01",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-11-30",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-11-29",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-11-28",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-11-27",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-11-26",
+   "weekday": "周四"
+  }
+ ]
+}
