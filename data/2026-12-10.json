@@ -1,0 +1,475 @@
+{
+ "date": "2026-12-10",
+ "date_cn": "12 月 10 日",
+ "weekday": "周四",
+ "issue_no": 45,
+ "one_liner": "今天值得看：国产芯片与大模型协同适配提速，创业板算…；安理会审议刚果（金）局势：东部冲突持续…",
+ "lede": "扫描 417 条，从 26/26 个可用来源里留下 16 条：国际局势 4 条 · AI 发展 11 条 · 不为人知的知识 1 条。",
+ "cover_image": "",
+ "headline": [
+  {
+   "id": "195ed45cfebce07c",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "国产芯片与大模型协同适配提速，创业板算力ETF大成(158053)、创业板人工智能ETF大成(159242)标的指数盘中大涨4%",
+   "link": "https://www.jiemian.com/article/15430890.html",
+   "published": "2026-12-10T14:03:48+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/ai/20261210/17968798142252200_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "截至2026年12月10日 13:08，创业板算力ETF大成(158053)跟踪的创业板算力基础设施指数(970083)一度涨超4%，现涨2.37%，成分股申菱环境上涨5.61%，太辰光上涨5.45%，江波龙上涨4.88%，长芯博创，胜宏科技等个股跟涨。创业板人工智能ETF大成(159242)跟踪的创业板人工智能指数(970070)一度涨超4%，现涨2.36%，成分股太辰光上涨5.76%，长芯博创上涨4.97%，江波龙上涨4.93%，协",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "国产芯片与大模型协同适配提速，创业板算力ETF大成(15",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "828cfe3238396ad1",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "安理会审议刚果（金）局势：东部冲突持续，埃博拉疫情应对受阻",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143331",
+   "published": "2026-12-09T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/30-09-2025-UN-Photo-SC-wideview.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/828cfe3238396ad1.jpg",
+   "summary": "联合国秘书长刚果民主共和国（刚果（金））问题特别代表兼联刚稳定团团长斯旺周三在安理会通报时表示，尽管非洲联盟、卡塔尔和美国持续推动外交斡旋，刚果（金）东部敌对行动仍未停止，平民伤亡和人道主义危机持续加剧。与此同时，世界卫生组织总干事谭德塞在会议上指出，安全局势不稳已成为遏制埃博拉疫情传播的最大障碍，呼吁冲突各方至少达成为期六个月的停火。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "global",
+   "topic": "安理会审议刚果（金）局势：东部冲突持续，埃博拉疫情应对受",
+   "type_label": "国际关系",
+   "region_label": "全球"
+  },
+  {
+   "id": "fda516ca5469c812",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "大模型之后，大厂开始重做自己",
+   "link": "https://www.tmtpost.com/8235245.html",
+   "published": "2026-12-10T12:25:00+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/8aad29db7feab1fba30b92bef6c00467_1796876706.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/fda516ca5469c812.jpg",
+   "summary": "曾经让团队用ChatGPT翻译文档。他后来接受采访时提起这件事。模型已经能翻译，文档里的内容还是得有人搬进去，再把译好的文字搬回来。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "大模型之后，大厂开始重做自己",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  }
+ ],
+ "featured": [
+  {
+   "id": "edc03b136c6fe61f",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "算力需求持续强劲，博通上调AI芯片收入预期，科创芯片设计指数盘中最高涨超4%",
+   "link": "https://www.jiemian.com/article/15431061.html",
+   "published": "2026-12-10T13:58:53+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/ai/20261210/179688173256273800_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "截至2026年12月10日 13:38，上证科创板芯片设计主题指数(950162)上涨0.52%，盘中最高涨超4%。成分股佰维存储上涨5.83%，国芯科技上涨5.62%，力芯微上涨4.43%，东芯股份上涨4.41%，摩尔线程上涨4.23%。消息面上，当地时间周三美股盘后博通发布财报。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "算力需求持续强劲，博通上调AI芯片收入预期，科创芯片设计",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  },
+  {
+   "id": "702da70efc140083",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "印度任命帕万·卡普尔为新任外交秘书",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746121.shtml",
+   "published": "2026-12-10T14:14:10+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "印度任命帕万·卡普尔为新任外交秘书-中新网 即时 时政 财经 同心 东西问 国际 社会 理论·评论 中国侨网 大湾区 文娱 体育 教育 法治 健康 生活 铸牢中华民族共同体意识 宗教 一带一路 中国—东盟商贸资讯平台 中国新闻周刊 国是直通车 创意 直播 视频 图片 专栏 各地 安徽 | 北京 | 重庆 | 福建 | 甘肃 | 贵州 | 广东 | 广西 | 海南 | 河北 | 河南 | 湖北 | 湖南 | 黑龙江 | 江苏 | 江西 |",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "research",
+   "region": "cn",
+   "topic": "印度任命帕万·卡普尔为新任外交秘书",
+   "type_label": "研究进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "a329a95b36aa2a1c",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "尼日利亚一学校遭袭 至少25名学生遭绑架",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-10/10746069.shtml",
+   "published": "2026-12-10T13:01:26+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "summary": "中新社 北京12月10日电 阿布贾消息：当地时间12月9日，尼日利亚科吉州警方证实，一伙武装人员日前袭击了尼日利亚中北部一所学校，杀死一名教师，绑架了至少25名学生。综合尼日利亚《优质时报》、路透社等媒体消息，科吉州警方称，袭击发生在8日中午12时左右。一名男性教师在袭击中丧生，其他学生逃离校园。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "other",
+   "region": "cn",
+   "topic": "尼日利亚一学校遭袭 至少25名学生遭绑架",
+   "type_label": "其他",
+   "region_label": "中国"
+  },
+  {
+   "id": "726978d36de08440",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了",
+   "link": "https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html",
+   "published": "2026-12-09T17:34:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261209/6b191fcc3b9f9.jpg?imageMogr2/quality/90",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/726978d36de08440.jpg",
+   "summary": "外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了 | 雷峰网 您正在使用IE低版浏览器，为了您的雷峰网账号安全和更好的产品体验，强烈建议使用更快更安全的浏览器 此为临时链接，仅用于文章预览，将在 时失效 人工智能 正文 发私信给 齐铖湧 发送 0 外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了 本文作者： 齐铖湧 2026-12-09 17:34 导语：一具身头部公司基模重磅交卷",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "外媒热议：只用 500 小时打赢 5000 小时 ，具身",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  },
+  {
+   "id": "01e25803f13d9d35",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "欧日水星探测计划两个探测器分离",
+   "link": "https://www.jiemian.com/article/15431167.html",
+   "published": "2026-12-10T13:59:48+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "欧日水星探测计划两个探测器分离|界面新闻 · 快讯 天下快讯 欧日水星探测计划两个探测器分离 原创新闻 界面快报 · 来源：界面新闻 日本宇宙航空研究开发机构和欧洲航天局12月10日宣布，双方合作的“比皮科伦坡”水星探测计划的两个探测器确认已于当天分离。根据日方探测器“水星磁层轨道飞行器”项目在社交媒体的官方账号发布的动态，该探测器于日本时间10日7时47分（北京时间6时47分）从欧航局研发的“水星行星轨道飞行器”分离，地面已接收到“水",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "business",
+   "region": "cn",
+   "topic": "欧日水星探测计划两个探测器分离",
+   "type_label": "商业资本",
+   "region_label": "中国"
+  }
+ ],
+ "quick": [
+  {
+   "title": "Anthropic 最新研究：AI 救不起科研？文科无用论又有了新弹药",
+   "title_cn": "",
+   "link": "https://www.leiphone.com/category/ai/CUocKd5DpNH82Fz7.html",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "id": "f437abbe7ce0ab35",
+   "type": "research",
+   "type_label": "研究进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "联合国三大机构负责人呼吁保护海员免受武装冲突影响",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143332",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "cc564827682feb2e",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1699718?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "1f596e944ccc1604",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "国产之光！全世界都在抢显存，MiniMax 却找到了便宜 99% 的「平替」",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1700060?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "0524f02645eb2a17",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "谁是中国的“Chai ”",
+   "title_cn": "",
+   "link": "https://www.tmtpost.com/8235269.html",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "id": "52e4207fc2769e9b",
+   "type": "business",
+   "type_label": "商业资本",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+   "title_cn": "",
+   "link": "https://www.qbitai.com/2026/12/516163.html",
+   "source_name": "量子位",
+   "source_kind": "垂直媒体",
+   "id": "a0a01ed7237dcb0b",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "us",
+   "region_label": "美国"
+  }
+ ],
+ "challenge": {
+  "question": "狂揽超100亿美元，贝索斯太空公司首开大门，英伟",
+  "a": "文 | 新质动能 贝索斯终于向外部资本敞开了大门。当地时间12月7日，亚马逊创始人杰夫·贝索斯旗下的商业航天公司蓝色起源（Blue Origin），宣布完成首轮外部融资，募资超过100亿美元，投后估值超过1400亿美元，折合人民币近万亿元。",
+  "b": "以后，换一个 AI，或许不用再把过去教会它的东西重新教一遍了。12 月 7 日，OpenAI、Notion、微软和英伟达联合发起了一项名为「Interoperable Context（上下文互通）」的倡议，希望推动不同 AI Agent 之间的知识库、Skills、插件、指令和工作产物互通。",
+  "diff": "两家来源类型不同（市场化媒体 / 垂直媒体），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "25c1a6db9ccd053b",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体",
+    "source_kind": "市场化媒体",
+    "title": "狂揽超100亿美元，贝索斯太空公司首开大门，英伟达、OpenAI入局",
+    "link": "https://www.tmtpost.com/8235303.html",
+    "published": "2026-12-10T12:11:50+08:00",
+    "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/y54htrg3.png",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "us",
+    "topic": "狂揽超100亿美元，贝索斯太空公司首开大门，英伟达、Op",
+    "type_label": "技术进展",
+    "region_label": "美国"
+   },
+   {
+    "id": "b0bf5007f42c961f",
+    "source_id": "ifanr",
+    "source_name": "爱范儿",
+    "source_kind": "垂直媒体",
+    "title": "英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」",
+    "link": "https://www.ifanr.com/1699637?utm_source=rss&utm_medium=rss&utm_campaign",
+    "published": "2026-12-09T15:00:38+08:00",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/GPT.jpg",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "us",
+    "topic": "英伟达和 OpenAI 联手，想让你的 AI 也能「携号",
+    "type_label": "技术进展",
+    "region_label": "美国"
+   }
+  ],
+  "kind": "两个视角"
+ },
+ "counts": {
+  "ai": 11,
+  "world": 4,
+  "know": 1
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 417 条原始条目，26/26 个来源可用。按方向：国际局势 4 条、AI 发展 11 条、不为人知的知识 1 条。按事件类型：技术进展 8 条、商业资本 2 条、研究进展 2 条等。按地区：中国 6 条、美国 5 条、全球 5 条。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 11
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 4
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 1
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 8
+   },
+   {
+    "key": "business",
+    "label": "商业资本",
+    "n": 2
+   },
+   {
+    "key": "research",
+    "label": "研究进展",
+    "n": 2
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 2
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 1
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 6
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 5
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 5
+   }
+  ],
+  "confirmed": [],
+  "confirmed_n": 0,
+  "source_kinds": [
+   {
+    "kind": "市场化媒体",
+    "n": 6
+   },
+   {
+    "kind": "垂直媒体",
+    "n": 6
+   },
+   {
+    "kind": "公共媒体",
+    "n": 2
+   },
+   {
+    "kind": "通讯社",
+    "n": 2
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 417,
+  "selected": 16,
+  "raw": 3024,
+  "clusters": 394,
+  "dedup": 410,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-10 14:33",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-12-09",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-04",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-02",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-01",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-11-30",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-11-29",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-11-28",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-11-27",
+   "weekday": "周五"
+  }
+ ]
+}
