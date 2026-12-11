@@ -1,0 +1,491 @@
+{
+ "date": "2026-12-11",
+ "date_cn": "12 月 11 日",
+ "weekday": "周五",
+ "issue_no": 46,
+ "one_liner": "今天值得看：扩散智能创始人孔令鹏：扩散模型的价值不…；安理会审议刚果（金）局势：东部冲突持续…",
+ "lede": "扫描 423 条，从 26/26 个可用来源里留下 16 条：国际局势 5 条 · AI 发展 8 条 · 不为人知的知识 3 条。",
+ "cover_image": "assets/img/062bf10f09a189ad.jpg",
+ "headline": [
+  {
+   "id": "062bf10f09a189ad",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作",
+   "link": "https://www.leiphone.com/category/industrynews/IZqRCmpRHQPOnOmK.html",
+   "published": "2026-12-11T13:48:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261211//6b1b8e02b3dda.jpg?imageMogr2/quality/90",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/062bf10f09a189ad.jpg",
+   "summary": "12月11日，在 XAIR 2026 大会上，香港大学教授、扩散智能创始人孔令鹏提出，扩散模型有望成为具身智能的统一多模态底座。机器人要完成复杂任务，需要把眼前的场景、任务目标和后续动作一起考虑。扩散模型能够从整体入手，并行生成、逐步调整动作。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "828cfe3238396ad1",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "安理会审议刚果（金）局势：东部冲突持续，埃博拉疫情应对受阻",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143331",
+   "published": "2026-12-09T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/30-09-2025-UN-Photo-SC-wideview.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/828cfe3238396ad1.jpg",
+   "summary": "联合国秘书长刚果民主共和国（刚果（金））问题特别代表兼联刚稳定团团长斯旺周三在安理会通报时表示，尽管非洲联盟、卡塔尔和美国持续推动外交斡旋，刚果（金）东部敌对行动仍未停止，平民伤亡和人道主义危机持续加剧。与此同时，世界卫生组织总干事谭德塞在会议上指出，安全局势不稳已成为遏制埃博拉疫情传播的最大障碍，呼吁冲突各方至少达成为期六个月的停火。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "global",
+   "topic": "安理会审议刚果（金）局势：东部冲突持续，埃博拉疫情应对受",
+   "type_label": "国际关系",
+   "region_label": "全球"
+  },
+  {
+   "id": "43e57671f71c539d",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "DeepSeek 要上市了：2500 亿美元。中国 AI 第一次被全球定价",
+   "link": "https://www.tmtpost.com/8236434.html",
+   "published": "2026-12-11T15:51:28+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/wx/2026/12/20261210211338901199.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/43e57671f71c539d.jpg",
+   "summary": "文 | 大G看科技 DeepSeek 要上市了。2026 年 12 月 10 日，路透社发出独家：这家公司计划在明年 2 月 6 日前，向上交所递交科创板上市申请，目标估值 2500 亿美元。公司没有回应置评请求。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "business",
+   "region": "cn",
+   "topic": "DeepSeek 要上市了：2500 亿美元。中国 AI",
+   "type_label": "商业资本",
+   "region_label": "中国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "0f2b3cec085c79a8",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "ACM EuroSys最佳论文作者之一Yuhan Liu，将加入UT Austin，正招PhD",
+   "link": "https://www.leiphone.com/category/academic/k67KjZsDQZaziPCE.html",
+   "published": "2026-12-10T15:42:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261210/6b1a574fdcd05.png?imageMogr2/quality/90",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/0f2b3cec085c79a8.jpg",
+   "summary": "美国德克萨斯大学奥斯汀分校计算机科学系近日公布，Thinking Machines Lab 推理团队成员 Yuhan Liu 将于2027年秋季加入该校，担任助理教授，并加入校内 InfraAI Center。InfraAI Center，是 UT Austin 聚焦 AI 系统与基础设施研究的中心，中心重点探索能够适应模型与硬件变化的 AI 软件栈，以及可以自主管理和优化的智能基础设施。目前，她 已开放 1～2 名 2027 年秋季入",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "ACM EuroSys最佳论文作者之一Yuhan Liu",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "62da5ffc307d93e3",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "欧盟第22轮对俄制裁谈判陷入僵局",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-11/10746614.shtml",
+   "published": "2026-12-11T05:57:21+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "欧盟第22轮对俄制裁谈判陷入僵局-中新网 即时 时政 财经 同心 东西问 国际 社会 理论·评论 中国侨网 大湾区 文娱 体育 教育 法治 健康 生活 铸牢中华民族共同体意识 宗教 一带一路 中国—东盟商贸资讯平台 中国新闻周刊 国是直通车 创意 直播 视频 图片 专栏 各地 安徽 | 北京 | 重庆 | 福建 | 甘肃 | 贵州 | 广东 | 广西 | 海南 | 河北 | 河南 | 湖北 | 湖南 | 黑龙江 | 江苏 | 江西 | ",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "cn",
+   "topic": "欧盟第22轮对俄制裁谈判陷入僵局",
+   "type_label": "国际关系",
+   "region_label": "中国"
+  },
+  {
+   "id": "56f4be0dd8afb911",
+   "source_id": "sspai",
+   "source_name": "少数派",
+   "source_kind": "社区",
+   "title": "Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+   "link": "https://sspai.com/post/84834",
+   "published": "2026-12-11T15:00:36+08:00",
+   "image_url": "https://rssfile.sspai.com/2023/12/04/4bc852006cd7dd270ce69684486e8743.png?imageMogr2/auto-orient/format/webp/ignore-error/1",
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "img": "assets/img/56f4be0dd8afb911.jpg",
+   "summary": "2023年12月04日 7 分钟阅读 Things 没有 Windows 客户端怎么办？这是我的跨生态解决方案",
+   "why": "属于你关注的「不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "product",
+   "region": "global",
+   "topic": "Things 没有 Windows 客户端怎么办？这是我",
+   "type_label": "产品发布",
+   "region_label": "全球"
+  },
+  {
+   "id": "8be4af33800a4a04",
+   "source_id": "solidot",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "title": "时代杂志年度人物是 Dario Amodei",
+   "link": "https://www.solidot.org/story?sid=86141",
+   "published": "2026-12-11T15:37:15+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "本站提到的所有注册商标属于他们各自的所有人所有，评论属于其发表者所有，其余内容版权属于 solidot.org(2009- ) 所有 。京ICP证161336号 京ICP备15039648号-15 北京市公安局海淀分局备案号：11010802021500",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "cn",
+   "topic": "时代杂志年度人物是 Dario Amodei",
+   "type_label": "政策监管",
+   "region_label": "中国"
+  },
+  {
+   "id": "522035734b48cc87",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "伊朗将禁止停靠以色列港口的船只通行霍尔木兹海峡",
+   "link": "https://www.jiemian.com/article/15436352.html",
+   "published": "2026-12-11T15:37:44+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "伊朗波斯湾海峡管理局12月11日凌晨在社交媒体上发表声明说，自2027年1月1日起，任何船只一旦停靠以色列港口，则此后两年内禁止通行霍尔木兹海峡。声明说，凡将以色列作为始发地、目的地，或与以色列存在所有权、租赁等关联的船只，一律禁止通行霍尔木兹海峡。伊朗方面11日早些时候发表声明称，一艘“违规”油轮在霍尔木兹海峡东部触雷起火。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "other",
+   "region": "me",
+   "topic": "伊朗将禁止停靠以色列港口的船只通行霍尔木兹海峡",
+   "type_label": "其他",
+   "region_label": "中东"
+  }
+ ],
+ "quick": [
+  {
+   "title": "中美举行第20次国防部工作会晤",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15436386.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "cdb5d937dc15b518",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "英伟达和 OpenAI 联手，想让你的 AI 也能「携号转网」",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1699637?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "b0bf5007f42c961f",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "内塔尼亚胡，下台！艾森科特，任新总理；以色列政坛“一夜变天”",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-11/10746627.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "dd9592bf68fc7d98",
+   "type": "other",
+   "type_label": "其他",
+   "region": "me",
+   "region_label": "中东"
+  },
+  {
+   "title": "工具派失灵，三元课堂兴起：AI 教育走到新的分水岭",
+   "title_cn": "",
+   "link": "https://www.leiphone.com/category/yanxishe/KXZ8lk5nY3m7rOhL.html",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "id": "d3cd1dbb5d5efc3f",
+   "type": "society",
+   "type_label": "社会民生",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "连夜实测 Nano Banana 3：质感不如 ChatGPT，却把 AI 生图带入「图层时代」",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1699718?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "1f596e944ccc1604",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "联合国警告：随着新风险的出现，预防种族灭绝需要加大投入",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143340",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "c6a4c9b57cbb331d",
+   "type": "other",
+   "type_label": "其他",
+   "region": "global",
+   "region_label": "全球"
+  }
+ ],
+ "challenge": {
+  "question": "阿里急着卖AI，字节忙着补模型",
+  "a": "文 | 影子备忘录 AI竞争进入下半场，大厂之间的差距，可能不再只是模型参数、产品功能或者用户规模，而是如何重新分配组织资源，以及如何让技术能力真正转化为商业价值。12月9日，阿里巴巴宣布成立企业AI事业部，将千问办公、钉钉、Qoder、瓴羊等业务整合到同一组织之下。",
+  "b": "12月10日，阿里最新视频生成大模型 HappyWan 已上架百度词元所模型市场。据了解，百度词元所正与各大模型原厂深入合作，开发者在词元所上接入原厂供应资源，享受可信、可靠的模型服务。",
+  "diff": "两家来源类型不同（市场化媒体 / 垂直媒体），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "2d534de215283654",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体",
+    "source_kind": "市场化媒体",
+    "title": "阿里急着卖AI，字节忙着补模型",
+    "link": "https://www.tmtpost.com/8236505.html",
+    "published": "2026-12-11T15:24:23+08:00",
+    "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/y546j5ytmh3.png",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "cn",
+    "topic": "阿里急着卖AI，字节忙着补模型",
+    "type_label": "技术进展",
+    "region_label": "中国"
+   },
+   {
+    "id": "b58c28d0abcba9d7",
+    "source_id": "leiphone",
+    "source_name": "雷锋网",
+    "source_kind": "垂直媒体",
+    "title": "阿里最新视频生成大模型 HappyWan 已上架百度词元所",
+    "link": "https://www.leiphone.com/category/industrynews/0UcINJSXFZgkC5gy.html",
+    "published": "2026-12-10T17:26:00+08:00",
+    "image_url": null,
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "cn",
+    "topic": "阿里最新视频生成大模型 HappyWan 已上架百度词元",
+    "type_label": "技术进展",
+    "region_label": "中国"
+   }
+  ],
+  "kind": "两个视角"
+ },
+ "counts": {
+  "ai": 8,
+  "world": 5,
+  "know": 3
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 423 条原始条目，26/26 个来源可用。按方向：国际局势 5 条、AI 发展 8 条、不为人知的知识 3 条。按事件类型：技术进展 6 条、国际关系 3 条、其他 3 条等。按地区：中国 6 条、全球 5 条、美国 3 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 8
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 5
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 3
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 6
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 3
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 3
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 1
+   },
+   {
+    "key": "business",
+    "label": "商业资本",
+    "n": 1
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 1
+   },
+   {
+    "key": "society",
+    "label": "社会民生",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 6
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 5
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 3
+   },
+   {
+    "key": "me",
+    "label": "中东",
+    "n": 2
+   }
+  ],
+  "confirmed": [],
+  "confirmed_n": 0,
+  "source_kinds": [
+   {
+    "kind": "垂直媒体",
+    "n": 7
+   },
+   {
+    "kind": "市场化媒体",
+    "n": 4
+   },
+   {
+    "kind": "公共媒体",
+    "n": 2
+   },
+   {
+    "kind": "通讯社",
+    "n": 2
+   },
+   {
+    "kind": "社区",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 423,
+  "selected": 16,
+  "raw": 3022,
+  "clusters": 405,
+  "dedup": 417,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-11 16:20",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-12-10",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-04",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-02",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-01",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-11-30",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-11-29",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-11-28",
+   "weekday": "周六"
+  }
+ ]
+}

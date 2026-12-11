@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-10 06:33",
+ "updated": "2026-12-11 08:20",
  "issues": [
+  {
+   "date": "2026-12-11",
+   "weekday": "周五",
+   "issue_no": 46,
+   "one_liner": "今天值得看：扩散智能创始人孔令鹏：扩散模型的价值不…；安理会审议刚果（金）局势：东部冲突持续…",
+   "selected": 16,
+   "sources_ok": 26,
+   "groups": {
+    "ai": 8,
+    "world": 5,
+    "know": 3
+   },
+   "types": {
+    "tech": 6,
+    "world": 3,
+    "other": 3,
+    "policy": 1,
+    "business": 1,
+    "product": 1,
+    "society": 1
+   },
+   "regions": {
+    "cn": 6,
+    "global": 5,
+    "us": 3,
+    "me": 2
+   },
+   "head": "本期入选 16 条，扫描 423 条原始条目，26/26 个来源可用。按方向：国际局势 5 条、AI 发展 8 条、不为人知的知识 3 条。"
+  },
   {
    "date": "2026-12-10",
    "weekday": "周四",
@@ -1358,35 +1387,35 @@
   }
  ],
  "aggregate": {
-  "issues": 45,
-  "items": 720,
+  "issues": 46,
+  "items": 736,
   "first": "2026-10-26",
-  "last": "2026-12-10",
+  "last": "2026-12-11",
   "types": [
    {
     "key": "world",
     "label": "国际关系",
-    "n": 174
+    "n": 177
    },
    {
     "key": "product",
     "label": "产品发布",
-    "n": 119
+    "n": 120
    },
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 102
+    "n": 108
    },
    {
     "key": "business",
     "label": "商业资本",
-    "n": 73
+    "n": 74
    },
    {
     "key": "other",
     "label": "其他",
-    "n": 56
+    "n": 59
    },
    {
     "key": "research",
@@ -1401,12 +1430,12 @@
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 37
+    "n": 38
    },
    {
     "key": "society",
     "label": "社会民生",
-    "n": 30
+    "n": 31
    },
    {
     "key": "security",
@@ -1418,22 +1447,22 @@
    {
     "key": "cn",
     "label": "中国",
-    "n": 206
+    "n": 212
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 175
+    "n": 180
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 174
+    "n": 177
    },
    {
     "key": "me",
     "label": "中东",
-    "n": 83
+    "n": 85
    },
    {
     "key": "eu",
