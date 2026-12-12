@@ -1,6 +1,38 @@
 {
- "updated": "2026-12-11 08:20",
+ "updated": "2026-12-12 08:35",
  "issues": [
+  {
+   "date": "2026-12-12",
+   "weekday": "周六",
+   "issue_no": 47,
+   "one_liner": "今天值得看：Anthropic早期投资人指责AI实…；视频宛如实拍，成本狂降9成，GPT-6…",
+   "selected": 16,
+   "sources_ok": 26,
+   "groups": {
+    "ai": 8,
+    "world": 4,
+    "know": 2,
+    "other": 2
+   },
+   "types": {
+    "policy": 3,
+    "business": 3,
+    "tech": 3,
+    "product": 2,
+    "other": 2,
+    "research": 1,
+    "society": 1,
+    "industry": 1
+   },
+   "regions": {
+    "us": 7,
+    "global": 5,
+    "cn": 2,
+    "eu": 1,
+    "asia": 1
+   },
+   "head": "本期入选 16 条，扫描 424 条原始条目，26/26 个来源可用。按方向：国际局势 4 条、AI 发展 8 条、不为人知的知识 2 条。"
+  },
   {
    "date": "2026-12-11",
    "weekday": "周五",
@@ -1387,10 +1419,10 @@
   }
  ],
  "aggregate": {
-  "issues": 46,
-  "items": 736,
+  "issues": 47,
+  "items": 752,
   "first": "2026-10-26",
-  "last": "2026-12-11",
+  "last": "2026-12-12",
   "types": [
    {
     "key": "world",
@@ -1400,42 +1432,42 @@
    {
     "key": "product",
     "label": "产品发布",
-    "n": 120
+    "n": 122
    },
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 108
+    "n": 111
    },
    {
     "key": "business",
     "label": "商业资本",
-    "n": 74
+    "n": 77
    },
    {
     "key": "other",
     "label": "其他",
-    "n": 59
+    "n": 61
    },
    {
     "key": "research",
     "label": "研究进展",
-    "n": 53
+    "n": 54
    },
    {
     "key": "industry",
     "label": "行业观察",
-    "n": 49
+    "n": 50
    },
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 38
+    "n": 41
    },
    {
     "key": "society",
     "label": "社会民生",
-    "n": 31
+    "n": 32
    },
    {
     "key": "security",
@@ -1447,17 +1479,17 @@
    {
     "key": "cn",
     "label": "中国",
-    "n": 212
+    "n": 214
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 180
+    "n": 185
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 177
+    "n": 184
    },
    {
     "key": "me",
@@ -1467,12 +1499,12 @@
    {
     "key": "eu",
     "label": "欧洲",
-    "n": 53
+    "n": 54
    },
    {
     "key": "asia",
     "label": "亚太",
-    "n": 29
+    "n": 30
    }
   ]
  }

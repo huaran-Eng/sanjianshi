@@ -1,0 +1,497 @@
+{
+ "date": "2026-12-12",
+ "date_cn": "12 月 12 日",
+ "weekday": "周六",
+ "issue_no": 47,
+ "one_liner": "今天值得看：Anthropic早期投资人指责AI实…；视频宛如实拍，成本狂降9成，GPT-6…",
+ "lede": "扫描 424 条，从 26/26 个可用来源里留下 16 条：国际局势 4 条 · AI 发展 8 条 · 不为人知的知识 2 条。",
+ "cover_image": "",
+ "headline": [
+  {
+   "id": "2de5bccb1843757d",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "Anthropic早期投资人指责AI实验室重利润轻安全，呼吁暂停训练新模型",
+   "link": "https://www.jiemian.com/article/15440490.html",
+   "published": "2026-12-12T15:26:18+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "12月12日消息，Skype联合创始人、Anthropic首轮融资领投人扬·塔林（Jaan Tallinn）批评Anthropic、OpenAI等主要人工智能企业让市场压力凌驾于安全考量之上，并呼吁暂停训练能力更强的新模型。塔林认为，Anthropic和OpenAI提出的放缓前沿模型研发、为安全研究争取时间的方案仍不够。他指出，巨额商业利益和股东压力正推动企业持续加速研发，即使放慢步伐，也难以充分控制风险。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "business",
+   "region": "us",
+   "topic": "Anthropic早期投资人指责AI实验室重利润轻安全，",
+   "type_label": "商业资本",
+   "region_label": "美国"
+  },
+  {
+   "id": "90effc7c885b7915",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "视频宛如实拍，成本狂降9成，GPT-6.3把Claude摁地上摩擦",
+   "link": "https://www.tmtpost.com/8238012.html",
+   "published": "2026-12-12T14:48:46+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/c0e5a51bce05ed00d8d0aa0efc97f095_1797058130.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/90effc7c885b7915.jpg",
+   "summary": "文 | 字母AI OpenAI新旗舰GPT-6.3 Astra来了。它渲染出如同真人实拍质感的电影，还支持原生音频感知，最重要的，它的价格要远比Fable 5.2便宜。发布不到半小时，就有人发布了这样一段视频。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "product",
+   "region": "us",
+   "topic": "视频宛如实拍，成本狂降9成，GPT-6.3把Claude",
+   "type_label": "产品发布",
+   "region_label": "美国"
+  },
+  {
+   "id": "062bf10f09a189ad",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作",
+   "link": "https://www.leiphone.com/category/industrynews/IZqRCmpRHQPOnOmK.html",
+   "published": "2026-12-11T13:48:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261211//6b1b8e02b3dda.jpg?imageMogr2/quality/90",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/062bf10f09a189ad.jpg",
+   "summary": "12月11日，在 XAIR 2026 大会上，香港大学教授、扩散智能创始人孔令鹏提出，扩散模型有望成为具身智能的统一多模态底座。机器人要完成复杂任务，需要把眼前的场景、任务目标和后续动作一起考虑。扩散模型能够从整体入手，并行生成、逐步调整动作。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "dd193c17070398b8",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
+   "link": "https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-12T07:35:25+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/12-1.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/dd193c17070398b8.jpg",
+   "summary": "就在刚刚，OpenAI 正式发布了新一代旗舰模型 GPT-6.3 Astra。新模型全面升级了编程、视觉设计和专业工作等方面的表现，同时还首次具备原生音视频理解能力，并引入 「持续模式」（Persistent Mode）， 允许 AI 独立工作数小时，甚至超过一天。另一个好消息是，ChatGPT Plus、Pro 和 Business 用户的模型使用额度提高至上一代的 3 倍，API 标准模式和快速模式的服务速度均提升了 25%。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "a51abf983428ac00",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "【世界进行时】2026年12月11日",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143349",
+   "published": "2026-12-11T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Graphics%20Library/24-00009ag_UNWeekly_YouTube_thumbnail_1280x720px_C.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/a51abf983428ac00.jpg",
+   "summary": "本期要点：安理会审议伊朗核问题，中俄与美英法德立场分歧明显；联合国敦促缅甸落实国际法院裁决，追究针对罗兴亚人的种族灭绝责任；古特雷斯：安理会陷于“瘫痪”，联合国新秘书长人选久拖未决；",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "global",
+   "topic": "【世界进行时】2026年12月11日",
+   "type_label": "政策监管",
+   "region_label": "全球"
+  },
+  {
+   "id": "ab427b0ccef55928",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "塞尔维亚一军工企业发生爆炸 至少600人受伤",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747445.shtml",
+   "published": "2026-12-12T16:04:14+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "summary": "塞尔维亚一军工企业发生爆炸 至少600人受伤-中新网 即时 时政 财经 同心 东西问 国际 社会 理论·评论 中国侨网 大湾区 文娱 体育 教育 法治 健康 生活 铸牢中华民族共同体意识 宗教 一带一路 中国—东盟商贸资讯平台 中国新闻周刊 国是直通车 创意 直播 视频 图片 专栏 各地 安徽 | 北京 | 重庆 | 福建 | 甘肃 | 贵州 | 广东 | 广西 | 海南 | 河北 | 河南 | 湖北 | 湖南 | 黑龙江 | 江苏 |",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "research",
+   "region": "cn",
+   "topic": "塞尔维亚一军工企业发生爆炸 至少600人受伤",
+   "type_label": "研究进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "906ed559c2060017",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "OpenAI 计划于 2027 年初进行 IPO",
+   "link": "https://www.tmtpost.com/8237829.html",
+   "published": "2026-12-12T10:57:00+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/43t5y6jytfeb3.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/906ed559c2060017.jpg",
+   "summary": "文 | Tech商业 12月12日，据外媒报道，继 Anthropic 上个月公开上市之后，ChatGPT 的制造商 OpenAI 现在告诉 IPO 行业的人士，该公司乐观地认为可以在 2027 年上半年上市。公开口径里，包括首席财务官莎拉·弗莱尔和总裁格雷格·布罗克曼在内的公司高管曾表示，OpenAI 很可能在 2027 年的某个时候上市；私下口径则更具体——OpenAI 告诉 IPO 行业，公司目标是在年初尽快做好准备。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "business",
+   "region": "us",
+   "topic": "OpenAI 计划于 2027 年初进行 IPO",
+   "type_label": "商业资本",
+   "region_label": "美国"
+  },
+  {
+   "id": "84b31c09ff45e76f",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "马克龙：希望欧盟预算案在明年3月峰会前敲定",
+   "link": "https://www.jiemian.com/article/15440503.html",
+   "published": "2026-12-12T15:34:51+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "法国总统马克龙12月11日说，希望欧盟能在明年3月峰会前就2028年至2034年预算方案达成一致。欧盟原定下周举行峰会，继续磋商预算案。不过，欧洲理事会主席科斯塔10日宣布，应西班牙看守政府首相桑切斯要求推迟峰会。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "eu",
+   "topic": "马克龙：希望欧盟预算案在明年3月峰会前敲定",
+   "type_label": "政策监管",
+   "region_label": "欧洲"
+  }
+ ],
+ "quick": [
+  {
+   "title": "从资本造梦到泡沫退潮，低空经济开始重新算账",
+   "title_cn": "",
+   "link": "https://www.tmtpost.com/8238121.html",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "id": "2ba3de6f4ed9c8fa",
+   "type": "industry",
+   "type_label": "行业观察",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "OpenAI据报第四季度几乎所有业务板块营收均未达标，企业产品目标落差达42%",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15440533.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "811eacb6fdb4669f",
+   "type": "business",
+   "type_label": "商业资本",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "北海道政界人士：日本政府在北海道部署导弹加剧紧张局势",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747406.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "020e88f8a9f7a114",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "asia",
+   "region_label": "亚太"
+  },
+  {
+   "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+   "title_cn": "",
+   "link": "https://www.qbitai.com/2026/12/516661.html",
+   "source_name": "量子位",
+   "source_kind": "垂直媒体",
+   "id": "07d5a567886ceb09",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "联合国官员：叙利亚政治过渡和重建仍面临重大挑战",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143347",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "9514de0d03b6f5b9",
+   "type": "other",
+   "type_label": "其他",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "不动液冷系统，只换一块冷板，GPU就能再降10℃？",
+   "title_cn": "",
+   "link": "https://www.leiphone.com/category/chips/E7BMynvnGIkdRRaz.html",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "id": "9712811533ce182e",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  }
+ ],
+ "challenge": {
+  "question": "外媒：塞尔维亚首都郊区爆炸致约700人受伤 部分",
+  "a": "外媒：塞尔维亚首都郊区爆炸致约700人受伤 部分人员死亡-中新网 即时 时政 财经 同心 东西问 国际 社会 理论·评论 中国侨网 大湾区 文娱 体育 教育 法治 健康 生活 铸牢中华民族共同体意识 宗教 一带一路 中国—东盟商贸资讯平台 中国新闻周刊 国是直通车 创意 直播 视频 图片 专栏 各地 安徽 | 北京 | 重庆 | 福建 | 甘肃 | 贵州 | 广东 | 广西 | 海南 | 河北 | 河南 | 湖北 | 湖南 | 黑龙江 ",
+  "b": "塞尔维亚首都郊区爆炸致人员死亡，700多人受伤|界面新闻 · 快讯 天下快讯 塞尔维亚首都郊区爆炸致人员死亡，700多人受伤 原创新闻 界面快报 · 来源：界面新闻 塞尔维亚内务部官员12月12日说，首都贝尔格莱德郊区当天凌晨发生的爆炸事件已造成人员死亡，另有700多人受伤。点赞 收藏 看评论 分享至 微博分享 微信分享 QQzone 评论 暂无评论哦，快来评价一下吧！",
+  "diff": "两家来源类型不同（通讯社 / 市场化媒体），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "69e75689e4299c06",
+    "source_id": "chinanews_world",
+    "source_name": "中国新闻网·国际",
+    "source_kind": "通讯社",
+    "title": "外媒：塞尔维亚首都郊区爆炸致约700人受伤 部分人员死亡",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-12/10747451.shtml",
+    "published": "2026-12-12T16:25:14+08:00",
+    "image_url": null,
+    "type": "society",
+    "region": "global",
+    "topic": "外媒：塞尔维亚首都郊区爆炸致约700人受伤 部分人员死亡",
+    "type_label": "社会民生",
+    "region_label": "全球"
+   },
+   {
+    "id": "6e9fbd186ecc64f3",
+    "source_id": "jiemian",
+    "source_name": "界面新闻",
+    "source_kind": "市场化媒体",
+    "title": "塞尔维亚首都郊区爆炸致人员死亡，700多人受伤",
+    "link": "https://www.jiemian.com/article/15440561.html",
+    "published": "2026-12-12T16:09:11+08:00",
+    "image_url": "https:https://img.jiemian.com/101/original/20221201/166989213487138900_a580x330.png",
+    "type": "other",
+    "region": "global",
+    "topic": "塞尔维亚首都郊区爆炸致人员死亡，700多人受伤",
+    "type_label": "其他",
+    "region_label": "全球"
+   }
+  ],
+  "kind": "同一事件"
+ },
+ "counts": {
+  "ai": 8,
+  "world": 4,
+  "know": 2,
+  "other": 2
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 424 条原始条目，26/26 个来源可用。按方向：国际局势 4 条、AI 发展 8 条、不为人知的知识 2 条。按事件类型：政策监管 3 条、商业资本 3 条、技术进展 3 条等。按地区：美国 7 条、全球 5 条、中国 2 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 8
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 4
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 2
+   }
+  ],
+  "types": [
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 3
+   },
+   {
+    "key": "business",
+    "label": "商业资本",
+    "n": 3
+   },
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 3
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 2
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 2
+   },
+   {
+    "key": "research",
+    "label": "研究进展",
+    "n": 1
+   },
+   {
+    "key": "society",
+    "label": "社会民生",
+    "n": 1
+   },
+   {
+    "key": "industry",
+    "label": "行业观察",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 7
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 5
+   },
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 2
+   },
+   {
+    "key": "eu",
+    "label": "欧洲",
+    "n": 1
+   },
+   {
+    "key": "asia",
+    "label": "亚太",
+    "n": 1
+   }
+  ],
+  "confirmed": [
+   {
+    "title": "外媒：塞尔维亚首都郊区爆炸致约700人受伤 部分人员死亡",
+    "n": 2
+   }
+  ],
+  "confirmed_n": 1,
+  "source_kinds": [
+   {
+    "kind": "市场化媒体",
+    "n": 7
+   },
+   {
+    "kind": "垂直媒体",
+    "n": 4
+   },
+   {
+    "kind": "通讯社",
+    "n": 3
+   },
+   {
+    "kind": "公共媒体",
+    "n": 2
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 424,
+  "selected": 16,
+  "raw": 3028,
+  "clusters": 404,
+  "dedup": 421,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-12 16:35",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-12-11",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-04",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-02",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-01",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-11-30",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-11-29",
+   "weekday": "周日"
+  }
+ ]
+}
