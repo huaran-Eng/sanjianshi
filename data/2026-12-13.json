@@ -1,0 +1,494 @@
+{
+ "date": "2026-12-13",
+ "date_cn": "12 月 13 日",
+ "weekday": "周日",
+ "issue_no": 48,
+ "one_liner": "今天值得看：OpenAI连发12篇手稿，涉及黎曼猜…；被丈母娘疯抢的AI从业者，为什么开始不…",
+ "lede": "扫描 394 条，从 26/26 个可用来源里留下 16 条：国际局势 4 条 · AI 发展 7 条 · 不为人知的知识 3 条。",
+ "cover_image": "",
+ "headline": [
+  {
+   "id": "e30b65387dabc1cf",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等",
+   "link": "https://www.jiemian.com/article/15441222.html",
+   "published": "2026-12-13T13:52:31+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等|界面新闻 · 快讯 商业快报 OpenAI OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜想等 当地时间12月12日，人工智能巨头OpenAI一口气在代码托管平台GitHub上公开了12篇数学研究手稿，涉及扩展黎曼猜想、abc猜想、Schanuel猜想等多项数学难题。OpenAI称，这些手稿及配套的证明材料均出自一款尚未公开的内部模型。OpenAI CEO山姆·奥特",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "OpenAI连发12篇手稿，涉及黎曼猜想新证法、abc猜",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "dc7511f95f42964d",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "被丈母娘疯抢的AI从业者，为什么开始不受大厂待见了？",
+   "link": "https://www.tmtpost.com/8238373.html",
+   "published": "2026-12-13T10:48:20+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/12/9bf6798bd61a706e7f859d237c88f210_1797071290_83a63c24.webp",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/dc7511f95f42964d.jpg",
+   "summary": "编辑 | 黎文婕 一个字节Seed的实习生，去年日薪8000元，折合月薪17万。今年，某知名基模初创为同一套配置（奥赛金牌、清北背景、顶会论文），开出的实习日薪是250元。猎头圈的说法是“offer通胀得太快了”，而凤凰网科技的报道给出了一个更精确的答案：全国真正站在大模型最核心研发位置上的人，加起来不超过200人。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "被丈母娘疯抢的AI从业者，为什么开始不受大厂待见了？",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "062bf10f09a189ad",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯通语言、视觉与动作",
+   "link": "https://www.leiphone.com/category/industrynews/IZqRCmpRHQPOnOmK.html",
+   "published": "2026-12-11T13:48:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261211//6b1b8e02b3dda.jpg?imageMogr2/quality/90",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/062bf10f09a189ad.jpg",
+   "summary": "12月11日，在 XAIR 2026 大会上，香港大学教授、扩散智能创始人孔令鹏提出，扩散模型有望成为具身智能的统一多模态底座。机器人要完成复杂任务，需要把眼前的场景、任务目标和后续动作一起考虑。扩散模型能够从整体入手，并行生成、逐步调整动作。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "扩散智能创始人孔令鹏：扩散模型的价值不止于提速，更在于贯",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "f51b33a624015bbb",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "存算一体，全球芯片厂商的路线分野",
+   "link": "https://www.tmtpost.com/8238585.html",
+   "published": "2026-12-13T14:31:20+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/4t5hyjtng3.png",
+   "source_count": 2,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/f51b33a624015bbb.jpg",
+   "summary": "文 | 半导体产业纵横 面对芯片的“存储墙”和“功耗墙”，黄仁勋曾说，GPU有70%的时间在等待数据。当计算单元大部分时间都在闲置待命，存储芯片就不能只停留在做一个被动仓库的角色。近日业内传出消息，SK海力士正在推进下一代HBM芯片的设计研究，计划在基底芯片（Base Die）中集成部分计算功能。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "存算一体，全球芯片厂商的路线分野",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  },
+  {
+   "id": "82c3681ab89faf14",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "美媒：特朗普称普京将线上参加G20峰会",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747784.shtml",
+   "published": "2026-12-13T13:28:48+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "美媒：特朗普称普京将线上参加G20峰会 -中新网 即时 时政 财经 同心 东西问 国际 社会 理论·评论 中国侨网 大湾区 文娱 体育 教育 法治 健康 生活 铸牢中华民族共同体意识 宗教 一带一路 中国—东盟商贸资讯平台 中国新闻周刊 国是直通车 创意 直播 视频 图片 专栏 各地 安徽 | 北京 | 重庆 | 福建 | 甘肃 | 贵州 | 广东 | 广西 | 海南 | 河北 | 河南 | 湖北 | 湖南 | 黑龙江 | 江苏 | 江",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "research",
+   "region": "cn",
+   "topic": "美媒：特朗普称普京将线上参加G20峰会",
+   "type_label": "研究进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "6cc812bc77375588",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作",
+   "link": "https://www.jiemian.com/article/15441220.html",
+   "published": "2026-12-13T13:50:39+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "summary": "三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作|界面新闻 · 快讯 中国快讯 三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善做好低温雨雪冰冻救灾救助工作 原创新闻 界面快报 · 来源：界面新闻 12月13日，国家防灾减灾救灾委员会办公室、应急管理部针对本轮低温雨雪天气影响，根据地方救灾救助工作需要，会同国家粮食和物资储备局向河南、湖北、湖南调拨棉被、棉大衣、温暖包等1.5万件中央救灾物资，",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "society",
+   "region": "cn",
+   "topic": "三部门调拨1.5万件中央救灾物资支持河南、湖北、湖南妥善",
+   "type_label": "社会民生",
+   "region_label": "中国"
+  },
+  {
+   "id": "dd193c17070398b8",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
+   "link": "https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-12T07:35:25+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/12-1.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/dd193c17070398b8.jpg",
+   "summary": "就在刚刚，OpenAI 正式发布了新一代旗舰模型 GPT-6.3 Astra。新模型全面升级了编程、视觉设计和专业工作等方面的表现，同时还首次具备原生音视频理解能力，并引入 「持续模式」（Persistent Mode）， 允许 AI 独立工作数小时，甚至超过一天。另一个好消息是，ChatGPT Plus、Pro 和 Business 用户的模型使用额度提高至上一代的 3 倍，API 标准模式和快速模式的服务速度均提升了 25%。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "8afa7037553e6da3",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "【专题报道 | 前方视野】人工智能介入核武器决策：人类能否守住核战争的最后防线？",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143351",
+   "published": "2026-12-12T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/UNHCR/UNHCR/22-01-2021_CND_nuclear-01.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/8afa7037553e6da3.jpg",
+   "summary": "据报道，2026年春季，美国与伊朗发生军事冲突期间，一名美国情报分析人员使用人工智能聊天机器人处理六份信号情报。人工智能随后给出了一个令人震惊的结论：一艘船正在通过霍尔木兹海峡，船上载有与伊朗核武器计划有关的部件。这一错误情报险些导致美国军方采取行动。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "us",
+   "topic": "【专题报道 | 前方视野】人工智能介入核武器决策：人类能",
+   "type_label": "国际关系",
+   "region_label": "美国"
+  }
+ ],
+ "quick": [
+  {
+   "title": "香港2027至28年度财政预算案展开公众咨询",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15441202.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "b58237a49c17695d",
+   "type": "society",
+   "type_label": "社会民生",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
+   "title_cn": "",
+   "link": "https://www.qbitai.com/2026/12/516661.html",
+   "source_name": "量子位",
+   "source_kind": "垂直媒体",
+   "id": "07d5a567886ceb09",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "【世界进行时】2026年12月11日",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143349",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "a51abf983428ac00",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "我驻塞尔维亚大使馆：20余名受伤中方人员均无生命危险",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-13/10747651.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "9ff183b1fbf83488",
+   "type": "society",
+   "type_label": "社会民生",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "不动液冷系统，只换一块冷板，GPU就能再降10℃？",
+   "title_cn": "",
+   "link": "https://www.leiphone.com/category/chips/E7BMynvnGIkdRRaz.html",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "id": "9712811533ce182e",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "What the Houthis really want",
+   "title_cn": "",
+   "link": "https://www.aljazeera.com/opinions/2026/12/13/what-the-houthis-really-want?traffic_source=rss",
+   "source_name": "Al Jazeera",
+   "source_kind": "通讯社",
+   "id": "0af55cf1e634b88f",
+   "type": "other",
+   "type_label": "其他",
+   "region": "global",
+   "region_label": "全球"
+  }
+ ],
+ "challenge": {
+  "question": "GPT-6.3 Astra",
+  "a": "GPT-6.3 Astra ( via ) Presumably OpenAI's last flagship model of 2026?It looks like it's a really good one. OpenAI's self-reported benchmarks are strong: Artificial Analysis still rate Fable 5.2 Max a point ahead of GPT ",
+  "b": "OpenAI GPT-6.3 Astra Expanding what you can build with AI. Try GPT‑6.3 Astra (opens in a new window) We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better colla",
+  "diff": "两家来源类型不同（个人 / 社区），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "4d780dde04009e19",
+    "source_id": "simonw",
+    "source_name": "Simon Willison",
+    "source_kind": "个人",
+    "title": "GPT-6.3 Astra",
+    "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+    "published": "2026-12-12T06:30:41+08:00",
+    "image_url": "https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp",
+    "type": "research",
+    "region": "us",
+    "topic": "GPT-6.3 Astra",
+    "type_label": "研究进展",
+    "region_label": "美国"
+   },
+   {
+    "id": "d3ac5308163d71c8",
+    "source_id": "hn_best",
+    "source_name": "Hacker News 精选",
+    "source_kind": "社区",
+    "title": "GPT-6.3 Astra",
+    "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "published": "2026-12-12T02:57:48+08:00",
+    "image_url": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+    "type": "other",
+    "region": "global",
+    "topic": "GPT-6.3 Astra",
+    "type_label": "其他",
+    "region_label": "全球"
+   }
+  ],
+  "kind": "同一事件"
+ },
+ "counts": {
+  "ai": 7,
+  "world": 4,
+  "know": 3,
+  "other": 2
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 394 条原始条目，26/26 个来源可用。按方向：国际局势 4 条、AI 发展 7 条、不为人知的知识 3 条。按事件类型：技术进展 6 条、社会民生 3 条、研究进展 2 条等。按地区：中国 6 条、美国 6 条、全球 4 条。其中 1 条有多家媒体同时报道（多源确认），其余为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 7
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 4
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 3
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 6
+   },
+   {
+    "key": "society",
+    "label": "社会民生",
+    "n": 3
+   },
+   {
+    "key": "research",
+    "label": "研究进展",
+    "n": 2
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 2
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 1
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 1
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 6
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 6
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 4
+   }
+  ],
+  "confirmed": [
+   {
+    "title": "GPT-6.3 Astra",
+    "n": 2
+   },
+   {
+    "title": "存算一体，全球芯片厂商的路线分野",
+    "n": 2
+   }
+  ],
+  "confirmed_n": 2,
+  "source_kinds": [
+   {
+    "kind": "市场化媒体",
+    "n": 5
+   },
+   {
+    "kind": "垂直媒体",
+    "n": 4
+   },
+   {
+    "kind": "通讯社",
+    "n": 3
+   },
+   {
+    "kind": "公共媒体",
+    "n": 2
+   },
+   {
+    "kind": "个人",
+    "n": 1
+   },
+   {
+    "kind": "社区",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 394,
+  "selected": 16,
+  "raw": 3030,
+  "clusters": 375,
+  "dedup": 390,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-13 14:45",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-12-12",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-04",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-02",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-01",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-11-30",
+   "weekday": "周一"
+  }
+ ]
+}
