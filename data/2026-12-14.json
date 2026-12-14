@@ -1,0 +1,488 @@
+{
+ "date": "2026-12-14",
+ "date_cn": "12 月 14 日",
+ "weekday": "周一",
+ "issue_no": 49,
+ "one_liner": "今天值得看：GPT-6.3影视级大片刷屏，LLM正…；刚刚，GPT-6.3 Astra 深夜…",
+ "lede": "扫描 345 条，从 26/26 个可用来源里留下 16 条：国际局势 3 条 · AI 发展 9 条 · 不为人知的知识 4 条。",
+ "cover_image": "assets/img/de07416726a8565d.jpg",
+ "headline": [
+  {
+   "id": "de07416726a8565d",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "GPT-6.3影视级大片刷屏，LLM正在吞噬视频模型？",
+   "link": "https://www.tmtpost.com/8239199.html",
+   "published": "2026-12-14T13:20:18+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/14/0158eaf6c091d00665c96a8f7993d7e4_1797219336_63d1442e.jpeg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/de07416726a8565d.jpg",
+   "summary": "文｜AI价值官，作者丨星 野 ，编 辑丨美 圻 12月11日，OpenAI发布新一代旗舰模型GPT-6.3 Astra。几乎在一夜之间，从全3D渲染复刻苹果经典广告，到影片质感的《清明上河图》漫游与《流浪地球》片段，一组组极具电影感、近乎实拍的视频在海内外社交平台刷屏，它们全部由大语言模型编写代码、驱动图形引擎渲染而成。OpenAI也毫不避讳地秀了一把肌肉：GPT-6.3 Astra的整支官方发布宣传片，完全由自己写代码、调用动画软件、",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "GPT-6.3影视级大片刷屏，LLM正在吞噬视频模型？",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "dd193c17070398b8",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额度爆涨，网友：该叫 GPT-7",
+   "link": "https://www.ifanr.com/1700660?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-12T07:35:25+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/12-1.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/dd193c17070398b8.jpg",
+   "summary": "就在刚刚，OpenAI 正式发布了新一代旗舰模型 GPT-6.3 Astra。新模型全面升级了编程、视觉设计和专业工作等方面的表现，同时还首次具备原生音视频理解能力，并引入 「持续模式」（Persistent Mode）， 允许 AI 独立工作数小时，甚至超过一天。另一个好消息是，ChatGPT Plus、Pro 和 Business 用户的模型使用额度提高至上一代的 3 倍，API 标准模式和快速模式的服务速度均提升了 25%。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "刚刚，GPT-6.3 Astra 深夜掀桌！审美在线、额",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "295452749dae6111",
+   "source_id": "solidot",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "title": "OpenAI 发布扩展黎曼猜想证明",
+   "link": "https://www.solidot.org/story?sid=86154",
+   "published": "2026-12-13T20:56:10+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "本站提到的所有注册商标属于他们各自的所有人所有，评论属于其发表者所有，其余内容版权属于 solidot.org(2009- ) 所有 。京ICP证161336号 京ICP备15039648号-15 北京市公安局海淀分局备案号：11010802021500",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "cn",
+   "topic": "OpenAI 发布扩展黎曼猜想证明",
+   "type_label": "政策监管",
+   "region_label": "中国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "e32891d84fe679d4",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "AI Agent时代的数据基础设施变革与机会 | 钛资本人工智能组",
+   "link": "https://www.tmtpost.com/8238816.html",
+   "published": "2026-12-14T11:13:07+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/1345y24htrwfgn3.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/e32891d84fe679d4.jpg",
+   "summary": "文 | 钛资本研究院 当机器流量第一次超过人类浏览，当\"看终端\"变成\"Agent调数据\"，数据服务的底层逻辑正在被重构。最近，钛资本TII科技创新投研社以\"AI Agent时代的数据基础设施变革与机会\"为主题，邀请通联数据股份公司综合管理负责人盛元君进行线上分享。盛元君毕业于上海交通大学安泰经济与管理学院，后就读中欧国际工商学院MBA，职业生涯起步于中金公司投资银行部，后任职光大证券资管公司负责投资业务，兼具卖方投行、买方管理与数据服务",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "AI Agent时代的数据基础设施变革与机会 | 钛资本",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "8afa7037553e6da3",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "【专题报道 | 前方视野】人工智能介入核武器决策：人类能否守住核战争的最后防线？",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143351",
+   "published": "2026-12-12T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/UNHCR/UNHCR/22-01-2021_CND_nuclear-01.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/8afa7037553e6da3.jpg",
+   "summary": "据报道，2026年春季，美国与伊朗发生军事冲突期间，一名美国情报分析人员使用人工智能聊天机器人处理六份信号情报。人工智能随后给出了一个令人震惊的结论：一艘船正在通过霍尔木兹海峡，船上载有与伊朗核武器计划有关的部件。这一错误情报险些导致美国军方采取行动。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "us",
+   "topic": "【专题报道 | 前方视野】人工智能介入核武器决策：人类能",
+   "type_label": "国际关系",
+   "region_label": "美国"
+  },
+  {
+   "id": "ff3925640138afe4",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "新余钢铁股份有限公司专用铁路安全事故多发，上海铁路监督管理局约谈公司负责人",
+   "link": "https://www.jiemian.com/article/15444494.html",
+   "published": "2026-12-14T14:42:49+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "summary": "新余钢铁股份有限公司专用铁路安全事故多发，上海铁路监督管理局约谈公司负责人|界面新闻 · 快讯 商业快报 新余钢铁股份有限公司专用铁路安全事故多发，上海铁路监督管理局约谈公司负责人 原创新闻 界面快报 · 来源：界面新闻 国家铁路局官网12月14日消息，12月3日，上海铁路监督管理局根据《铁路安全生产约谈实施办法（试行）》，针对新余钢铁股份有限公司专用铁路安全事故多发，存在线路设备维护不到位、迟报事故信息、机车车辆防溜安全隐患突出等问题",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "business",
+   "region": "cn",
+   "topic": "新余钢铁股份有限公司专用铁路安全事故多发，上海铁路监督管",
+   "type_label": "商业资本",
+   "region_label": "中国"
+  },
+  {
+   "id": "2944664081c33bbd",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "独家 | 成立两个月连融两轮，元材新界累计融资超亿元，打造材料物理智能引擎",
+   "link": "https://www.leiphone.com/category/industrynews/MF1JsriRmRwVBtm9.html",
+   "published": "2026-12-14T12:35:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261214/6b1f718a73260.jpg?imageView2/2/w/740",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/2944664081c33bbd.jpg",
+   "summary": "AI科技评论独家获悉，近日材料物理智能引擎公司元材新界（MATARIA）完成近亿元人民币种子+轮（Seed+）融资，由鼎晖VGC与耀途资本联合领投，恒旭资本、珂玺资本跟投，点石资本担任独家财务顾问。这是继10月君联资本和小苗朗程投资数千万元种子轮后，公司在不到两个月内完成的第二轮融资。本轮资金将用于跨尺度材料基础模型迭代、研发平台建设及产业试点。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "business",
+   "region": "global",
+   "topic": "独家 | 成立两个月连融两轮，元材新界累计融资超亿元，打",
+   "type_label": "商业资本",
+   "region_label": "全球"
+  },
+  {
+   "id": "f38b27225cc4ffaa",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "速卖通在厦门启动“欧美新主场”招商：低成本开辟第二增长曲线",
+   "link": "https://www.leiphone.com/category/industrynews/hAhm8QnuXeEsY0Fp.html",
+   "published": "2026-12-14T12:41:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261214/6b1f7358e6ed2.png?imageView2/2/w/740",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/f38b27225cc4ffaa.jpg",
+   "summary": "阿里速卖通宣布启动2027年第一轮大规模招商，计划2个月内在国内外举办近百场招商会，国内覆盖福建、广东、浙江、湖北、河南等核心跨境产业带，海外重点布局欧洲和美国。12月16日，速卖通“欧美新主场”招商会将在厦门举行，解读欧美市场趋势，公布最新招商政策，帮助中国商家低成本开辟第二增长曲线。公开信息显示，亚马逊全球开店跨境峰会也将于12月15日至17日在厦门举行。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "industry",
+   "region": "cn",
+   "topic": "速卖通在厦门启动“欧美新主场”招商：低成本开辟第二增长曲",
+   "type_label": "行业观察",
+   "region_label": "中国"
+  }
+ ],
+ "quick": [
+  {
+   "title": "上海佘山世茂深坑酒店将换牌希尔顿",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15444455.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "2ea12ac77907cd84",
+   "type": "other",
+   "type_label": "其他",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "一场风险投资的 Agent 实测：几乎全军覆没",
+   "title_cn": "",
+   "link": "https://www.tmtpost.com/8239277.html",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "id": "b82ced68a904a096",
+   "type": "industry",
+   "type_label": "行业观察",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "俄外长拉夫罗夫抵达迈阿密，专机绕飞“不友好国家”耗时21小时20分钟；普京将线上参加G20峰会",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748178.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "b8c8723db86df899",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "加拿大前总理保罗·马丁去世，享年88岁，加总理卡尼发声",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-14/10748251.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "343acb3da156da36",
+   "type": "other",
+   "type_label": "其他",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "「豆包手机」官宣下线智能体服务，这是 2026 年最可惜的 AI 硬件",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1700857?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "3163034b31db8b70",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "领克 900L 上市，28.98 万元的七座大车，装下了一家人，也装下了这个品牌的十年",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1700814?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "9edebc78c6d2f598",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "eu",
+   "region_label": "欧洲"
+  }
+ ],
+ "challenge": {
+  "question": "中美大模型差距又拉开了，国产算力要过预训练这一关",
+  "a": "文：冯伟冯大白 在Epoch AI截至12月8日的综合能力评估里，美国得分最高的模型换成了Claude Fable 5.2，中国得分最高的仍是10月发布的Kimi K3.1 Pro。用同一版分数往回看，10月23日两边相差约8分，到12月8日又拉开到约12分。",
+  "b": "编辑部 整理自MEET2027 量子位 | 公众号QbitAI 当通用大模型能够直接操控机器人，一个足够强的模型配上一具机械躯体，能解决机器人在物理世界中遇到的所有问题吗？过去几个月，AI连续把能力推到新的边界： AI正接连在数学、密码学等领域长期悬而未决的难题上取得突破。",
+  "diff": "两家来源类型不同（市场化媒体 / 垂直媒体），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "5cead027af1d8005",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体",
+    "source_kind": "市场化媒体",
+    "title": "中美大模型差距又拉开了，国产算力要过预训练这一关",
+    "link": "https://www.tmtpost.com/8239165.html",
+    "published": "2026-12-14T12:34:31+08:00",
+    "image_url": "https://images.tmtpost.com/uploads/images/wx/2026/12/20261214111445334296.jpg",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "cn",
+    "topic": "中美大模型差距又拉开了，国产算力要过预训练这一关",
+    "type_label": "技术进展",
+    "region_label": "中国"
+   },
+   {
+    "id": "599339ec121cd265",
+    "source_id": "qbitai",
+    "source_name": "量子位",
+    "source_kind": "垂直媒体",
+    "title": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技MEET2027",
+    "link": "https://www.qbitai.com/2026/12/516713.html",
+    "published": "2026-12-12T12:21:43+08:00",
+    "image_url": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "global",
+    "topic": "通用大模型之外，机器人还需“养成”物理直觉丨酷哇科技ME",
+    "type_label": "技术进展",
+    "region_label": "全球"
+   }
+  ],
+  "kind": "两个视角"
+ },
+ "counts": {
+  "ai": 9,
+  "world": 3,
+  "know": 4
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 345 条原始条目，26/26 个来源可用。按方向：国际局势 3 条、AI 发展 9 条、不为人知的知识 4 条。按事件类型：技术进展 5 条、商业资本 2 条、产品发布 2 条等。按地区：中国 7 条、美国 4 条、全球 4 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 9
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 4
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 3
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 5
+   },
+   {
+    "key": "business",
+    "label": "商业资本",
+    "n": 2
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 2
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 2
+   },
+   {
+    "key": "industry",
+    "label": "行业观察",
+    "n": 2
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 2
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 7
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 4
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 4
+   },
+   {
+    "key": "eu",
+    "label": "欧洲",
+    "n": 1
+   }
+  ],
+  "confirmed": [],
+  "confirmed_n": 0,
+  "source_kinds": [
+   {
+    "kind": "垂直媒体",
+    "n": 7
+   },
+   {
+    "kind": "市场化媒体",
+    "n": 6
+   },
+   {
+    "kind": "通讯社",
+    "n": 2
+   },
+   {
+    "kind": "公共媒体",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 345,
+  "selected": 16,
+  "raw": 3026,
+  "clusters": 329,
+  "dedup": 336,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-14 14:55",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-12-13",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-04",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-02",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-01",
+   "weekday": "周二"
+  }
+ ]
+}
