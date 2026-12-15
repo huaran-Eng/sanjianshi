@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-14 06:55",
+ "updated": "2026-12-15 13:09",
  "issues": [
+  {
+   "date": "2026-12-15",
+   "weekday": "周二",
+   "issue_no": 50,
+   "one_liner": "今天值得看：对话大晓机器人王晓刚：Kairos 3…；刚刚，DeepSeek 重磅更新，华为…",
+   "selected": 16,
+   "sources_ok": 26,
+   "groups": {
+    "ai": 9,
+    "world": 3,
+    "know": 4
+   },
+   "types": {
+    "tech": 7,
+    "research": 3,
+    "world": 2,
+    "policy": 1,
+    "business": 1,
+    "society": 1,
+    "other": 1
+   },
+   "regions": {
+    "global": 7,
+    "cn": 5,
+    "us": 3,
+    "asia": 1
+   },
+   "head": "本期入选 16 条，扫描 390 条原始条目，26/26 个来源可用。按方向：国际局势 3 条、AI 发展 9 条、不为人知的知识 4 条。"
+  },
   {
    "date": "2026-12-14",
    "weekday": "周一",
@@ -1477,15 +1506,20 @@
   }
  ],
  "aggregate": {
-  "issues": 49,
-  "items": 784,
+  "issues": 50,
+  "items": 800,
   "first": "2026-10-26",
-  "last": "2026-12-14",
+  "last": "2026-12-15",
   "types": [
    {
     "key": "world",
     "label": "国际关系",
-    "n": 180
+    "n": 182
+   },
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 129
    },
    {
     "key": "product",
@@ -1493,24 +1527,19 @@
     "n": 125
    },
    {
-    "key": "tech",
-    "label": "技术进展",
-    "n": 122
-   },
-   {
     "key": "business",
     "label": "商业资本",
-    "n": 79
+    "n": 80
    },
    {
     "key": "other",
     "label": "其他",
-    "n": 65
+    "n": 66
    },
    {
     "key": "research",
     "label": "研究进展",
-    "n": 56
+    "n": 59
    },
    {
     "key": "industry",
@@ -1520,12 +1549,12 @@
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 43
+    "n": 44
    },
    {
     "key": "society",
     "label": "社会民生",
-    "n": 35
+    "n": 36
    },
    {
     "key": "security",
@@ -1537,17 +1566,17 @@
    {
     "key": "cn",
     "label": "中国",
-    "n": 227
-   },
-   {
-    "key": "us",
-    "label": "美国",
-    "n": 194
+    "n": 232
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 193
+    "n": 200
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 197
    },
    {
     "key": "me",
@@ -1562,7 +1591,7 @@
    {
     "key": "asia",
     "label": "亚太",
-    "n": 30
+    "n": 31
    }
   ]
  }

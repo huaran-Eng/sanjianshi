@@ -1,0 +1,487 @@
+{
+ "date": "2026-12-15",
+ "date_cn": "12 月 15 日",
+ "weekday": "周二",
+ "issue_no": 50,
+ "one_liner": "今天值得看：对话大晓机器人王晓刚：Kairos 3…；刚刚，DeepSeek 重磅更新，华为…",
+ "lede": "扫描 390 条，从 26/26 个可用来源里留下 16 条：国际局势 3 条 · AI 发展 9 条 · 不为人知的知识 4 条。",
+ "cover_image": "assets/img/860a12d8471b4acf.jpg",
+ "headline": [
+  {
+   "id": "860a12d8471b4acf",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "对话大晓机器人王晓刚：Kairos 3.2 是物理智能跨越的又一步，机器人要在真实岗位中长出智慧",
+   "link": "https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html",
+   "published": "2026-12-15T17:32:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261215/6b2108ff8de2d.png?imageView2/2/w/740",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/860a12d8471b4acf.jpg",
+   "summary": "近日，大晓机器人发布并开源开悟世界模型3.2（Kairos 3.2）。这是具身行业第一个为物理智能体原生设计的世界动作基础模型：在双脑协同架构中，它作为System 1在端侧实时闭环运行，执行System 2下发的多粒度指令，自己判断什么时候该请云端介入。数字是这样的：20万小时第一视角（ego）视频、22.9亿条多粒度指令树预训练，真机少样本成功率从46.4%提升到75%；",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "对话大晓机器人王晓刚：Kairos 3.2 是物理智能跨",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  },
+  {
+   "id": "4d9cb963a0fdb6a9",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+   "link": "https://www.ifanr.com/1701279?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-15T06:52:57+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797288750670-14.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/4d9cb963a0fdb6a9.jpg",
+   "summary": "距离上一次版本更新不到两个月，DeepSeek 又带着新模型回来了，而这一次，值得关注的还有参与训练的国产 AI 芯片。就在刚刚，DeepSeek 正式发布新模型 DeepSeek-V4.1-Flash-1214，采用英伟达和华为昇腾 950DT 联合训练，官方网页端、App 与 API 均已同步更新，模型权重也已在 Hugging Face 和魔搭社区开放下载。图｜🔗 https://api-docs.deepseek.com/zh-",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "038b8674236c9e5b",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "GPT6.3之后，机器人大脑公司还值那么多钱吗？",
+   "link": "https://www.tmtpost.com/8241462.html",
+   "published": "2026-12-15T17:46:42+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/ca8f9687a190bb8c314dcbff3f2240c5_1797328005.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/038b8674236c9e5b.jpg",
+   "summary": "文 | 具身商业前哨 具身智能的“GPT时刻”还有多远？12月10日，宇树科技创始人王兴兴再次谈起这个问题。“我觉得会是非常快的一件事情，其实基本上已经接近临界点。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "GPT6.3之后，机器人大脑公司还值那么多钱吗？",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  }
+ ],
+ "featured": [
+  {
+   "id": "6834a742a252568d",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机器人触摸物理世界？",
+   "link": "https://www.leiphone.com/category/ai/W0ZqiDblFgLIHWiJ.html",
+   "published": "2026-12-15T14:56:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261215/6b20e426b5c0a.jpg?imageMogr2/quality/90",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/6834a742a252568d.jpg",
+   "summary": "独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机器人触摸物理世界？雷峰网 您正在使用IE低版浏览器，为了您的雷峰网账号安全和更好的产品体验，强烈建议使用更快更安全的浏览器 此为临时链接，仅用于文章预览，将在 时失效 人工智能 正文 发私信给 齐铖湧 发送 0 独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机器人触摸物理世界？本文作者： 齐铖湧 2026-12-15 14:56 导语：AI理解物理世界，摸到是第一步。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "ad7f056af8c1f528",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "全球媒体聚焦丨全球治理倡议为G20建立公平秩序提供基础框架",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10748809.shtml",
+   "published": "2026-12-15T11:06:40+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "尼日利亚主流媒体《蓝图报》(Blueprint)网站12月13日刊发印度学者维贾伊·普拉沙德(Vijay Prashad)的文章《G20会议对全球南方意味着什么？文章认为，当前世界面临战争、贸易紧张和发展压力，G20迈阿密峰会将检验世界主要经济体能否将彼此依存转化为共同责任，国际合作能否真正改善民众生活。文章认为，对全球南方国家而言，这一问题具有直接的现实意义。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "global",
+   "topic": "全球媒体聚焦丨全球治理倡议为G20建立公平秩序提供基础框",
+   "type_label": "国际关系",
+   "region_label": "全球"
+  },
+  {
+   "id": "18dd84172213b32f",
+   "source_id": "solidot",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "title": "减少娱乐性质的屏幕使用有助于改善心理健康",
+   "link": "https://www.solidot.org/story?sid=86172",
+   "published": "2026-12-15T19:47:58+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "summary": "本站提到的所有注册商标属于他们各自的所有人所有，评论属于其发表者所有，其余内容版权属于 solidot.org(2009- ) 所有 。京ICP证161336号 京ICP备15039648号-15 北京市公安局海淀分局备案号：11010802021500",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "cn",
+   "topic": "减少娱乐性质的屏幕使用有助于改善心理健康",
+   "type_label": "政策监管",
+   "region_label": "中国"
+  },
+  {
+   "id": "457da24055dcdc7c",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，机器人仍难以适应开放世界？",
+   "link": "https://www.leiphone.com/category/industrynews/n4lH2n0GNml6VCQZ.html",
+   "published": "2026-12-15T17:59:00+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "2026年，人工智能正迎来尖锐的能力边界检验。大模型在语言、图像、推理领域持续突破，人形机器人在仿真环境中不断完成高难度演示。行业熟练掌握封闭数字空间的拟合能力，但当系统脱离预设条件，踏入充满噪声、参数漂移、动态扰动的物理现实，便暴露出显著能力断层：识别目标不等于理解真实接触，规划动作不等于稳定执行，精彩演示更不等于长期可靠落地。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  },
+  {
+   "id": "19fc7f614b0d74ea",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "安理会审议乌克兰局势：平民伤亡上升 儿童和弱势群体面临严峻冬季危机",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143355",
+   "published": "2026-12-14T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-UN-Photo-SC-wideview.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/19fc7f614b0d74ea.jpg",
+   "summary": "安理会审议乌克兰局势：平民伤亡上升 儿童和弱势群体面临严峻冬季危机 2026年12月14日 和平与安全 联合国高级官员周一在 安理会 审议乌克兰局势时表示，战争持续近四年来，平民伤亡不断增加，能源基础设施和民用设施遭到袭击，严冬进一步加剧人道主义危机。他们呼吁各方保护平民和民用设施，确保人道主义援助准入，并通过外交努力结束战争。平民伤亡持续增加 战争影响不断扩大 联合国政治和建设和平事务副秘书长 迪卡洛 指出，2026年乌克兰平民伤亡达",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "global",
+   "topic": "安理会审议乌克兰局势：平民伤亡上升 儿童和弱势群体面临严",
+   "type_label": "国际关系",
+   "region_label": "全球"
+  }
+ ],
+ "quick": [
+  {
+   "title": "海委赴四川省调研水旱灾害防御工作",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15450954.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "f50c018255038d54",
+   "type": "society",
+   "type_label": "社会民生",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "曙光数创发布超模块scalePod，AIDC完成建设仅需79天",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15450977.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "0d4e16161b61c6bd",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "俄罗斯学者：让“全球南方”成为全球经济治理的重要力量",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749000.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "5829bf9516752c76",
+   "type": "research",
+   "type_label": "研究进展",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "OpenAI 发布扩展黎曼猜想证明",
+   "title_cn": "",
+   "link": "https://www.solidot.org/story?sid=86154",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "id": "295452749dae6111",
+   "type": "research",
+   "type_label": "研究进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
+   "title_cn": "",
+   "link": "https://www.tmtpost.com/8241411.html",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "id": "2d2d705b0c3b933d",
+   "type": "research",
+   "type_label": "研究进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "一瓶水能聊 23 年，为啥他们都说 AI 费水？",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1701436?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "fd0378c31df5e4c6",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  }
+ ],
+ "challenge": {
+  "question": "旅韩双胞胎大熊猫幼崽“睿宝”和“辉宝”平安接返回",
+  "a": "中国野生动物保护协会消息， 根据中韩大熊猫国际合作协议规定，经双方友好协商，旅居韩国三星爱宝乐园动物园的大熊猫幼崽“睿宝”(雌性，2023年7月7日生)和“辉宝”(雌性，2023年7月7日生)于今日平安运抵成都。为保障“睿宝”和“辉宝”安全顺利回国，我方选派经验丰富的兽医专家提前赴韩参与饲养护理，全面熟悉掌握它们的生活习性与饲养状况，协助韩方专家共同开展行为训练、日常体检与健康评估等工作，并与韩方专家同机护送它们平安回国。",
+  "b": "中新网 首尔12月15日(记者 金旭)当地时间15日，在韩国出生的双胞胎中国大熊猫“睿宝”和“辉宝”启程回国，位于京畿道龙仁市的爱宝乐园当天为它们举行欢送仪式。当天10时40分许，两只大熊猫乘坐特制车辆缓缓驶向爱宝乐园玫瑰园广场。",
+  "diff": "两家来源类型不同（市场化媒体 / 通讯社），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "221d8014139abdeb",
+    "source_id": "jiemian",
+    "source_name": "界面新闻",
+    "source_kind": "市场化媒体",
+    "title": "旅韩双胞胎大熊猫幼崽“睿宝”和“辉宝”平安接返回国",
+    "link": "https://www.jiemian.com/article/15450998.html",
+    "published": "2026-12-15T20:25:46+08:00",
+    "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+    "source_count": 1,
+    "pr": 0,
+    "group": "know",
+    "type": "business",
+    "region": "cn",
+    "topic": "旅韩双胞胎大熊猫幼崽“睿宝”和“辉宝”平安接返回国",
+    "type_label": "商业资本",
+    "region_label": "中国"
+   },
+   {
+    "id": "ceee09221383b759",
+    "source_id": "chinanews_world",
+    "source_name": "中国新闻网·国际",
+    "source_kind": "通讯社",
+    "title": "旅韩双胞胎大熊猫启程回国 民众依依惜别送祝福",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749210.shtml",
+    "published": "2026-12-15T19:43:14+08:00",
+    "image_url": null,
+    "source_count": 1,
+    "pr": 0,
+    "group": "know",
+    "type": "other",
+    "region": "asia",
+    "topic": "旅韩双胞胎大熊猫启程回国 民众依依惜别送祝福",
+    "type_label": "其他",
+    "region_label": "亚太"
+   }
+  ],
+  "kind": "两个视角"
+ },
+ "counts": {
+  "ai": 9,
+  "world": 3,
+  "know": 4
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 390 条原始条目，26/26 个来源可用。按方向：国际局势 3 条、AI 发展 9 条、不为人知的知识 4 条。按事件类型：技术进展 7 条、研究进展 3 条、国际关系 2 条等。按地区：全球 7 条、中国 5 条、美国 3 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 9
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 4
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 3
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 7
+   },
+   {
+    "key": "research",
+    "label": "研究进展",
+    "n": 3
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 2
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 1
+   },
+   {
+    "key": "business",
+    "label": "商业资本",
+    "n": 1
+   },
+   {
+    "key": "society",
+    "label": "社会民生",
+    "n": 1
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 7
+   },
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 5
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 3
+   },
+   {
+    "key": "asia",
+    "label": "亚太",
+    "n": 1
+   }
+  ],
+  "confirmed": [],
+  "confirmed_n": 0,
+  "source_kinds": [
+   {
+    "kind": "垂直媒体",
+    "n": 7
+   },
+   {
+    "kind": "市场化媒体",
+    "n": 5
+   },
+   {
+    "kind": "通讯社",
+    "n": 3
+   },
+   {
+    "kind": "公共媒体",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 390,
+  "selected": 16,
+  "raw": 3030,
+  "clusters": 370,
+  "dedup": 379,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-15 21:09",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-12-14",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-04",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-02",
+   "weekday": "周三"
+  }
+ ]
+}
