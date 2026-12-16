@@ -1,0 +1,494 @@
+{
+ "date": "2026-12-16",
+ "date_cn": "12 月 16 日",
+ "weekday": "周三",
+ "issue_no": 51,
+ "one_liner": "今天值得看：“大上下文”时代要来了？；对话大晓机器人王晓刚：Kairos 3…",
+ "lede": "扫描 421 条，从 26/26 个可用来源里留下 16 条：国际局势 4 条 · AI 发展 9 条 · 不为人知的知识 3 条。",
+ "cover_image": "assets/img/fe9903e73bd0f32d.jpg",
+ "headline": [
+  {
+   "id": "fe9903e73bd0f32d",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "“大上下文”时代要来了？",
+   "link": "https://www.tmtpost.com/8242785.html",
+   "published": "2026-12-16T14:45:02+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/dedaa42ccf8cd6db0361d21c0070b496_1797403507.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/fe9903e73bd0f32d.jpg",
+   "summary": "文 | 字母AI AI的性能越来越强，但上下文可能比AI更值钱。Notion联合OpenAI、微软、英伟达发起了一项倡议，名叫Interoperable Context。倡议信的核心内容，是要给所有AI Agent定一套上下文互通的规矩。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "“大上下文”时代要来了？",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "860a12d8471b4acf",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "对话大晓机器人王晓刚：Kairos 3.2 是物理智能跨越的又一步，机器人要在真实岗位中长出智慧",
+   "link": "https://www.leiphone.com/category/ai/FvCtnVDamMCHqo45.html",
+   "published": "2026-12-15T17:32:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261215/6b2108ff8de2d.png?imageView2/2/w/740",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/860a12d8471b4acf.jpg",
+   "summary": "近日，大晓机器人发布并开源开悟世界模型3.2（Kairos 3.2）。这是具身行业第一个为物理智能体原生设计的世界动作基础模型：在双脑协同架构中，它作为System 1在端侧实时闭环运行，执行System 2下发的多粒度指令，自己判断什么时候该请云端介入。数字是这样的：20万小时第一视角（ego）视频、22.9亿条多粒度指令树预训练，真机少样本成功率从46.4%提升到75%；",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "对话大晓机器人王晓刚：Kairos 3.2 是物理智能跨",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  },
+  {
+   "id": "4d9cb963a0fdb6a9",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+   "link": "https://www.ifanr.com/1701279?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-15T06:52:57+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797288750670-14.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/4d9cb963a0fdb6a9.jpg",
+   "summary": "距离上一次版本更新不到两个月，DeepSeek 又带着新模型回来了，而这一次，值得关注的还有参与训练的国产 AI 芯片。就在刚刚，DeepSeek 正式发布新模型 DeepSeek-V4.1-Flash-1214，采用英伟达和华为昇腾 950DT 联合训练，官方网页端、App 与 API 均已同步更新，模型权重也已在 Hugging Face 和魔搭社区开放下载。图｜🔗 https://api-docs.deepseek.com/zh-",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "162756375113d686",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "Anthropic 创始人深度访谈：AI 命运看人类选择",
+   "link": "https://www.tmtpost.com/8242868.html",
+   "published": "2026-12-16T14:33:31+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/6cb26f3fac13cef742fb9536d0ff3ffe_1797402816.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/162756375113d686.jpg",
+   "summary": "文 | 反应堆Reactor 作为Anthropic的联合创始人，达里奥・阿莫迪的经历本身就充满矛盾色彩，原本深耕物理与生物医学，因亲人病痛转向人工智能，一手推动大模型能力不断向上突破，同时又是行业内最坚定的 AI 安全倡导者。近期Anthropic创始人、CEO达里奥·阿莫代伊在做客《60分钟》的深度访谈，在访谈中，他完整回顾个人成长与创业心路历程，直面递归自我改进、密码安全、AI 末日论、监管博弈、超级智能、人类让渡决策权等行业最尖",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "Anthropic 创始人深度访谈：AI 命运看人类选择",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "60323bb47aef8c0b",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，构成危害人类罪",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143364",
+   "published": "2026-12-15T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/18-12-2023-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/60323bb47aef8c0b.jpg",
+   "summary": "联合国乌克兰问题独立国际调查委员会周二发布报告指出，俄罗斯当局在乌克兰被占领区强行推行俄罗斯教育体系，包括爱国主义和军事教育，严重剥夺乌克兰儿童接受尊重其文化认同、语言和民族价值观教育的基本权利。委员会认定，俄罗斯联邦犯下了“迫害”这一危害人类罪。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "industry",
+   "region": "global",
+   "topic": "独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，",
+   "type_label": "行业观察",
+   "region_label": "全球"
+  },
+  {
+   "id": "718cd5c5093bbca7",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "上交所：继续发展指数产品，完善主被动协同的多层次ETF产品谱系",
+   "link": "https://www.jiemian.com/article/15454023.html",
+   "published": "2026-12-16T15:10:04+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220712/165760844893303600_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "summary": "上交所：继续发展指数产品，完善主被动协同的多层次ETF产品谱系|界面新闻 · 快讯 股市快讯 上交所：继续发展指数产品，完善主被动协同的多层次ETF产品谱系 原创新闻 界面快报 · 来源：界面新闻 近日，上海证券交易所党委书记、理事长邱勇主持召开党委会议，深入学习中央经济工作会议精神，落实国务院常务会议和全国金融系统工作会议要求，传达学习证监会党委工作部署，研究贯彻落实举措。会议强调，聚焦服务经济高质量发展。不断提升服务实体经济能力，持",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "cn",
+   "topic": "上交所：继续发展指数产品，完善主被动协同的多层次ETF产",
+   "type_label": "政策监管",
+   "region_label": "中国"
+  },
+  {
+   "id": "6834a742a252568d",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机器人触摸物理世界？",
+   "link": "https://www.leiphone.com/category/ai/W0ZqiDblFgLIHWiJ.html",
+   "published": "2026-12-15T14:56:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261215/6b20e426b5c0a.jpg?imageMogr2/quality/90",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/6834a742a252568d.jpg",
+   "summary": "独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机器人触摸物理世界？雷峰网 您正在使用IE低版浏览器，为了您的雷峰网账号安全和更好的产品体验，强烈建议使用更快更安全的浏览器 此为临时链接，仅用于文章预览，将在 时失效 人工智能 正文 发私信给 齐铖湧 发送 0 独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机器人触摸物理世界？本文作者： 齐铖湧 2026-12-15 14:56 导语：AI理解物理世界，摸到是第一步。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "独家对话破晓智能杨朔：国内最年轻的 AI 教授，如何让机",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "19fc7f614b0d74ea",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "安理会审议乌克兰局势：平民伤亡上升 儿童和弱势群体面临严峻冬季危机",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143355",
+   "published": "2026-12-14T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-UN-Photo-SC-wideview.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/19fc7f614b0d74ea.jpg",
+   "summary": "联合国高级官员周一在安理会审议乌克兰局势时表示，战争持续近四年来，平民伤亡不断增加，能源基础设施和民用设施遭到袭击，严冬进一步加剧人道主义危机。他们呼吁各方保护平民和民用设施，确保人道主义援助准入，并通过外交努力结束战争。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "global",
+   "topic": "安理会审议乌克兰局势：平民伤亡上升 儿童和弱势群体面临严",
+   "type_label": "国际关系",
+   "region_label": "全球"
+  }
+ ],
+ "quick": [
+  {
+   "title": "减少娱乐性质的屏幕使用有助于改善心理健康",
+   "title_cn": "",
+   "link": "https://www.solidot.org/story?sid=86172",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "id": "18dd84172213b32f",
+   "type": "research",
+   "type_label": "研究进展",
+   "region": "me",
+   "region_label": "中东"
+  },
+  {
+   "title": "7款AI管家，谁能推倒互联网的围墙？",
+   "title_cn": "",
+   "link": "https://www.tmtpost.com/8242722.html",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "id": "bff5e271634bfe77",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "毛宁发布多条帖文，介绍习近平会见欧盟及德英法三国领导人情况",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-16/10749508.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "ad6a6ba17f7d3285",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "eu",
+   "region_label": "欧洲"
+  },
+  {
+   "title": "中国华电捐款2000万元支援甘肃会宁抗震救灾",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15454049.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "86a611228d22383f",
+   "type": "other",
+   "type_label": "其他",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "某头部模型厂遭算力供应商拉黑；国产AI芯片先进产能缺口或超百万颗；沐曦首笔CVC投资曝光；AI Infra软件估值上涨遇阻丨算力情报局Vol.14",
+   "title_cn": "",
+   "link": "https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "id": "e7fe3262328b63cb",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "国际观察：东京审判对南京大屠杀的司法定论不容模糊",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-15/10749324.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "72c4fe826c36c36e",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "asia",
+   "region_label": "亚太"
+  }
+ ],
+ "challenge": {
+  "question": "碳硅道统｜2026具身智能的现实考题：为什么堆再",
+  "a": "2026年，人工智能正迎来尖锐的能力边界检验。大模型在语言、图像、推理领域持续突破，人形机器人在仿真环境中不断完成高难度演示。",
+  "b": "算力硬件、机器人盘中持续走高，消息面上，新一代全国产超节点12月15日发布，将促进我国高端算力供给能力进一步提升，为算力网建设提供技术支撑。此外，近日DeepSeek官宣V4.1-Flash-1214版本通过英伟达GPU和华为昇腾950DT联合训练，整体性能已媲美参数规模为其数倍的其他开源模型。",
+  "diff": "两家来源类型不同（垂直媒体 / 市场化媒体），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "457da24055dcdc7c",
+    "source_id": "leiphone",
+    "source_name": "雷锋网",
+    "source_kind": "垂直媒体",
+    "title": "碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，机器人仍难以适应开放世界？",
+    "link": "https://www.leiphone.com/category/industrynews/n4lH2n0GNml6VCQZ.html",
+    "published": "2026-12-15T17:59:00+08:00",
+    "image_url": null,
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "cn",
+    "topic": "碳硅道统｜2026具身智能的现实考题：为什么堆再多算力，",
+    "type_label": "技术进展",
+    "region_label": "中国"
+   },
+   {
+    "id": "24dd5ce1787c53a8",
+    "source_id": "jiemian",
+    "source_name": "界面新闻",
+    "source_kind": "市场化媒体",
+    "title": "科创综指ETF鹏华(589680)标的指数红盘向上，算力硬件、机器人午后爆发，国产化加速叠加产业持续增长催化板块行情",
+    "link": "https://www.jiemian.com/article/15453941.html",
+    "published": "2026-12-16T15:11:58+08:00",
+    "image_url": "https:https://img.jiemian.com/101/original/ai/20261216/179740437859481700_a580x330.png",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "cn",
+    "topic": "科创综指ETF鹏华(589680)标的指数红盘向上，算力",
+    "type_label": "技术进展",
+    "region_label": "中国"
+   }
+  ],
+  "kind": "两个视角"
+ },
+ "counts": {
+  "ai": 9,
+  "world": 4,
+  "know": 3
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 421 条原始条目，26/26 个来源可用。按方向：国际局势 4 条、AI 发展 9 条、不为人知的知识 3 条。按事件类型：技术进展 9 条、国际关系 3 条、政策监管 1 条等。按地区：中国 8 条、全球 3 条、美国 2 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 9
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 4
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 3
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 9
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 3
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 1
+   },
+   {
+    "key": "research",
+    "label": "研究进展",
+    "n": 1
+   },
+   {
+    "key": "industry",
+    "label": "行业观察",
+    "n": 1
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 8
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 3
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 2
+   },
+   {
+    "key": "eu",
+    "label": "欧洲",
+    "n": 1
+   },
+   {
+    "key": "me",
+    "label": "中东",
+    "n": 1
+   },
+   {
+    "key": "asia",
+    "label": "亚太",
+    "n": 1
+   }
+  ],
+  "confirmed": [],
+  "confirmed_n": 0,
+  "source_kinds": [
+   {
+    "kind": "市场化媒体",
+    "n": 6
+   },
+   {
+    "kind": "垂直媒体",
+    "n": 6
+   },
+   {
+    "kind": "公共媒体",
+    "n": 2
+   },
+   {
+    "kind": "通讯社",
+    "n": 2
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 421,
+  "selected": 16,
+  "raw": 3039,
+  "clusters": 399,
+  "dedup": 414,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-16 15:51",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-12-15",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-04",
+   "weekday": "周五"
+  }
+ ]
+}

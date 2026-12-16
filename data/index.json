@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-15 13:09",
+ "updated": "2026-12-16 07:51",
  "issues": [
+  {
+   "date": "2026-12-16",
+   "weekday": "周三",
+   "issue_no": 51,
+   "one_liner": "今天值得看：“大上下文”时代要来了？；对话大晓机器人王晓刚：Kairos 3…",
+   "selected": 16,
+   "sources_ok": 26,
+   "groups": {
+    "ai": 9,
+    "world": 4,
+    "know": 3
+   },
+   "types": {
+    "tech": 9,
+    "world": 3,
+    "policy": 1,
+    "research": 1,
+    "industry": 1,
+    "other": 1
+   },
+   "regions": {
+    "cn": 8,
+    "global": 3,
+    "us": 2,
+    "eu": 1,
+    "me": 1,
+    "asia": 1
+   },
+   "head": "本期入选 16 条，扫描 421 条原始条目，26/26 个来源可用。按方向：国际局势 4 条、AI 发展 9 条、不为人知的知识 3 条。"
+  },
   {
    "date": "2026-12-15",
    "weekday": "周二",
@@ -1506,20 +1536,20 @@
   }
  ],
  "aggregate": {
-  "issues": 50,
-  "items": 800,
+  "issues": 51,
+  "items": 816,
   "first": "2026-10-26",
-  "last": "2026-12-15",
+  "last": "2026-12-16",
   "types": [
    {
     "key": "world",
     "label": "国际关系",
-    "n": 182
+    "n": 185
    },
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 129
+    "n": 138
    },
    {
     "key": "product",
@@ -1534,22 +1564,22 @@
    {
     "key": "other",
     "label": "其他",
-    "n": 66
+    "n": 67
    },
    {
     "key": "research",
     "label": "研究进展",
-    "n": 59
+    "n": 60
    },
    {
     "key": "industry",
     "label": "行业观察",
-    "n": 52
+    "n": 53
    },
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 44
+    "n": 45
    },
    {
     "key": "society",
@@ -1566,32 +1596,32 @@
    {
     "key": "cn",
     "label": "中国",
-    "n": 232
+    "n": 240
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 200
+    "n": 203
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 197
+    "n": 199
    },
    {
     "key": "me",
     "label": "中东",
-    "n": 85
+    "n": 86
    },
    {
     "key": "eu",
     "label": "欧洲",
-    "n": 55
+    "n": 56
    },
    {
     "key": "asia",
     "label": "亚太",
-    "n": 31
+    "n": 32
    }
   ]
  }
