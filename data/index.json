@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-16 07:51",
+ "updated": "2026-12-16 23:20",
  "issues": [
+  {
+   "date": "2026-12-17",
+   "weekday": "周四",
+   "issue_no": 52,
+   "one_liner": "今天值得看：刚刚，Gemini 又发新模型，但这次…；【专题报道】“安全不能等待”：聚焦人工…",
+   "selected": 16,
+   "sources_ok": 26,
+   "groups": {
+    "ai": 10,
+    "world": 4,
+    "know": 2
+   },
+   "types": {
+    "tech": 9,
+    "policy": 3,
+    "industry": 2,
+    "world": 1,
+    "society": 1
+   },
+   "regions": {
+    "global": 7,
+    "us": 5,
+    "cn": 3,
+    "eu": 1
+   },
+   "head": "本期入选 16 条，扫描 411 条原始条目，26/26 个来源可用。按方向：国际局势 4 条、AI 发展 10 条、不为人知的知识 2 条"
+  },
   {
    "date": "2026-12-16",
    "weekday": "周三",
@@ -1536,20 +1563,20 @@
   }
  ],
  "aggregate": {
-  "issues": 51,
-  "items": 816,
+  "issues": 52,
+  "items": 832,
   "first": "2026-10-26",
-  "last": "2026-12-16",
+  "last": "2026-12-17",
   "types": [
    {
     "key": "world",
     "label": "国际关系",
-    "n": 185
+    "n": 186
    },
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 138
+    "n": 147
    },
    {
     "key": "product",
@@ -1574,17 +1601,17 @@
    {
     "key": "industry",
     "label": "行业观察",
-    "n": 53
+    "n": 55
    },
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 45
+    "n": 48
    },
    {
     "key": "society",
     "label": "社会民生",
-    "n": 36
+    "n": 37
    },
    {
     "key": "security",
@@ -1596,17 +1623,17 @@
    {
     "key": "cn",
     "label": "中国",
-    "n": 240
+    "n": 243
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 203
+    "n": 210
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 199
+    "n": 204
    },
    {
     "key": "me",
@@ -1616,7 +1643,7 @@
    {
     "key": "eu",
     "label": "欧洲",
-    "n": 56
+    "n": 57
    },
    {
     "key": "asia",

@@ -1,0 +1,478 @@
+{
+ "date": "2026-12-17",
+ "date_cn": "12 月 17 日",
+ "weekday": "周四",
+ "issue_no": 52,
+ "one_liner": "今天值得看：刚刚，Gemini 又发新模型，但这次…；【专题报道】“安全不能等待”：聚焦人工…",
+ "lede": "扫描 411 条，从 26/26 个可用来源里留下 16 条：国际局势 4 条 · AI 发展 10 条 · 不为人知的知识 2 条。",
+ "cover_image": "assets/img/34f61d9b253fb18e.jpg",
+ "headline": [
+  {
+   "id": "34f61d9b253fb18e",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+   "link": "https://www.ifanr.com/1702019?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-17T06:55:08+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797455792021-1.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/34f61d9b253fb18e.jpg",
+   "summary": "如果要用一张图概括过去两年的 AI 行业，大概就是这个永不停歇的注意力怪圈。Attention Is All You Need（注意力就是你所需要的一切），如今看来也是个商业定律。大模型也有保质期，有些模型虽然还活着，但只要失去了舆论的声浪，就仿佛已经死了。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  },
+  {
+   "id": "d3fea15457626ade",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "【专题报道】“安全不能等待”：聚焦人工智能安全 三大科技巨头在联合国发声",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143369",
+   "published": "2026-12-15T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/06/29-06-2026-AdobeStock_AI_01.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/d3fea15457626ade.jpg",
+   "summary": "在各国代表准备迎接明年5月第二届全球人工智能治理对话之际，一场题为“负责任的人工智能：一场属于所有人的变革”的非正式会议在联合国举行。安思哲（Anthropic)、谷歌和微软三家人工智能领域的重要企业代表出席会议，分别介绍了企业内部安全措施、AI生成内容识别技术，以及对政府监管和国际协作的政策建议。在人工智能能力快速演进、全球治理规则仍在探索之际，科技企业如何证明自己能够负责任地开发和部署AI，正成为国际社会关注的焦点。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "global",
+   "topic": "【专题报道】“安全不能等待”：聚焦人工智能安全 三大科技",
+   "type_label": "政策监管",
+   "region_label": "全球"
+  },
+  {
+   "id": "7b99194dfa24d66b",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险",
+   "link": "https://www.leiphone.com/category/ai/CemTgLk4R2ojmsDo.html",
+   "published": "2026-12-16T17:56:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261216/6b226003b1ac0.jpg?imageMogr2/quality/90",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/7b99194dfa24d66b.jpg",
+   "summary": "递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险 | 雷峰网 您正在使用IE低版浏览器，为了您的雷峰网账号安全和更好的产品体验，强烈建议使用更快更安全的浏览器 此为临时链接，仅用于文章预览，将在 时失效 人工智能 正文 发私信给 冯典俊 发送 0 递刀给幼儿、撒谎隐瞒！Anthropic最新研究发现，在文本安全测试中表现近乎完美的大模型，接管模拟机器人后，却频频出现危险决策和隐瞒错误的行为。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "4d9cb963a0fdb6a9",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿式编程再进化",
+   "link": "https://www.ifanr.com/1701279?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-15T06:52:57+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797288750670-14.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/4d9cb963a0fdb6a9.jpg",
+   "summary": "距离上一次版本更新不到两个月，DeepSeek 又带着新模型回来了，而这一次，值得关注的还有参与训练的国产 AI 芯片。就在刚刚，DeepSeek 正式发布新模型 DeepSeek-V4.1-Flash-1214，采用英伟达和华为昇腾 950DT 联合训练，官方网页端、App 与 API 均已同步更新，模型权重也已在 Hugging Face 和魔搭社区开放下载。图｜🔗 https://api-docs.deepseek.com/zh-",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "刚刚，DeepSeek 重磅更新，华为昇腾参与训练，许愿",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "ed68815bbd689443",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "俄乌两天交换2004名被俘军人",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750071.shtml",
+   "published": "2026-12-17T06:14:21+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "中新社 莫斯科12月16日电 俄罗斯国防部16日表示，当天502名俄军事人员已从乌克兰控制地区返回。作为交换，502名乌克兰军人被移交给乌方。此次在白俄罗斯戈梅利州“新古塔”边境检查站进行的俄乌大规模交换被俘人员行动持续两天，双方各自交换了1002名军人。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "global",
+   "topic": "俄乌两天交换2004名被俘军人",
+   "type_label": "国际关系",
+   "region_label": "全球"
+  },
+  {
+   "id": "18dd84172213b32f",
+   "source_id": "solidot",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "title": "减少娱乐性质的屏幕使用有助于改善心理健康",
+   "link": "https://www.solidot.org/story?sid=86172",
+   "published": "2026-12-15T19:47:58+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "summary": "本站提到的所有注册商标属于他们各自的所有人所有，评论属于其发表者所有，其余内容版权属于 solidot.org(2009- ) 所有 。京ICP证161336号 京ICP备15039648号-15 北京市公安局海淀分局备案号：11010802021500",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "cn",
+   "topic": "减少娱乐性质的屏幕使用有助于改善心理健康",
+   "type_label": "政策监管",
+   "region_label": "中国"
+  },
+  {
+   "id": "25ca8c025f728bc5",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "GPT-6.3 Astra 发布后，我觉得不用急着学 AI 了",
+   "link": "https://www.ifanr.com/1701553?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-15T21:13:03+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/AI999.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/25ca8c025f728bc5.jpg",
+   "summary": "「只要我学得够慢，我就可以不用学。」 最近，我们越来越能理解这句话了。尤其是 GPT-6.3 Astra 以极其真实的前端视频制作，和几乎是要挑战一切的多模态能力，再一次挑动着每个人的神经，「震惊瘫坐」成为一种常态。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "GPT-6.3 Astra 发布后，我觉得不用急着学 A",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  },
+  {
+   "id": "60323bb47aef8c0b",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，构成危害人类罪",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143364",
+   "published": "2026-12-15T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/18-12-2023-UNICEF-Ukraine-02.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/60323bb47aef8c0b.jpg",
+   "summary": "联合国乌克兰问题独立国际调查委员会周二发布报告指出，俄罗斯当局在乌克兰被占领区强行推行俄罗斯教育体系，包括爱国主义和军事教育，严重剥夺乌克兰儿童接受尊重其文化认同、语言和民族价值观教育的基本权利。委员会认定，俄罗斯联邦犯下了“迫害”这一危害人类罪。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "industry",
+   "region": "global",
+   "topic": "独立调查委员会：俄罗斯在乌克兰被占领区强行推行俄式教育，",
+   "type_label": "行业观察",
+   "region_label": "全球"
+  }
+ ],
+ "quick": [
+  {
+   "title": "塞尔维亚军工厂大火已被扑灭",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-17/10750074.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "483e681336af514b",
+   "type": "society",
+   "type_label": "社会民生",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "某头部模型厂遭算力供应商拉黑；国产AI芯片先进产能缺口或超百万颗；沐曦首笔CVC投资曝光；AI Infra软件估值上涨遇阻丨算力情报局Vol.14",
+   "title_cn": "",
+   "link": "https://www.leiphone.com/category/chips/X6sldPnvKhW8vQkK.html",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "id": "e7fe3262328b63cb",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "欧洲主要股指集体收跌，德国DAX30指数跌1.28%",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15455902.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "0e2f9a11c812fa81",
+   "type": "industry",
+   "type_label": "行业观察",
+   "region": "eu",
+   "region_label": "欧洲"
+  },
+  {
+   "title": "物理AI撞墙？群核用机器狗+3D高斯爆改数据流水线，硅谷巨头排队上车",
+   "title_cn": "",
+   "link": "https://www.qbitai.com/2026/12/517395.html",
+   "source_name": "量子位",
+   "source_kind": "垂直媒体",
+   "id": "f146abef6d899f57",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "联合国：古巴面临数十年来“最艰难的一年”",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143368",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "bb8a7e3c9ea5bad5",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "碎纸机不再安全？20 分钟还原私密文件残渣，GPT-6.3 Astra 突破了什么？",
+   "title_cn": "",
+   "link": "https://www.leiphone.com/category/yanxishe/BPJtVL91lHdiSlPp.html",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "id": "0a04f5cc9233b6ec",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  }
+ ],
+ "challenge": {
+  "question": "刚刚，OpenAI自研芯片推理性能超过英伟达！G",
+  "a": "OpenAI自研芯片，性能真超过英伟达了。刚刚，SemiAnalysis公布了OpenAI首款自研AI芯片Jalapeño （墨西哥辣椒） 的首份AgentX成绩。",
+  "b": "SpaceX联手博通研发AI芯片，拟于2028年开始生产|界面新闻 · 快讯 商业快报 SpaceX SpaceX联手博通研发AI芯片，拟于2028年开始生产 原创新闻 界面快报 · 来源：界面新闻 12月17日，据报道，SpaceX正与博通合作开发一款人工智能芯片，以降低对英伟达的依赖。SpaceX计划最早于2028年年中开始生产该芯片，但芯片设计也可能要到2029年才能完成并进入制造阶段。",
+  "diff": "两家来源类型不同（垂直媒体 / 市场化媒体），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "a731ac7fb9592a46",
+    "source_id": "qbitai",
+    "source_name": "量子位",
+    "source_kind": "垂直媒体",
+    "title": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与研发",
+    "link": "https://www.qbitai.com/2026/12/517511.html",
+    "published": "2026-12-16T09:18:27+08:00",
+    "image_url": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "us",
+    "topic": "刚刚，OpenAI自研芯片推理性能超过英伟达！GPT参与",
+    "type_label": "技术进展",
+    "region_label": "美国"
+   },
+   {
+    "id": "fc2e45fac2e939da",
+    "source_id": "jiemian",
+    "source_name": "界面新闻",
+    "source_kind": "市场化媒体",
+    "title": "SpaceX联手博通研发AI芯片，拟于2028年开始生产",
+    "link": "https://www.jiemian.com/article/15455960.html",
+    "published": "2026-12-17T06:54:20+08:00",
+    "image_url": "https:https://img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "global",
+    "topic": "SpaceX联手博通研发AI芯片，拟于2028年开始生产",
+    "type_label": "技术进展",
+    "region_label": "全球"
+   }
+  ],
+  "kind": "两个视角"
+ },
+ "counts": {
+  "ai": 10,
+  "world": 4,
+  "know": 2
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 411 条原始条目，26/26 个来源可用。按方向：国际局势 4 条、AI 发展 10 条、不为人知的知识 2 条。按事件类型：技术进展 9 条、政策监管 3 条、行业观察 2 条等。按地区：全球 7 条、美国 5 条、中国 3 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 10
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 4
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 2
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 9
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 3
+   },
+   {
+    "key": "industry",
+    "label": "行业观察",
+    "n": 2
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 1
+   },
+   {
+    "key": "society",
+    "label": "社会民生",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 7
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 5
+   },
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 3
+   },
+   {
+    "key": "eu",
+    "label": "欧洲",
+    "n": 1
+   }
+  ],
+  "confirmed": [],
+  "confirmed_n": 0,
+  "source_kinds": [
+   {
+    "kind": "垂直媒体",
+    "n": 9
+   },
+   {
+    "kind": "公共媒体",
+    "n": 3
+   },
+   {
+    "kind": "通讯社",
+    "n": 2
+   },
+   {
+    "kind": "市场化媒体",
+    "n": 2
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 411,
+  "selected": 16,
+  "raw": 3043,
+  "clusters": 390,
+  "dedup": 404,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-17 07:20",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-12-16",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "周六"
+  }
+ ]
+}
