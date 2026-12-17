@@ -1,0 +1,490 @@
+{
+ "date": "2026-12-18",
+ "date_cn": "12 月 18 日",
+ "weekday": "周五",
+ "issue_no": 53,
+ "one_liner": "今天值得看：DeepSeek开源昇腾推理代码之后…；OpenAI Skydive 引爆具身…",
+ "lede": "扫描 404 条，从 26/26 个可用来源里留下 16 条：国际局势 4 条 · AI 发展 7 条 · 不为人知的知识 3 条。",
+ "cover_image": "assets/img/6aa4fdb0e080effd.jpg",
+ "headline": [
+  {
+   "id": "6aa4fdb0e080effd",
+   "source_id": "qbitai",
+   "source_name": "量子位",
+   "source_kind": "垂直媒体",
+   "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+   "link": "https://www.qbitai.com/2026/12/517805.html",
+   "published": "2026-12-17T18:54:26+08:00",
+   "image_url": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/6aa4fdb0e080effd.jpg",
+   "summary": "进入12月，国产算力产业接连迎来几个值得关注的信号。一边是海外算力供给的不确定性仍在加剧。另一边，国产模型与国产芯片的协同正在不断深入。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "c78f9d90c238d10d",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "OpenAI Skydive 引爆具身圈，VLA、WAM 要完？",
+   "link": "https://www.leiphone.com/category/academic/BXjWOUI66AzwatGz.html",
+   "published": "2026-12-17T11:14:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261217/6b23455ea4e05.png?imageMogr2/quality/90",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/c78f9d90c238d10d.jpg",
+   "summary": "“今天看这个Skydive很兴奋呀，有了real-time CUA，real-time RUA还会远吗？” “Skydive is a robot foundation model！” “RUA这回是真的solve了。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "OpenAI Skydive 引爆具身圈，VLA、WAM",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "34f61d9b253fb18e",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+   "link": "https://www.ifanr.com/1702019?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-17T06:55:08+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797455792021-1.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/34f61d9b253fb18e.jpg",
+   "summary": "如果要用一张图概括过去两年的 AI 行业，大概就是这个永不停歇的注意力怪圈。Attention Is All You Need（注意力就是你所需要的一切），如今看来也是个商业定律。大模型也有保质期，有些模型虽然还活着，但只要失去了舆论的声浪，就仿佛已经死了。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  }
+ ],
+ "featured": [
+  {
+   "id": "52eef88690879ebb",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "智源开源 OCDDE：基于 OC2.5 系综采样，打通结构预测到药物研发决策的闭环",
+   "link": "https://www.leiphone.com/category/ai/otCfu2JvONdaOPHE.html",
+   "published": "2026-12-17T17:57:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261217/6b23b0f00656c.png?imageView2/2/w/740",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/52eef88690879ebb.jpg",
+   "summary": "AlphaFold 3 等全原子共折叠模型的问世，看似解决了单姿态结构预测难题，但在真实的药物发现中，Apo锁定的隐蔽口袋、立体化学违规、错位的置信度打分以及“模式坍塌”，依然让实际的药物研发频频卡壳。近日，北京智源人工智能研究院 OpenComplex 团队（OCXLabs）正式发布了开源、模块化药物设计引擎——OCDDE v0.1（OpenComplex Drug Design Engine）。该框架构建于团队近期开源的全原子生成式",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "智源开源 OCDDE：基于 OC2.5 系综采样，打通结",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "074f437239245b72",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "欧盟对俄罗斯发起第22轮制裁",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750730.shtml",
+   "published": "2026-12-18T00:03:34+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "中新社 布鲁塞尔12月17日电 (记者 德永健)欧盟17日对俄罗斯发起第22轮制裁，涉及能源、金融、贸易、体育、签证等多个领域，同时将针对俄罗斯的经济制裁延长至2029年12月末。据欧盟理事会当日发布的公告，欧盟能源制裁将74艘油轮列入俄罗斯“影子船队”名单，将支持俄罗斯“影子船队”的12个个人和实体以及支持俄罗斯能源业的20个个人和实体列为制裁对象，将俄罗斯两座港口和两家炼油厂列为制裁对象。金融制裁方面，欧盟将俄罗斯6家银行、63家信",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "eu",
+   "topic": "欧盟对俄罗斯发起第22轮制裁",
+   "type_label": "政策监管",
+   "region_label": "欧洲"
+  },
+  {
+   "id": "6bb750abf782f9a3",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "辞职后去摆摊，我在市集谋“出路”",
+   "link": "https://www.tmtpost.com/8244212.html",
+   "published": "2026-12-17T12:40:09+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/1e25ed9fe71f59537cf4c47d272c5e4e_1797484658.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "img": "assets/img/6bb750abf782f9a3.jpg",
+   "summary": "江琪刚结束一场为期七天的市集。最后一天收摊时，她把没卖完的手工饰品、挂件和陈列道具一一装箱、收拾妥当，等回到家，已经过了午夜。这样的深夜收工，对她来说早已是常态。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "other",
+   "region": "global",
+   "topic": "辞职后去摆摊，我在市集谋“出路”",
+   "type_label": "其他",
+   "region_label": "全球"
+  },
+  {
+   "id": "20bc6eaf077387fc",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "SuperMimic作者廖洽源开源roto，让动作重定向不再穿模",
+   "link": "https://www.leiphone.com/category/academic/GPPDfFdbKl17f5g3.html",
+   "published": "2026-12-17T11:25:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261217/6b2354f5028a4.png?imageMogr2/quality/90",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/20bc6eaf077387fc.jpg",
+   "summary": "CoRL 2026 最佳论文《SuperMimic》第一作者 、 加州大学伯克利分校博士生廖洽源，在 GitHub 开源了新项目 roto。这一次，他将目光投向了机器人训练前的动作数据处理环节。人类做一个下蹲、转身动作，动作捕捉系统就能记录下完整的运动轨迹。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "SuperMimic作者廖洽源开源roto，让动作重定向",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "948f54551fbb5a2f",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "普京表示将回应北约遏制 在受威胁方向部署兵力",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-18/10750731.shtml",
+   "published": "2026-12-18T03:01:41+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "中新社 莫斯科12月17日电 俄罗斯总统普京17日在俄国防部部务委员会扩大会议上表示，北约持续扩张军事设施、在俄边境附近部署进攻性武器，并以“虚构威胁”为借口对俄实施“全面遏制”，俄方将作出回应，在受到威胁的方向部署相应兵力。普京说，北约在俄边境附近部署进攻性武器已成为系统性行动，其官方文件将俄直接列为“长期威胁”，并提出所谓对俄“战争胜利论”。今年7月北约峰会进一步确定了推动成员国军事化和进一步扩军的路线。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "global",
+   "topic": "普京表示将回应北约遏制 在受威胁方向部署兵力",
+   "type_label": "国际关系",
+   "region_label": "全球"
+  }
+ ],
+ "quick": [
+  {
+   "title": "国家防减救灾委办公室、应急管理部持续组织联合会商，调度部署新一轮大范围雨雪冰冻天气防范应对工作",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15460251.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "efb374a7221412a5",
+   "type": "society",
+   "type_label": "社会民生",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "AI黑客不怕防火墙，但是怕俄罗斯方块",
+   "title_cn": "",
+   "link": "https://www.tmtpost.com/8243660.html",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "id": "c88a21709fa8d7de",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "卸任记者会古特雷斯强调：战争不能成为常态，《联合国宪章》永不过期",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143370",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "ba1586682a0248f2",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+   "title_cn": "",
+   "link": "https://sspai.com/post/120537",
+   "source_name": "少数派",
+   "source_kind": "社区",
+   "id": "3dee015159aea636",
+   "type": "other",
+   "type_label": "其他",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "Global post-election report",
+   "title_cn": "",
+   "link": "https://openai.com/index/global-post-election-report",
+   "source_name": "OpenAI 官方博客",
+   "source_kind": "厂商官方",
+   "id": "8c164e51ffc2f6d9",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "欧盟正式通过对俄第22轮制裁方案",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15460182.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "113ecfa9b679d33e",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "eu",
+   "region_label": "欧洲"
+  }
+ ],
+ "challenge": {
+  "question": "xkcd 3338: Internet Frie",
+  "a": "xkcd 3338: Internet Friends Simon Willison’s Weblog Newsletter Sponsored by: Fireworks — Your next big idea. Seven days. $100K in prizes. Join the Fireworks Ultra-fast Buildathon 16th December 2026 - Link Blog xkcd 3338:",
+  "b": "xkcd: Internet Friends Archive What If?About Feed • Email TW • FB • IG -Books- What If?",
+  "diff": "两家来源类型不同（个人 / 社区），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "17397ef585a98eb7",
+    "source_id": "simonw",
+    "source_name": "Simon Willison",
+    "source_kind": "个人",
+    "title": "xkcd 3338: Internet Friends",
+    "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+    "published": "2026-12-17T06:17:40+08:00",
+    "image_url": null,
+    "type": "tech",
+    "region": "global",
+    "topic": "xkcd 3338: Internet Friends",
+    "type_label": "技术进展",
+    "region_label": "全球"
+   },
+   {
+    "id": "c67c3120edad3b22",
+    "source_id": "hn_best",
+    "source_name": "Hacker News 精选",
+    "source_kind": "社区",
+    "title": "Internet Friends",
+    "link": "https://xkcd.com/3338/",
+    "published": "2026-12-17T02:53:47+08:00",
+    "image_url": "https://imgs.xkcd.com/internet_friends_crop.png",
+    "type": "other",
+    "region": "global",
+    "topic": "Internet Friends",
+    "type_label": "其他",
+    "region_label": "全球"
+   }
+  ],
+  "kind": "同一事件"
+ },
+ "counts": {
+  "ai": 7,
+  "world": 4,
+  "know": 3,
+  "other": 2
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 404 条原始条目，26/26 个来源可用。按方向：国际局势 4 条、AI 发展 7 条、不为人知的知识 3 条。按事件类型：技术进展 8 条、其他 3 条、政策监管 2 条等。按地区：全球 8 条、中国 3 条、美国 3 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 7
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 4
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 3
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 8
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 3
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 2
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 2
+   },
+   {
+    "key": "society",
+    "label": "社会民生",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 8
+   },
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 3
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 3
+   },
+   {
+    "key": "eu",
+    "label": "欧洲",
+    "n": 2
+   }
+  ],
+  "confirmed": [
+   {
+    "title": "xkcd 3338: Internet Friends",
+    "n": 2
+   }
+  ],
+  "confirmed_n": 1,
+  "source_kinds": [
+   {
+    "kind": "垂直媒体",
+    "n": 5
+   },
+   {
+    "kind": "市场化媒体",
+    "n": 4
+   },
+   {
+    "kind": "通讯社",
+    "n": 2
+   },
+   {
+    "kind": "社区",
+    "n": 2
+   },
+   {
+    "kind": "公共媒体",
+    "n": 1
+   },
+   {
+    "kind": "厂商官方",
+    "n": 1
+   },
+   {
+    "kind": "个人",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 404,
+  "selected": 16,
+  "raw": 3048,
+  "clusters": 383,
+  "dedup": 399,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-18 04:56",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-12-17",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-06",
+   "weekday": "周日"
+  }
+ ]
+}
