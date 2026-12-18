@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-17 20:56",
+ "updated": "2026-12-18 20:56",
  "issues": [
+  {
+   "date": "2026-12-19",
+   "weekday": "周六",
+   "issue_no": 54,
+   "one_liner": "今天值得看：DeepSeek开源昇腾推理代码之后…；小米、美团、滴滴，为什么都盯上了同一种…",
+   "selected": 16,
+   "sources_ok": 26,
+   "groups": {
+    "ai": 8,
+    "world": 5,
+    "know": 1,
+    "other": 2
+   },
+   "types": {
+    "tech": 10,
+    "world": 3,
+    "policy": 2,
+    "other": 1
+   },
+   "regions": {
+    "cn": 5,
+    "us": 4,
+    "global": 4,
+    "eu": 1,
+    "me": 1,
+    "asia": 1
+   },
+   "head": "本期入选 16 条，扫描 399 条原始条目，26/26 个来源可用。按方向：国际局势 5 条、AI 发展 8 条、不为人知的知识 1 条。"
+  },
   {
    "date": "2026-12-18",
    "weekday": "周五",
@@ -1591,20 +1620,20 @@
   }
  ],
  "aggregate": {
-  "issues": 53,
-  "items": 848,
+  "issues": 54,
+  "items": 864,
   "first": "2026-10-26",
-  "last": "2026-12-18",
+  "last": "2026-12-19",
   "types": [
    {
     "key": "world",
     "label": "国际关系",
-    "n": 188
+    "n": 191
    },
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 155
+    "n": 165
    },
    {
     "key": "product",
@@ -1619,7 +1648,7 @@
    {
     "key": "other",
     "label": "其他",
-    "n": 70
+    "n": 71
    },
    {
     "key": "research",
@@ -1634,7 +1663,7 @@
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 50
+    "n": 52
    },
    {
     "key": "society",
@@ -1651,32 +1680,32 @@
    {
     "key": "cn",
     "label": "中国",
-    "n": 246
+    "n": 251
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 218
+    "n": 222
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 207
+    "n": 211
    },
    {
     "key": "me",
     "label": "中东",
-    "n": 86
+    "n": 87
    },
    {
     "key": "eu",
     "label": "欧洲",
-    "n": 59
+    "n": 60
    },
    {
     "key": "asia",
     "label": "亚太",
-    "n": 32
+    "n": 33
    }
   ]
  }

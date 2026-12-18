@@ -1,0 +1,492 @@
+{
+ "date": "2026-12-19",
+ "date_cn": "12 月 19 日",
+ "weekday": "周六",
+ "issue_no": 54,
+ "one_liner": "今天值得看：DeepSeek开源昇腾推理代码之后…；小米、美团、滴滴，为什么都盯上了同一种…",
+ "lede": "扫描 399 条，从 26/26 个可用来源里留下 16 条：国际局势 5 条 · AI 发展 8 条 · 不为人知的知识 1 条。",
+ "cover_image": "assets/img/6aa4fdb0e080effd.jpg",
+ "headline": [
+  {
+   "id": "6aa4fdb0e080effd",
+   "source_id": "qbitai",
+   "source_name": "量子位",
+   "source_kind": "垂直媒体",
+   "title": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反过来优化国产芯片",
+   "link": "https://www.qbitai.com/2026/12/517805.html",
+   "published": "2026-12-17T18:54:26+08:00",
+   "image_url": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/6aa4fdb0e080effd.jpg",
+   "summary": "进入12月，国产算力产业接连迎来几个值得关注的信号。一边是海外算力供给的不确定性仍在加剧。另一边，国产模型与国产芯片的协同正在不断深入。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "DeepSeek开源昇腾推理代码之后，轮到用国产大模型反",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "09e7f8ba80c40615",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "小米、美团、滴滴，为什么都盯上了同一种芯片？",
+   "link": "https://www.tmtpost.com/8245327.html",
+   "published": "2026-12-18T18:24:14+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/55y4jthngbg3.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/09e7f8ba80c40615.jpg",
+   "summary": "文 | 陆玖商业评论 ‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍过去几年，中国科技行业最流行的投资故事，是寻找中国的英伟达。但现在，一些互联网巨头开始换一种思路。既然按照英伟达的技术路线追赶英伟达如此困难，那么有没有可能，换一条技术路线来解决人工智能的算力问题？",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "小米、美团、滴滴，为什么都盯上了同一种芯片？",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "34f61d9b253fb18e",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+   "link": "https://www.ifanr.com/1702019?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-17T06:55:08+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797455792021-1.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/34f61d9b253fb18e.jpg",
+   "summary": "如果要用一张图概括过去两年的 AI 行业，大概就是这个永不停歇的注意力怪圈。Attention Is All You Need（注意力就是你所需要的一切），如今看来也是个商业定律。大模型也有保质期，有些模型虽然还活着，但只要失去了舆论的声浪，就仿佛已经死了。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "刚刚，Gemini 又发新模型，但这次不敢给你用",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  }
+ ],
+ "featured": [
+  {
+   "id": "8027d8236921af1e",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "Seedance2.6上线在即，可视频赛道已经“变天”了",
+   "link": "https://www.tmtpost.com/8245807.html",
+   "published": "2026-12-18T19:31:29+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/4365768u3.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/8027d8236921af1e.jpg",
+   "summary": "文 | 第四波，研究员｜陈俊一 年末，视频大模型迎来最密集的一轮发布潮。大厂与创企轮番出牌，都想撬动原本由字节Seedance主导的市场格局。先是累计融资约3亿美元的三呆科技（Sand.ai）在价格上打响头炮：11月下旬，其MAGI-2模型打出“30秒1080P音画同出、0.5元/秒”的API刊例价。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "Seedance2.6上线在即，可视频赛道已经“变天”了",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "4021fe425b739585",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "安理会聚焦巴以局势：定居点扩张与加沙人道危机引发各方关切",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143377",
+   "published": "2026-12-17T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/17-12-2026-UN-Photo-SC-wideview.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/4021fe425b739585.jpg",
+   "summary": "安理会周四举行会议，审议秘书长关于第2334号决议执行情况的季度报告。联合国助理秘书长希阿里在通报中指出，约旦河西岸包括东耶路撒冷在内的地区局势持续恶化，定居点扩张和定居者暴力不断加剧；加沙地带虽然已实施停火，但人道主义局势依然严峻。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "me",
+   "topic": "安理会聚焦巴以局势：定居点扩张与加沙人道危机引发各方关切",
+   "type_label": "国际关系",
+   "region_label": "中东"
+  },
+  {
+   "id": "3dee015159aea636",
+   "source_id": "sspai",
+   "source_name": "少数派",
+   "source_kind": "社区",
+   "title": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+   "link": "https://sspai.com/post/120537",
+   "published": "2026-12-17T11:30:39+08:00",
+   "image_url": "https://rssfile.sspai.com/2026/12/12/16ae692ae60082b5bf616616ddefa0e8.png?imageMogr2/auto-orient/ignore-error/1",
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "img": "assets/img/3dee015159aea636.jpg",
+   "summary": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+   "why": "属于你关注的「不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "other",
+   "region": "global",
+   "topic": "日记 App 的文艺复兴：一本有触感、可以翻动的数字手账",
+   "type_label": "其他",
+   "region_label": "全球"
+  },
+  {
+   "id": "145c1906124c4075",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "人工智能基础设施的另一面：从能力建设到价值体系构建",
+   "link": "https://www.tmtpost.com/8246124.html",
+   "published": "2026-12-18T19:14:45+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/019257fca85a37105b147d4e49e07d6e_1797592511.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/145c1906124c4075.jpg",
+   "summary": "作者 | Barrons巴伦 在人工智能以前所未有的速度重塑全球产业结构的今天，基础设施正在成为这一轮技术革命最重要的战略议题之一。从芯片、能源、数据中心，到高速互联、算力调度和新型计算架构，人类正在投入巨大的资源，为人工智能构建一个越来越强大的技术底座。在香港举行的2027 WAIC HONG KONG 全球啓新盛會，由这一议题开始人工智能实际落地讨论的第一步。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "人工智能基础设施的另一面：从能力建设到价值体系构建",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "e1b80bba908826d3",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "俄外交部批评欧盟新一轮对俄制裁措施",
+   "link": "https://www.jiemian.com/article/15465390.html",
+   "published": "2026-12-18T23:31:26+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "俄外交部批评欧盟新一轮对俄制裁措施|界面新闻 · 快讯 天下快讯 俄外交部批评欧盟新一轮对俄制裁措施 原创新闻 界面快报 · 来源：界面新闻 俄罗斯外交部发言人扎哈罗娃12月18日在例行记者会上说，欧盟对俄实施的非法单边限制“不可接受”，俄方将对欧盟任何新的不友好行为作出“同等且及时”的回应。欧盟本月17日通过第22轮对俄制裁措施，进一步扩大对俄能源、金融和体育等领域的限制，并将对俄经济制裁延长至2029年。2027年英国将担任G20轮",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "eu",
+   "topic": "俄外交部批评欧盟新一轮对俄制裁措施",
+   "type_label": "国际关系",
+   "region_label": "欧洲"
+  }
+ ],
+ "quick": [
+  {
+   "title": "刚刚，Seedance 2.6 首发上线 LibTV！不卷特效卷「演技」，连「忍住不哭」都演活了",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1702652?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "f81388ee8b0cef44",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "日本各界人士：高市政府推进军事扩张 加剧地区紧张局势",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751070.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "41080197c6d44c52",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "asia",
+   "region_label": "亚太"
+  },
+  {
+   "title": "美国一AI染上“大厂病”，一天请示61435次，还招了11个智能体当“文员”走流程，马斯克吐槽：纯属添乱",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-18/10751421.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "8b0e6af361c20ab2",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "日本政府通过新版“安保三文件”，中国外交部回应",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15465343.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "8f21858280d082af",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程",
+   "title_cn": "",
+   "link": "https://www.leiphone.com/category/industrynews/2f7EOzTps7ZZrQun.html",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "id": "860b0ef13d4ffcd9",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "安理会向即将离任的古特雷斯致敬",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143379",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "9ad565ebad784654",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "global",
+   "region_label": "全球"
+  }
+ ],
+ "challenge": {
+  "question": "Introducing GPT-Live-1.2",
+  "a": "OpenAI December 18, 2026 Release Product Introducing GPT‑Live‑1.2 with full-duplex video A new voice model that can listen, speak, and see—all at the same time Share We’re introducing GPT‑Live‑1.2, our smartest and most ",
+  "b": "OpenAI December 18, 2026 Release Product Introducing GPT‑Live‑1.2 with full-duplex video A new voice model that can listen, speak, and see—all at the same time Share We’re introducing GPT‑Live‑1.2, our smartest and most ",
+  "diff": "两家来源类型不同（厂商官方 / 社区），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "f1561262645af981",
+    "source_id": "openai_blog",
+    "source_name": "OpenAI 官方博客",
+    "source_kind": "厂商官方",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "link": "https://openai.com/index/introducing-gpt-live-1-2",
+    "published": "2026-12-18T16:00:00+08:00",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+    "type": "tech",
+    "region": "us",
+    "topic": "Introducing GPT-Live-1.2 wit",
+    "type_label": "技术进展",
+    "region_label": "美国"
+   },
+   {
+    "id": "47f78dcaf314cf28",
+    "source_id": "hn_front",
+    "source_name": "Hacker News 首页",
+    "source_kind": "社区",
+    "title": "GPT‑Live‑1.2 with full-duplex video",
+    "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "published": "2026-12-19T00:04:39+08:00",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+    "type": "tech",
+    "region": "us",
+    "topic": "GPT‑Live‑1.2 with full-duple",
+    "type_label": "技术进展",
+    "region_label": "美国"
+   }
+  ],
+  "kind": "同一事件"
+ },
+ "counts": {
+  "ai": 8,
+  "world": 5,
+  "know": 1,
+  "other": 2
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 399 条原始条目，26/26 个来源可用。按方向：国际局势 5 条、AI 发展 8 条、不为人知的知识 1 条。按事件类型：技术进展 10 条、国际关系 3 条、政策监管 2 条等。按地区：中国 5 条、美国 4 条、全球 4 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 8
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 5
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 1
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 10
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 3
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 2
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 5
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 4
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 4
+   },
+   {
+    "key": "eu",
+    "label": "欧洲",
+    "n": 1
+   },
+   {
+    "key": "me",
+    "label": "中东",
+    "n": 1
+   },
+   {
+    "key": "asia",
+    "label": "亚太",
+    "n": 1
+   }
+  ],
+  "confirmed": [
+   {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "n": 2
+   }
+  ],
+  "confirmed_n": 1,
+  "source_kinds": [
+   {
+    "kind": "市场化媒体",
+    "n": 5
+   },
+   {
+    "kind": "垂直媒体",
+    "n": 4
+   },
+   {
+    "kind": "公共媒体",
+    "n": 2
+   },
+   {
+    "kind": "社区",
+    "n": 2
+   },
+   {
+    "kind": "通讯社",
+    "n": 2
+   },
+   {
+    "kind": "厂商官方",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 399,
+  "selected": 16,
+  "raw": 2202,
+  "clusters": 375,
+  "dedup": 392,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-19 04:56",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-12-18",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-07",
+   "weekday": "周一"
+  }
+ ]
+}
