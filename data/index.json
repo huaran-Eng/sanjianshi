@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-18 20:56",
+ "updated": "2026-12-19 20:02",
  "issues": [
+  {
+   "date": "2026-12-20",
+   "weekday": "周日",
+   "issue_no": 55,
+   "one_liner": "今天值得看：王毅发布中方支持世界人工智能合作组织发…；具身公司的城墙会被大模型“冲垮”吗？",
+   "selected": 16,
+   "sources_ok": 26,
+   "groups": {
+    "ai": 7,
+    "world": 5,
+    "know": 2,
+    "other": 2
+   },
+   "types": {
+    "tech": 8,
+    "policy": 3,
+    "product": 2,
+    "world": 1,
+    "industry": 1,
+    "other": 1
+   },
+   "regions": {
+    "us": 6,
+    "cn": 3,
+    "global": 3,
+    "eu": 2,
+    "asia": 2
+   },
+   "head": "本期入选 16 条，扫描 356 条原始条目，26/26 个来源可用。按方向：国际局势 5 条、AI 发展 7 条、不为人知的知识 2 条。"
+  },
   {
    "date": "2026-12-19",
    "weekday": "周六",
@@ -1620,25 +1650,25 @@
   }
  ],
  "aggregate": {
-  "issues": 54,
-  "items": 864,
+  "issues": 55,
+  "items": 880,
   "first": "2026-10-26",
-  "last": "2026-12-19",
+  "last": "2026-12-20",
   "types": [
    {
     "key": "world",
     "label": "国际关系",
-    "n": 191
+    "n": 192
    },
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 165
+    "n": 173
    },
    {
     "key": "product",
     "label": "产品发布",
-    "n": 125
+    "n": 127
    },
    {
     "key": "business",
@@ -1648,7 +1678,7 @@
    {
     "key": "other",
     "label": "其他",
-    "n": 71
+    "n": 72
    },
    {
     "key": "research",
@@ -1658,12 +1688,12 @@
    {
     "key": "industry",
     "label": "行业观察",
-    "n": 55
+    "n": 56
    },
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 52
+    "n": 55
    },
    {
     "key": "society",
@@ -1680,17 +1710,17 @@
    {
     "key": "cn",
     "label": "中国",
-    "n": 251
+    "n": 254
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 222
+    "n": 225
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 211
+    "n": 217
    },
    {
     "key": "me",
@@ -1700,12 +1730,12 @@
    {
     "key": "eu",
     "label": "欧洲",
-    "n": 60
+    "n": 62
    },
    {
     "key": "asia",
     "label": "亚太",
-    "n": 33
+    "n": 35
    }
   ]
  }

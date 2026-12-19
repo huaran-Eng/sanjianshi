@@ -1,0 +1,493 @@
+{
+ "date": "2026-12-20",
+ "date_cn": "12 月 20 日",
+ "weekday": "周日",
+ "issue_no": 55,
+ "one_liner": "今天值得看：王毅发布中方支持世界人工智能合作组织发…；具身公司的城墙会被大模型“冲垮”吗？",
+ "lede": "扫描 356 条，从 26/26 个可用来源里留下 16 条：国际局势 5 条 · AI 发展 7 条 · 不为人知的知识 2 条。",
+ "cover_image": "",
+ "headline": [
+  {
+   "id": "ec095a0db692e62a",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "王毅发布中方支持世界人工智能合作组织发展务实举措",
+   "link": "https://www.jiemian.com/article/15466730.html",
+   "published": "2026-12-19T20:53:59+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "据外交部网站消息，12月19日，中共中央政治局委员、外交部长王毅在上海出席世界人工智能合作组织理事会全体会议时表示，作为东道国，中国政府将为合作组织开展工作提供全力支持。一是协助成员国就人工智能发展战略、政策法规等开展经验交流。二是支持成员国部署、训练主权大模型，建设高质量语料库，共建人工智能开源生态。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "王毅发布中方支持世界人工智能合作组织发展务实举措",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "5c1b0705c4c72b72",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "具身公司的城墙会被大模型“冲垮”吗？",
+   "link": "https://www.tmtpost.com/8246190.html",
+   "published": "2026-12-19T17:20:11+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/18/d2d54e7bca8de980e07714a676a2ab4c_1797596596_9ab07f2c.jpeg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/5c1b0705c4c72b72.jpg",
+   "summary": "文 | 光锥智能 前阵子，一段机器人煎鸡蛋的视频在圈子里疯传。测试者让OpenAI的GPT-6 Astra接管机械臂煎鸡蛋。在这项演示中，模型并非依托该机械臂的专用策略完成全流程，而是根据视觉观测和机器人状态判断鸡蛋已经煎熟，并下达“关火”指令。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "具身公司的城墙会被大模型“冲垮”吗？",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "1dad1fef88c60104",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "G20多位领导人发帖晒与习近平互动细节，海外网友称“跟着高兴”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751714.shtml",
+   "published": "2026-12-19T19:10:28+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "中新网 12月19日电 二十国集团领导人第二十一次峰会期间以及结束后，多位与会领导人纷纷在社交账号发布与习近平主席的互动细节。美国总统特朗普、欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩、法国总统马克龙、巴西总统卢拉、墨西哥总统辛鲍姆、韩国总统李在明、印度总理莫迪、土耳其总统埃尔多安、肯尼亚总统鲁托、荷兰首相耶滕等纷纷发帖介绍相关情况。有海外网友评论称：“看到本国领导人和习主席的合影，我也跟着高兴了起来。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "product",
+   "region": "eu",
+   "topic": "G20多位领导人发帖晒与习近平互动细节，海外网友称“跟着",
+   "type_label": "产品发布",
+   "region_label": "欧洲"
+  }
+ ],
+ "featured": [
+  {
+   "id": "e1f9f72568787713",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "程序员连代码都不用看了？Anthropic开源新语言Rattle",
+   "link": "https://www.tmtpost.com/8246526.html",
+   "published": "2026-12-19T17:20:12+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/wx/2026/12/20261219143225568635.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/e1f9f72568787713.jpg",
+   "summary": "文 | 字母AI Anthropic刚刚开源了一门新的编程语言，叫Rattle。Rattle是一门语法类似Rust，原生就支持形式化验证的系统编程语言，面向操作系统内核、驱动程序等对性能以及可靠性要求极高的应用场景。在演示的案例中，Rattle的开发者用这门语言来编写光的路径。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "程序员连代码都不用看了？Anthropic开源新语言Ra",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "088c70c3e8bf6374",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "俄外交部：日本开展新一轮军事化 将全面评估其新版安保文件",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751447.shtml",
+   "published": "2026-12-19T07:04:51+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "中新社 莫斯科12月18日电 俄罗斯外交部发言人扎哈罗娃18日在例行记者会上表示，俄方将对日本新版“安保三文件”进行仔细研究并作出全面评估，并在构建俄国防与安全体系时将其纳入考量。扎哈罗娃表示，日本曾对邻国实施侵略，屠杀平民、破坏民用基础设施，而这些邻国既未威胁日本，也从未对和平与安全构成任何威胁。尽管日本曾为汲取历史教训而设定宪法、国家权力架构及安保体制，但如今这一切正在被拆解。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "asia",
+   "topic": "俄外交部：日本开展新一轮军事化 将全面评估其新版安保文件",
+   "type_label": "国际关系",
+   "region_label": "亚太"
+  },
+  {
+   "id": "364716df132acd4c",
+   "source_id": "solidot",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
+   "link": "https://www.solidot.org/story?sid=86212",
+   "published": "2026-12-20T01:02:42+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "summary": "本站提到的所有注册商标属于他们各自的所有人所有，评论属于其发表者所有，其余内容版权属于 solidot.org(2009- ) 所有 。京ICP证161336号 京ICP备15039648号-15 北京市公安局海淀分局备案号：11010802021500",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "cn",
+   "topic": "母亲起诉 Google，指控 Gemini 鼓励其女儿离",
+   "type_label": "政策监管",
+   "region_label": "中国"
+  },
+  {
+   "id": "860b0ef13d4ffcd9",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程",
+   "link": "https://www.leiphone.com/category/industrynews/2f7EOzTps7ZZrQun.html",
+   "published": "2026-12-18T14:12:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261218/6b24ce8ad099b.png?imageMogr2/quality/90",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/860b0ef13d4ffcd9.jpg",
+   "summary": "GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程 | 雷峰网 您正在使用IE低版浏览器，为了您的雷峰网账号安全和更好的产品体验，强烈建议使用更快更安全的浏览器 此为临时链接，仅用于文章预览，将在 时失效 业界 正文 发私信给 徐晓飞 发送 0 GAIR 2026 空间智能与多模态分论坛：MMLab 首次四代同台，十位产学先锋拆解产业下一程 本文作者： 徐晓飞 2026-12-18 14:1",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "GAIR 2026 空间智能与多模态分论坛：MMLab ",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  },
+  {
+   "id": "8b89dd30314dd478",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "大幅修改“安保三文件”，推动引进核动力潜艇，东京再轰“历史倒车”油门",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751696.shtml",
+   "published": "2026-12-19T18:30:01+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "【环球时报驻日本特约记者 初欣 环球时报特约记者 张芮淇 文远】12月18日，是日本加入联合国70周年的纪念日。这本应是一个反省历史教训、重申和平承诺的日子，但在这一天，东京又猛踩了一脚“历史倒车”的油门。当天，日本政府正式修订“安保三文件”。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "asia",
+   "topic": "大幅修改“安保三文件”，推动引进核动力潜艇，东京再轰“历",
+   "type_label": "政策监管",
+   "region_label": "亚太"
+  }
+ ],
+ "quick": [
+  {
+   "title": "古特雷斯提交“联合国80周年”倡议最终报告 呼吁继续推进联合国改革",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143383",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "7f962db87ffa17d5",
+   "type": "industry",
+   "type_label": "行业观察",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "6eec55777de37327",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "在欧洲，亚马逊开始学习拼多多",
+   "title_cn": "",
+   "link": "https://www.tmtpost.com/8246313.html",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "id": "ac7d3aa803af05a4",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "eu",
+   "region_label": "欧洲"
+  },
+  {
+   "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "220e89059671e4f5",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "Jerusalem’s Latin Patriarch visits Gaza City",
+   "title_cn": "",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss",
+   "source_name": "Al Jazeera",
+   "source_kind": "通讯社",
+   "id": "3344b5c33bd35c19",
+   "type": "other",
+   "type_label": "其他",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "中国开始允许大学师生合规访问 Google 等网站",
+   "title_cn": "",
+   "link": "https://www.solidot.org/story?sid=86213",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "id": "a3175563b28e3404",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "cn",
+   "region_label": "中国"
+  }
+ ],
+ "challenge": {
+  "question": "Introducing GPT-Live-1.2",
+  "a": "OpenAI December 18, 2026 Release Product Introducing GPT‑Live‑1.2 with full-duplex video A new voice model that can listen, speak, and see—all at the same time Share We’re introducing GPT‑Live‑1.2, our smartest and most ",
+  "b": "OpenAI December 18, 2026 Release Product Introducing GPT‑Live‑1.2 with full-duplex video A new voice model that can listen, speak, and see—all at the same time Share We’re introducing GPT‑Live‑1.2, our smartest and most ",
+  "diff": "两家来源类型不同（厂商官方 / 社区），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "f1561262645af981",
+    "source_id": "openai_blog",
+    "source_name": "OpenAI 官方博客",
+    "source_kind": "厂商官方",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "link": "https://openai.com/index/introducing-gpt-live-1-2",
+    "published": "2026-12-18T16:00:00+08:00",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+    "type": "tech",
+    "region": "us",
+    "topic": "Introducing GPT-Live-1.2 wit",
+    "type_label": "技术进展",
+    "region_label": "美国"
+   },
+   {
+    "id": "47f78dcaf314cf28",
+    "source_id": "hn_best",
+    "source_name": "Hacker News 精选",
+    "source_kind": "社区",
+    "title": "GPT‑Live‑1.2 with full-duplex video",
+    "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+    "published": "2026-12-19T00:04:39+08:00",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+    "type": "tech",
+    "region": "us",
+    "topic": "GPT‑Live‑1.2 with full-duple",
+    "type_label": "技术进展",
+    "region_label": "美国"
+   }
+  ],
+  "kind": "同一事件"
+ },
+ "counts": {
+  "ai": 7,
+  "world": 5,
+  "know": 2,
+  "other": 2
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 356 条原始条目，26/26 个来源可用。按方向：国际局势 5 条、AI 发展 7 条、不为人知的知识 2 条。按事件类型：技术进展 8 条、政策监管 3 条、产品发布 2 条等。按地区：美国 6 条、中国 3 条、全球 3 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 7
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 5
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 2
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 8
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 3
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 2
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 1
+   },
+   {
+    "key": "industry",
+    "label": "行业观察",
+    "n": 1
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 6
+   },
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 3
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 3
+   },
+   {
+    "key": "eu",
+    "label": "欧洲",
+    "n": 2
+   },
+   {
+    "key": "asia",
+    "label": "亚太",
+    "n": 2
+   }
+  ],
+  "confirmed": [
+   {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "n": 2
+   }
+  ],
+  "confirmed_n": 1,
+  "source_kinds": [
+   {
+    "kind": "垂直媒体",
+    "n": 5
+   },
+   {
+    "kind": "市场化媒体",
+    "n": 4
+   },
+   {
+    "kind": "通讯社",
+    "n": 4
+   },
+   {
+    "kind": "公共媒体",
+    "n": 1
+   },
+   {
+    "kind": "厂商官方",
+    "n": 1
+   },
+   {
+    "kind": "社区",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 356,
+  "selected": 16,
+  "raw": 2205,
+  "clusters": 336,
+  "dedup": 349,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-20 04:02",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-12-19",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-08",
+   "weekday": "周二"
+  }
+ ]
+}
