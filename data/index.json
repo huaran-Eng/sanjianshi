@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-19 20:02",
+ "updated": "2026-12-20 20:27",
  "issues": [
+  {
+   "date": "2026-12-21",
+   "weekday": "周一",
+   "issue_no": 56,
+   "one_liner": "今天值得看：大模型越逼越紧，PI 越涨越高：π₁…；G20多位领导人发帖晒与习近平互动细节…",
+   "selected": 16,
+   "sources_ok": 26,
+   "groups": {
+    "ai": 10,
+    "world": 5,
+    "know": 1
+   },
+   "types": {
+    "tech": 7,
+    "industry": 3,
+    "product": 2,
+    "other": 2,
+    "policy": 1,
+    "business": 1
+   },
+   "regions": {
+    "cn": 5,
+    "us": 5,
+    "global": 4,
+    "eu": 2
+   },
+   "head": "本期入选 16 条，扫描 309 条原始条目，26/26 个来源可用。按方向：国际局势 5 条、AI 发展 10 条、不为人知的知识 1 条"
+  },
   {
    "date": "2026-12-20",
    "weekday": "周日",
@@ -1650,10 +1678,10 @@
   }
  ],
  "aggregate": {
-  "issues": 55,
-  "items": 880,
+  "issues": 56,
+  "items": 896,
   "first": "2026-10-26",
-  "last": "2026-12-20",
+  "last": "2026-12-21",
   "types": [
    {
     "key": "world",
@@ -1663,22 +1691,22 @@
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 173
+    "n": 180
    },
    {
     "key": "product",
     "label": "产品发布",
-    "n": 127
+    "n": 129
    },
    {
     "key": "business",
     "label": "商业资本",
-    "n": 80
+    "n": 81
    },
    {
     "key": "other",
     "label": "其他",
-    "n": 72
+    "n": 74
    },
    {
     "key": "research",
@@ -1688,12 +1716,12 @@
    {
     "key": "industry",
     "label": "行业观察",
-    "n": 56
+    "n": 59
    },
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 55
+    "n": 56
    },
    {
     "key": "society",
@@ -1710,17 +1738,17 @@
    {
     "key": "cn",
     "label": "中国",
-    "n": 254
+    "n": 259
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 225
+    "n": 229
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 217
+    "n": 222
    },
    {
     "key": "me",
@@ -1730,7 +1758,7 @@
    {
     "key": "eu",
     "label": "欧洲",
-    "n": 62
+    "n": 64
    },
    {
     "key": "asia",

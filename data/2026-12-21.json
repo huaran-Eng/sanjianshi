@@ -1,0 +1,477 @@
+{
+ "date": "2026-12-21",
+ "date_cn": "12 月 21 日",
+ "weekday": "周一",
+ "issue_no": 56,
+ "one_liner": "今天值得看：大模型越逼越紧，PI 越涨越高：π₁…；G20多位领导人发帖晒与习近平互动细节…",
+ "lede": "扫描 309 条，从 26/26 个可用来源里留下 16 条：国际局势 5 条 · AI 发展 10 条 · 不为人知的知识 1 条。",
+ "cover_image": "assets/img/20d7c080a396132f.jpg",
+ "headline": [
+  {
+   "id": "20d7c080a396132f",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」",
+   "link": "https://www.leiphone.com/category/robot/jZEXFsB2xKyR1N40.html",
+   "published": "2026-12-20T13:01:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261220/6b275d3bc16d3.jpg?imageMogr2/quality/90",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/20d7c080a396132f.jpg",
+   "summary": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」 | 雷峰网 您正在使用IE低版浏览器，为了您的雷峰网账号安全和更好的产品体验，强烈建议使用更快更安全的浏览器 此为临时链接，仅用于文章预览，将在 时失效 机器人 正文 发私信给 卢纪锴 发送 0 大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下15 亿美元融资，登顶具身 「纯大脑」 本文作者： 卢纪锴 2026-12-20 13:01",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "大模型越逼越紧，PI 越涨越高：π₁ 爆改 VLA，拿下",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  },
+  {
+   "id": "1dad1fef88c60104",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "G20多位领导人发帖晒与习近平互动细节，海外网友称“跟着高兴”",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-19/10751714.shtml",
+   "published": "2026-12-19T19:10:28+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "中新网 12月19日电 二十国集团领导人第二十一次峰会期间以及结束后，多位与会领导人纷纷在社交账号发布与习近平主席的互动细节。美国总统特朗普、欧洲理事会主席科斯塔、欧盟委员会主席冯德莱恩、法国总统马克龙、巴西总统卢拉、墨西哥总统辛鲍姆、韩国总统李在明、印度总理莫迪、土耳其总统埃尔多安、肯尼亚总统鲁托、荷兰首相耶滕等纷纷发帖介绍相关情况。有海外网友评论称：“看到本国领导人和习主席的合影，我也跟着高兴了起来。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "product",
+   "region": "eu",
+   "topic": "G20多位领导人发帖晒与习近平互动细节，海外网友称“跟着",
+   "type_label": "产品发布",
+   "region_label": "欧洲"
+  },
+  {
+   "id": "85b50811b5b16cee",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
+   "link": "https://www.tmtpost.com/8246901.html",
+   "published": "2026-12-20T16:46:15+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/wx/2026/12/20261220114946234957.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/85b50811b5b16cee.jpg",
+   "summary": "编辑｜王靖 微信有个功能，可以一键清理缓存。假如DeepSeek也有一个同样的按钮，点一下，能腾出多大地方？12月18日，DeepSeek在GitHub上更新了自家的开源文件系统3FS，顺手公布了自家机房里的一组数据。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "product",
+   "region": "cn",
+   "topic": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也",
+   "type_label": "产品发布",
+   "region_label": "中国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "a754e669cd7e3946",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "“不务正业”曾毓群：电池之外又造了一个千亿帝国",
+   "link": "https://www.tmtpost.com/8246981.html",
+   "published": "2026-12-20T14:23:33+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/20/830f167ac5c312e409891e16c21bdd6e_1797747161_e00b89de.jpeg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/a754e669cd7e3946.jpg",
+   "summary": "文｜华夏能源网 进入12月，“宁王”在AI及机器人领域接连出手。华夏能源网获悉，近日，深圳芯智思科技有限公司成立，经营范围涉及人工智能基础软件开发、云计算装备技术服务等，宁德时代（SZ：300750，HK：03750）旗下问鼎投资持股49%。此外，柔性薄膜传感器企业苏州灵动佳芯科技有限公司最近宣布完成超亿元融资，由宁德时代与元禾璞华联合领投。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "business",
+   "region": "cn",
+   "topic": "“不务正业”曾毓群：电池之外又造了一个千亿帝国",
+   "type_label": "商业资本",
+   "region_label": "中国"
+  },
+  {
+   "id": "ef08d2c643f2ca33",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "第八届Dream The World国际儿童艺术展在巴黎举行",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-20/10752114.shtml",
+   "published": "2026-12-20T21:12:33+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "中新网 巴黎12月20日电 由欧洲艺术家协会主办的第八届Dream The World国际儿童艺术展18日至19日在法国巴黎卢浮宫卡鲁塞尔厅举行。据主办方介绍，本届展览展出400余幅艺术作品，80余组家庭参与现场演出及艺术共创环节。据介绍，本届展览以“听见色彩，看到声音”为主题，汇聚了来自不同国家和文化背景的儿童及青少年原创艺术作品，并通过音乐与舞台表演等多元形式，生动呈现了年轻创作者对生活与未来的敏锐观察与非凡想象。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "industry",
+   "region": "eu",
+   "topic": "第八届Dream The World国际儿童艺术展在巴黎",
+   "type_label": "行业观察",
+   "region_label": "欧洲"
+  },
+  {
+   "id": "364716df132acd4c",
+   "source_id": "solidot",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
+   "link": "https://www.solidot.org/story?sid=86212",
+   "published": "2026-12-20T01:02:42+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "summary": "本站提到的所有注册商标属于他们各自的所有人所有，评论属于其发表者所有，其余内容版权属于 solidot.org(2009- ) 所有 。京ICP证161336号 京ICP备15039648号-15 北京市公安局海淀分局备案号：11010802021500",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "cn",
+   "topic": "母亲起诉 Google，指控 Gemini 鼓励其女儿离",
+   "type_label": "政策监管",
+   "region_label": "中国"
+  },
+  {
+   "id": "a012478a6ce15789",
+   "source_id": "qbitai",
+   "source_name": "量子位",
+   "source_kind": "垂直媒体",
+   "title": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践｜MEET2027",
+   "link": "https://www.qbitai.com/2026/12/518027.html",
+   "published": "2026-12-20T17:23:58+08:00",
+   "image_url": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/a012478a6ce15789.jpg",
+   "summary": "科学智能（AI4S）正在成为人工智能赋能科技创新的重要方向。随着“人工智能+”行动的深入推进，人工智能与科学技术的融合不断深化。从数理化、天地生等基础学科，到高端科学仪器与复杂实验，AI正在逐步进入科学研究的核心环节，推动科研范式发生深刻变化。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "多模态大模型如何重塑科学研究？紫东太初给出AI4S新实践",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  },
+  {
+   "id": "dd53535304c3ddf6",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "美媒：美情报评估称伊朗可能策划袭击华盛顿高级官员",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-20/10752062.shtml",
+   "published": "2026-12-20T19:16:03+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "中新网 12月20日电 据美国有线电视新闻网(CNN)当地时间19日报道，多份情报显示，伊朗可能正在制定计划，考虑使用化学武器、生物武器甚至“脏弹”袭击华盛顿特区的高级官员。报道称，相关情报汇集了多个美国机构搜集的信息，以及以色列独立收集、由美国分析的情报。报道提到，由于可信度较高，相关评估曾多次被列入《总统每日简报》。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "industry",
+   "region": "us",
+   "topic": "美媒：美情报评估称伊朗可能策划袭击华盛顿高级官员",
+   "type_label": "行业观察",
+   "region_label": "美国"
+  }
+ ],
+ "quick": [
+  {
+   "title": "刚刚，ChatGPT「打电话」功能大升级，还「剧透」了 OpenAI 的首款硬件",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1702719?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "6eec55777de37327",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "Beirut shooting leaves one person dead after Hezbollah rally",
+   "title_cn": "",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss",
+   "source_name": "Al Jazeera",
+   "source_kind": "通讯社",
+   "id": "31db7cfdaaf85273",
+   "type": "other",
+   "type_label": "其他",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1702691?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "220e89059671e4f5",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+   "title_cn": "",
+   "link": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
+   "source_name": "Al Jazeera",
+   "source_kind": "通讯社",
+   "id": "8eb63abe51c4ffa7",
+   "type": "other",
+   "type_label": "其他",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "告别按token算账，AI生意转向按结果成交",
+   "title_cn": "",
+   "link": "https://www.tmtpost.com/8246993.html",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "id": "1378f47b2866cb50",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "对话补天石白宇利：从 Momenta、蔚来到具身智能，一条坚持十年的 AI Infra 之路丨物理 AI 50 人",
+   "title_cn": "",
+   "link": "https://www.leiphone.com/category/industrynews/4bYU7bi4t2N79TZg.html",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "id": "2a60cc2c4685818a",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "cn",
+   "region_label": "中国"
+  }
+ ],
+ "challenge": {
+  "question": "卖算力的地平线，开始反思算力崇拜了",
+  "a": "在一场原本应该重点介绍新一代芯片的技术大会上，余凯花了相当长的时间，反思过去几年智能驾驶行业的算力营销。12月18日，在2026地平线技术生态大会上，地平线创始人兼CEO余凯宣布，未来地平线将不再跟随 英伟达 此前采用的算力标注方式，统一采用8bit稠密算力作为芯片的算力口径。",
+  "b": "近两年，智能驾驶是国内汽车市场的一大增长点。2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。",
+  "diff": "两家来源类型不同（市场化媒体 / 垂直媒体），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "ce2a85541aaf9201",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体",
+    "source_kind": "市场化媒体",
+    "title": "卖算力的地平线，开始反思算力崇拜了",
+    "link": "https://www.tmtpost.com/8246814.html",
+    "published": "2026-12-20T11:15:42+08:00",
+    "image_url": "https://images.tmtpost.com/uploads/images/2026/12/3b376637573cda640c8b12e42bc689cf_1797736545.jpg",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "industry",
+    "region": "us",
+    "topic": "卖算力的地平线，开始反思算力崇拜了",
+    "type_label": "行业观察",
+    "region_label": "美国"
+   },
+   {
+    "id": "4da754625d252bdc",
+    "source_id": "leiphone",
+    "source_name": "雷锋网",
+    "source_kind": "垂直媒体",
+    "title": "基座模型时代，地平线筑起技术底座",
+    "link": "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html",
+    "published": "2026-12-19T21:33:00+08:00",
+    "image_url": "https://static.leiphone.com/uploads/new/images/20261219/6b2686bd04b40.png?imageView2/2/w/740",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "cn",
+    "topic": "基座模型时代，地平线筑起技术底座",
+    "type_label": "技术进展",
+    "region_label": "中国"
+   }
+  ],
+  "kind": "两个视角"
+ },
+ "counts": {
+  "ai": 10,
+  "world": 5,
+  "know": 1
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 309 条原始条目，26/26 个来源可用。按方向：国际局势 5 条、AI 发展 10 条、不为人知的知识 1 条。按事件类型：技术进展 7 条、行业观察 3 条、产品发布 2 条等。按地区：中国 5 条、美国 5 条、全球 4 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 10
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 5
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 1
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 7
+   },
+   {
+    "key": "industry",
+    "label": "行业观察",
+    "n": 3
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 2
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 2
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 1
+   },
+   {
+    "key": "business",
+    "label": "商业资本",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 5
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 5
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 4
+   },
+   {
+    "key": "eu",
+    "label": "欧洲",
+    "n": 2
+   }
+  ],
+  "confirmed": [],
+  "confirmed_n": 0,
+  "source_kinds": [
+   {
+    "kind": "垂直媒体",
+    "n": 7
+   },
+   {
+    "kind": "通讯社",
+    "n": 5
+   },
+   {
+    "kind": "市场化媒体",
+    "n": 4
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 309,
+  "selected": 16,
+  "raw": 2203,
+  "clusters": 289,
+  "dedup": 302,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-21 04:27",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-12-20",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-09",
+   "weekday": "周三"
+  }
+ ]
+}
