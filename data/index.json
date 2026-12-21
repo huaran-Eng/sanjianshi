@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-20 20:27",
+ "updated": "2026-12-21 23:29",
  "issues": [
+  {
+   "date": "2026-12-22",
+   "weekday": "周二",
+   "issue_no": 57,
+   "one_liner": "今天值得看：AI制药模型OC2.5昇腾版重磅发布…；低价大模型，正在吃掉批量任务市场",
+   "selected": 16,
+   "sources_ok": 25,
+   "groups": {
+    "ai": 8,
+    "world": 4,
+    "know": 2,
+    "other": 2
+   },
+   "types": {
+    "tech": 7,
+    "world": 3,
+    "other": 3,
+    "product": 2,
+    "policy": 1
+   },
+   "regions": {
+    "cn": 6,
+    "us": 5,
+    "global": 5
+   },
+   "head": "本期入选 16 条，扫描 343 条原始条目，25/26 个来源可用。按方向：国际局势 4 条、AI 发展 8 条、不为人知的知识 2 条。"
+  },
   {
    "date": "2026-12-21",
    "weekday": "周一",
@@ -1678,25 +1705,25 @@
   }
  ],
  "aggregate": {
-  "issues": 56,
-  "items": 896,
+  "issues": 57,
+  "items": 912,
   "first": "2026-10-26",
-  "last": "2026-12-21",
+  "last": "2026-12-22",
   "types": [
    {
     "key": "world",
     "label": "国际关系",
-    "n": 192
+    "n": 195
    },
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 180
+    "n": 187
    },
    {
     "key": "product",
     "label": "产品发布",
-    "n": 129
+    "n": 131
    },
    {
     "key": "business",
@@ -1706,7 +1733,7 @@
    {
     "key": "other",
     "label": "其他",
-    "n": 74
+    "n": 77
    },
    {
     "key": "research",
@@ -1721,7 +1748,7 @@
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 56
+    "n": 57
    },
    {
     "key": "society",
@@ -1738,17 +1765,17 @@
    {
     "key": "cn",
     "label": "中国",
-    "n": 259
+    "n": 265
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 229
+    "n": 234
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 222
+    "n": 227
    },
    {
     "key": "me",

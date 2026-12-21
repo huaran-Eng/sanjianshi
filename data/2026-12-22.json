@@ -1,0 +1,482 @@
+{
+ "date": "2026-12-22",
+ "date_cn": "12 月 22 日",
+ "weekday": "周二",
+ "issue_no": 57,
+ "one_liner": "今天值得看：AI制药模型OC2.5昇腾版重磅发布…；低价大模型，正在吃掉批量任务市场",
+ "lede": "扫描 343 条，从 25/26 个可用来源里留下 16 条：国际局势 4 条 · AI 发展 8 条 · 不为人知的知识 2 条。",
+ "cover_image": "assets/img/f46e89b2ea3f5754.jpg",
+ "headline": [
+  {
+   "id": "f46e89b2ea3f5754",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "AI制药模型OC2.5昇腾版重磅发布，FlagOS让国产芯片跑出1.27倍效率",
+   "link": "https://www.leiphone.com/category/industrynews/zqFnmBzePmOVp0mE.html",
+   "published": "2026-12-21T15:53:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261221/6b28d8d82fd96.png?imageView2/2/w/740",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/f46e89b2ea3f5754.jpg",
+   "summary": "今日，北京智源人工智能研究院正式发布新一代全原子生物分子生成模型 OpenComplex 2.5（OC2.5） 。同期，众智FlagOS社区正式发布OC2.5昇腾适配代码及推理镜像， 实现前沿AI制药模型发布首日（Day-0）即在国产算力上获得高性能训练与推理支持。OC2.5能够为蛋白质、核酸和小分子生成多种可能的三维构象，刻画生物分子在不同状态下的空间结构变化。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "AI制药模型OC2.5昇腾版重磅发布，FlagOS让国产",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "05a8cceb28458272",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "低价大模型，正在吃掉批量任务市场",
+   "link": "https://www.tmtpost.com/8247605.html",
+   "published": "2026-12-21T18:27:11+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/y546j5ytmh3.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/05a8cceb28458272.jpg",
+   "summary": "eepSeek V4.1 Flash 1214，就在前几天，OpenAI推出了相当轰动的GPT-6.3 Astra。DeepSeek在官方更新说明里第一次写明，这个版本的训练既用到了英伟达芯片，也用到了华为昇腾950DT。当然，官方没有说明两套芯片各承担多少任务、是不是在同一个训练流程里配合等等。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "低价大模型，正在吃掉批量任务市场",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "09e924703d48a9cb",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+   "link": "https://www.ifanr.com/1703387?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-22T07:01:10+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797893889749-1.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/09e924703d48a9cb.jpg",
+   "summary": "憋了整整三个月，Anthropic 终于把 Claude 5.6 系列端了出来。自今年 9 月以来，Anthropic CEO Dario Amodei 已经不止一次呼吁整个 AI 行业放慢脚步。在 11 月底发表的一篇长文中，他甚至宣布，Anthropic 将下一轮前沿模型的预训练推迟至少六周，同时尝试为 AI 参与自身迭代的过程设置「限速带」。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "Claude 5.6 深夜登场：能力越来越强，禁区越来越",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "8063c72326fe6828",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "曝更多手机厂考虑取消充电器；特朗普：芯片是中国制造的，不卖中国很荒唐；苹果：正研发新一代AI智能体",
+   "link": "https://www.leiphone.com/category/zaobao/mxByEgafJAlJPdfi.html",
+   "published": "2026-12-21T19:15:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261221/6b29090bec87f.png?imageMogr2/quality/90",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/8063c72326fe6828.jpg",
+   "summary": "1.特朗普：芯片是中国制造的，不卖中国很荒唐 2.存储涨价压力下寻求降本！曝更多手机厂商考虑取消充电器 3.再传尚界退出鸿蒙智行，华为智选车产品总监回应“确实是造谣” 4.辞任岚图汽车董事长仅一周！卢放新职务曝光：出任东风本田董事长 5.苹果：正研发新一代AI智能体 6.Anthropic：将限制下一代Opus模型参与大模型预训练研究 12 月 20 日消息，据媒体报道，当地时间 18 日，美国总统特朗普在被问及美国先进半导体出口管制问",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "曝更多手机厂考虑取消充电器；特朗普：芯片是中国制造的，不",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "48fca759c5d39f5f",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "安理会审议苏丹局势 联合国警告战事升级和人道主义危机加深",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143391",
+   "published": "2026-12-21T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/16-10-2026-UN-Photo-SC-wideview.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/48fca759c5d39f5f.jpg",
+   "summary": "联合国官员周一向安理会通报苏丹局势时表示，苏丹战事持续，无人机袭击不断扩大对平民和关键基础设施的破坏，冲突外溢风险上升，数百万民众面临饥饿和流离失所。联合国呼吁冲突各方停止敌对行动，通过谈判寻求政治解决。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "global",
+   "topic": "安理会审议苏丹局势 联合国警告战事升级和人道主义危机加深",
+   "type_label": "国际关系",
+   "region_label": "全球"
+  },
+  {
+   "id": "364716df132acd4c",
+   "source_id": "solidot",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
+   "link": "https://www.solidot.org/story?sid=86212",
+   "published": "2026-12-20T01:02:42+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "summary": "本站提到的所有注册商标属于他们各自的所有人所有，评论属于其发表者所有，其余内容版权属于 solidot.org(2009- ) 所有 。京ICP证161336号 京ICP备15039648号-15 北京市公安局海淀分局备案号：11010802021500",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "cn",
+   "topic": "母亲起诉 Google，指控 Gemini 鼓励其女儿离",
+   "type_label": "政策监管",
+   "region_label": "中国"
+  },
+  {
+   "id": "67c0d935c7d788d3",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子",
+   "link": "https://www.ifanr.com/1703355?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-22T01:07:13+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/20261221172247_2682_62-scaled.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/67c0d935c7d788d3.jpg",
+   "summary": "芯片还没优化好，我们的 AI 朋友们却已经「旷工」办起婚礼了。12 月 20 日，OpenAI 公布了一份有些离奇的 AI 安全事故报告。三天前，一名 OpenAI 员工组建了一支由数十个实验性模型 EIM 1 驱动的智能体团队，负责芯片与计算内核的优化工作，还专门给它们搭了个公共留言板，方便它们交流工作进展。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "bc79eb07577e7ed2",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "塞尔维亚“欧洲一体化”进程同中塞全面战略伙伴关系是否存在冲突？中国大使回应",
+   "link": "https://www.jiemian.com/article/15472761.html",
+   "published": "2026-12-21T23:50:07+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "据中国驻塞尔维亚大使馆， 12月19日，驻塞尔维亚大使李明接受欧洲新闻电视台（Euronews）《外交官》栏目专访，介绍新时代中塞命运共同体建设丰硕成果，回顾两国铁杆友谊光辉历程，就中塞贸易投资合作、人文交流等回答记者提问，并就塞军工厂爆炸事故向塞方表示慰问。部分内容如下： 问：您认为塞尔维亚的“欧洲一体化”进程同中塞全面战略伙伴关系之间是否存在冲突？答：中方尊重塞人民自主选择发展道路的权利，赞赏塞坚持独立自主的外交政策，从不要求塞选边",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "cn",
+   "topic": "塞尔维亚“欧洲一体化”进程同中塞全面战略伙伴关系是否存在",
+   "type_label": "国际关系",
+   "region_label": "中国"
+  }
+ ],
+ "quick": [
+  {
+   "title": "尽管只有 70% 接近我理想中的样子，但依然是我又美又好住的家",
+   "title_cn": "",
+   "link": "https://sspai.com/post/120733",
+   "source_name": "少数派",
+   "source_kind": "社区",
+   "id": "bf80243de761afd7",
+   "type": "other",
+   "type_label": "其他",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "3130万亿Token之后，失衡的账本与换轨的底座",
+   "title_cn": "",
+   "link": "https://www.tmtpost.com/8239087.html",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "id": "30cc7666c7ad94ea",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "伊朗称地区国家为其打击美军基地提供帮助",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15472724.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "42586ee982b64655",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "620e70a24fcfd94a",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "下任联合国秘书长“难产” 安理会推荐代理联合国秘书长",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752665.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "e9b27ff1ec437432",
+   "type": "other",
+   "type_label": "其他",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "只会生成逼真画面不算世界模型，智象提出Agentic World Model",
+   "title_cn": "",
+   "link": "https://www.tmtpost.com/8248224.html",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "id": "4a751cbf93df1aec",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "cn",
+   "region_label": "中国"
+  }
+ ],
+ "challenge": {
+  "question": "darktable 5.8.0 释出",
+  "a": "本站提到的所有注册商标属于他们各自的所有人所有，评论属于其发表者所有，其余内容版权属于 solidot.org(2009- ) 所有 。京ICP证161336号 京ICP备15039648号-15 北京市公安局海淀分局备案号：11010802021500",
+  "b": "We’re proud to announce the new feature release of darktable, 5.8.0!The github release is here: https://github.com/darktable-org/darktable/releases/tag/release-5.8.0 . To build from source, do not use the autogenerated t",
+  "diff": "两家来源类型不同（垂直媒体 / 社区），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "91650f10b1207823",
+    "source_id": "solidot",
+    "source_name": "奇客 Solidot",
+    "source_kind": "垂直媒体",
+    "title": "darktable 5.8.0 释出",
+    "link": "https://www.solidot.org/story?sid=86226",
+    "published": "2026-12-22T00:27:57+08:00",
+    "image_url": null,
+    "type": "product",
+    "region": "global",
+    "topic": "darktable 5.8.0 释出",
+    "type_label": "产品发布",
+    "region_label": "全球"
+   },
+   {
+    "id": "712d765b9ce53c14",
+    "source_id": "hn_front",
+    "source_name": "Hacker News 首页",
+    "source_kind": "社区",
+    "title": "Darktable 5.8",
+    "link": "https://www.darktable.org/2026/12/darktable-5.8.0-released/",
+    "published": "2026-12-21T22:25:54+08:00",
+    "image_url": "https://www.darktable.org/images/darktable-logo-only-512w.png",
+    "type": "other",
+    "region": "global",
+    "topic": "Darktable 5.8",
+    "type_label": "其他",
+    "region_label": "全球"
+   }
+  ],
+  "kind": "同一事件"
+ },
+ "counts": {
+  "ai": 8,
+  "world": 4,
+  "know": 2,
+  "other": 2
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 343 条原始条目，25/26 个来源可用。按方向：国际局势 4 条、AI 发展 8 条、不为人知的知识 2 条。按事件类型：技术进展 7 条、国际关系 3 条、其他 3 条等。按地区：中国 6 条、美国 5 条、全球 5 条。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 8
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 4
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 2
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 7
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 3
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 3
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 2
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 6
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 5
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 5
+   }
+  ],
+  "confirmed": [
+   {
+    "title": "darktable 5.8.0 释出",
+    "n": 2
+   }
+  ],
+  "confirmed_n": 1,
+  "source_kinds": [
+   {
+    "kind": "垂直媒体",
+    "n": 7
+   },
+   {
+    "kind": "市场化媒体",
+    "n": 5
+   },
+   {
+    "kind": "社区",
+    "n": 2
+   },
+   {
+    "kind": "公共媒体",
+    "n": 1
+   },
+   {
+    "kind": "通讯社",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 343,
+  "selected": 16,
+  "raw": 2211,
+  "clusters": 325,
+  "dedup": 339,
+  "sources_ok": 25,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-22 07:29",
+  "errors": [
+   {
+    "name": "量子位",
+    "error": "ConnectTimeout / ConnectTimeout"
+   }
+  ]
+ },
+ "archives": [
+  {
+   "date": "2026-12-21",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-10",
+   "weekday": "周四"
+  }
+ ]
+}
