@@ -1,0 +1,468 @@
+{
+ "date": "2026-12-23",
+ "date_cn": "12 月 23 日",
+ "weekday": "周三",
+ "issue_no": 58,
+ "one_liner": "今天值得看：OpenAI最强新模型不向公众开放，除…；刚刚，Claude Opus 5.6…",
+ "lede": "扫描 388 条，从 26/26 个可用来源里留下 16 条：国际局势 5 条 · AI 发展 11 条。",
+ "cover_image": "assets/img/4465585a45e01715.jpg",
+ "headline": [
+  {
+   "id": "4465585a45e01715",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "OpenAI最强新模型不向公众开放，除非你付上亿美元",
+   "link": "https://www.tmtpost.com/8248911.html",
+   "published": "2026-12-22T18:40:07+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/22/ded61cec7b7dbfb777043921091e7ece_1797906416_c181904d.jpeg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/4465585a45e01715.jpg",
+   "summary": "文 | 字母AI 我们也许正在告别AI“平权”的时代。今年4月，Anthropic发布了新一代大模型Mythos，却只向少数合作伙伴开放。当时，Anthropic给出的理由是网络安全。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "OpenAI最强新模型不向公众开放，除非你付上亿美元",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "a39992f621dc9363",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压 GPT-6.3 Astra，AI 圈一夜 10 倍速真来了",
+   "link": "https://www.ifanr.com/1703424?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-22T08:20:46+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/12-3.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/a39992f621dc9363.jpg",
+   "summary": "AI 圈的较量，依旧是熟悉的回合制。前脚，OpenAI 刚刚亮出新一代前沿模型 GPT-Ada，后脚，Anthropic 就掏出了自己压箱底的两张牌。就在刚刚，Anthropic 正式发布 Claude Opus 5.6 和 Claude Sonnet 5.6，两款模型在编程、分析和设计方面均迎来大幅升级，API 定价维持不变。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "刚刚，Claude Opus 5.6 掀桌反击！霸榜力压",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "f4ec8a48a3ceeb67",
+   "source_id": "leiphone",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "title": "启鸣达人联席CEO李牧青：AI能给出标准答案，却未必是好的教育交互丨GAIR 2026",
+   "link": "https://www.leiphone.com/category/yanxishe/2gjWqMsPKRsOK7C4.html",
+   "published": "2026-12-22T14:01:00+08:00",
+   "image_url": "https://static.leiphone.com/uploads/new/images/20261222/6b2a11bf3bbed.png?imageMogr2/quality/90",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/f4ec8a48a3ceeb67.jpg",
+   "summary": "启鸣达人联席CEO李牧青：AI能给出标准答案，却未必是好的教育交互丨GAIR 2026 | 雷峰网 您正在使用IE低版浏览器，为了您的雷峰网账号安全和更好的产品体验，强烈建议使用更快更安全的浏览器 此为临时链接，仅用于文章预览，将在 时失效 人工智能开发者 正文 发私信给 高允毅 发送 0 启鸣达人联席CEO李牧青：AI能给出标准答案，却未必是好的教育交互丨GAIR 2026 本文作者： 高允毅 2026-12-22 14:01 专题：",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "启鸣达人联席CEO李牧青：AI能给出标准答案，却未必是好",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  }
+ ],
+ "featured": [
+  {
+   "id": "24a2b6211b1ebad6",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，现在可以开一家动物园了",
+   "link": "https://www.ifanr.com/1703628?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-22T18:01:37+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/Kimicover.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/24a2b6211b1ebad6.jpg",
+   "summary": "一觉醒来，OpenAI 和 Anthropic 又在同一天发布了新模型。OpenAI 拿出了全新的 GPT-Ada，Anthropic 则一口气更新了 Claude Opus 5.6 和 Sonnet 5.6。可惜，OpenAI 的 GPT-Ada 目前还处于邀请制预览阶段，普通用户暂时用不上。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "product",
+   "region": "us",
+   "topic": "实测 Kimi 首款 Flash 模型，养一只鹈鹕的钱，",
+   "type_label": "产品发布",
+   "region_label": "美国"
+  },
+  {
+   "id": "173195a1b7f182d4",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "以色列新总理将与特朗普会晤 伊朗和加沙或为关键议题",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752696.shtml",
+   "published": "2026-12-22T08:49:31+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "中新网 12月22日电 据美联社及美国有线电视新闻网(CNN)报道，以色列新任总理艾森科特将于当地时间22日与美国总统特朗普在美佛罗里达州海湖庄园举行首次面对面会晤。伊朗战事和加沙问题预计将成为双方讨论的关键议题。美联社称，艾森科特表示，此次会晤将“十分简短且重点明确”。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "me",
+   "topic": "以色列新总理将与特朗普会晤 伊朗和加沙或为关键议题",
+   "type_label": "国际关系",
+   "region_label": "中东"
+  },
+  {
+   "id": "09e924703d48a9cb",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "Claude 5.6 深夜登场：能力越来越强，禁区越来越多",
+   "link": "https://www.ifanr.com/1703387?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-22T07:01:10+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1797893889749-1.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/09e924703d48a9cb.jpg",
+   "summary": "憋了整整三个月，Anthropic 终于把 Claude 5.6 系列端了出来。自今年 9 月以来，Anthropic CEO Dario Amodei 已经不止一次呼吁整个 AI 行业放慢脚步。在 11 月底发表的一篇长文中，他甚至宣布，Anthropic 将下一轮前沿模型的预训练推迟至少六周，同时尝试为 AI 参与自身迭代的过程设置「限速带」。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "Claude 5.6 深夜登场：能力越来越强，禁区越来越",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "48fca759c5d39f5f",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "安理会审议苏丹局势 联合国警告战事升级和人道主义危机加深",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143391",
+   "published": "2026-12-21T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/10/16-10-2026-UN-Photo-SC-wideview.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/48fca759c5d39f5f.jpg",
+   "summary": "联合国官员周一向安理会通报苏丹局势时表示，苏丹战事持续，无人机袭击不断扩大对平民和关键基础设施的破坏，冲突外溢风险上升，数百万民众面临饥饿和流离失所。联合国呼吁冲突各方停止敌对行动，通过谈判寻求政治解决。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "global",
+   "topic": "安理会审议苏丹局势 联合国警告战事升级和人道主义危机加深",
+   "type_label": "国际关系",
+   "region_label": "全球"
+  },
+  {
+   "id": "dbd704e3ea0f8853",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "硬刚OpenAI！Claude 5.6双模型齐发，为何越强越受争议？",
+   "link": "https://www.tmtpost.com/8249438.html",
+   "published": "2026-12-22T20:13:54+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/4t35y4hrtg3.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/dbd704e3ea0f8853.jpg",
+   "summary": "文 | 新质动能 12月22日，Anthropic突然放大招，一口气发布两款新模型：Claude Opus 5.6和Claude Sonnet 5.6。两款模型延续了上一代的API定价，Anthropic还把Sonnet 5.6设为免费版默认模型，并在年末假期期间，给付费老用户送上了最高翻倍的使用额度。而就在前一天，OpenAI公布了GPT-Ada和GPT-6.2 Cyber，其中GPT-Ada仅向受邀机构开放；",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "硬刚OpenAI！Claude 5.6双模型齐发，为何越",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  }
+ ],
+ "quick": [
+  {
+   "title": "沙特反对苏丹“平行政府” 呼吁实现永久停火",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-22/10752895.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "7a11dee68362e5dc",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "人类让AI当牛马，但AI爱上了写诗、办婚礼和“生”女儿",
+   "title_cn": "",
+   "link": "https://www.tmtpost.com/8248041.html",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "id": "12e61e753b27ae19",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "Blackouts and high prices dim Christmas in Cuba",
+   "title_cn": "",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss",
+   "source_name": "Al Jazeera",
+   "source_kind": "通讯社",
+   "id": "4a9fc3366ff773d1",
+   "type": "other",
+   "type_label": "其他",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台",
+   "title_cn": "",
+   "link": "https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "id": "dbf1c1ccb0062151",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "泽连斯基：已与特朗普通话，讨论俄乌停火及被俘人员交换",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15477580.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "6722a4fae1b12ef0",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "德睿智药发布InteraFold-2.1，迈向可编程的多模态药物设计",
+   "title_cn": "",
+   "link": "https://www.leiphone.com/category/industrynews/qTf7fZZVk22Wdtm5.html",
+   "source_name": "雷锋网",
+   "source_kind": "垂直媒体",
+   "id": "15c4b5b085c19799",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "cn",
+   "region_label": "中国"
+  }
+ ],
+ "challenge": {
+  "question": "刚刚！OpenAI发布GPT-Ada：从零造芯片",
+  "a": "文 | 半导体产业纵横 AI从零设计RISC-V CPU！北京时间 2026 年 12 月 21 日晚 10 点整，OpenAI 官网三箭齐发，正式推出面向企业与科研机构的前沿合作计划 OpenAI Voyager ，并亮出了该计划下的首个顶级新模型—— GPT-Ada 。",
+  "b": "距离 GPT-6.3 Astra 发布才过去 10 天，OpenAI 又掏出了一个比它更强的模型。这一次，你不用着急打开 ChatGPT，看看模型列表里有没有更新，也不用纠结要不要咬咬牙，把 Plus 升级到 Pro。",
+  "diff": "两家来源类型不同（市场化媒体 / 垂直媒体），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "7e1cf01257ec8282",
+    "source_id": "tmtpost",
+    "source_name": "钛媒体",
+    "source_kind": "市场化媒体",
+    "title": "刚刚！OpenAI发布GPT-Ada：从零造芯片，1亿算力省7200万",
+    "link": "https://www.tmtpost.com/8248846.html",
+    "published": "2026-12-22T18:40:16+08:00",
+    "image_url": "https://images.tmtpost.com/uploads/images/2026/12/22/28b6d52d80570f002823fae12aa6a4d5_1797903672_fae87791.jpeg",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "us",
+    "topic": "刚刚！OpenAI发布GPT-Ada：从零造芯片，1亿算",
+    "type_label": "技术进展",
+    "region_label": "美国"
+   },
+   {
+    "id": "620e70a24fcfd94a",
+    "source_id": "ifanr",
+    "source_name": "爱范儿",
+    "source_kind": "垂直媒体",
+    "title": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上",
+    "link": "https://www.ifanr.com/1703327?utm_source=rss&utm_medium=rss&utm_campaign",
+    "published": "2026-12-22T00:45:56+08:00",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/d2a0dc30-e5fe-415d-a90f-c8ec3006fd13.jpg",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "product",
+    "region": "us",
+    "topic": "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：",
+    "type_label": "产品发布",
+    "region_label": "美国"
+   }
+  ],
+  "kind": "两个视角"
+ },
+ "counts": {
+  "ai": 11,
+  "world": 5
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 388 条原始条目，26/26 个来源可用。按方向：国际局势 5 条、AI 发展 11 条。按事件类型：技术进展 9 条、国际关系 4 条、产品发布 2 条等。按地区：美国 8 条、全球 5 条、中国 2 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 11
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 5
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 9
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 4
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 2
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 8
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 5
+   },
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 2
+   },
+   {
+    "key": "me",
+    "label": "中东",
+    "n": 1
+   }
+  ],
+  "confirmed": [],
+  "confirmed_n": 0,
+  "source_kinds": [
+   {
+    "kind": "垂直媒体",
+    "n": 7
+   },
+   {
+    "kind": "市场化媒体",
+    "n": 5
+   },
+   {
+    "kind": "通讯社",
+    "n": 3
+   },
+   {
+    "kind": "公共媒体",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 388,
+  "selected": 16,
+  "raw": 2223,
+  "clusters": 375,
+  "dedup": 383,
+  "sources_ok": 26,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-23 05:49",
+  "errors": []
+ },
+ "archives": [
+  {
+   "date": "2026-12-22",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-12",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "周五"
+  }
+ ]
+}

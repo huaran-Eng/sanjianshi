@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-21 23:29",
+ "updated": "2026-12-22 21:49",
  "issues": [
+  {
+   "date": "2026-12-23",
+   "weekday": "周三",
+   "issue_no": 58,
+   "one_liner": "今天值得看：OpenAI最强新模型不向公众开放，除…；刚刚，Claude Opus 5.6…",
+   "selected": 16,
+   "sources_ok": 26,
+   "groups": {
+    "ai": 11,
+    "world": 5
+   },
+   "types": {
+    "tech": 9,
+    "world": 4,
+    "product": 2,
+    "other": 1
+   },
+   "regions": {
+    "us": 8,
+    "global": 5,
+    "cn": 2,
+    "me": 1
+   },
+   "head": "本期入选 16 条，扫描 388 条原始条目，26/26 个来源可用。按方向：国际局势 5 条、AI 发展 11 条。按事件类型：技术进展 "
+  },
   {
    "date": "2026-12-22",
    "weekday": "周二",
@@ -1705,25 +1730,25 @@
   }
  ],
  "aggregate": {
-  "issues": 57,
-  "items": 912,
+  "issues": 58,
+  "items": 928,
   "first": "2026-10-26",
-  "last": "2026-12-22",
+  "last": "2026-12-23",
   "types": [
    {
     "key": "world",
     "label": "国际关系",
-    "n": 195
+    "n": 199
    },
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 187
+    "n": 196
    },
    {
     "key": "product",
     "label": "产品发布",
-    "n": 131
+    "n": 133
    },
    {
     "key": "business",
@@ -1733,7 +1758,7 @@
    {
     "key": "other",
     "label": "其他",
-    "n": 77
+    "n": 78
    },
    {
     "key": "research",
@@ -1765,22 +1790,22 @@
    {
     "key": "cn",
     "label": "中国",
-    "n": 265
+    "n": 267
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 234
+    "n": 239
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 227
+    "n": 235
    },
    {
     "key": "me",
     "label": "中东",
-    "n": 87
+    "n": 88
    },
    {
     "key": "eu",
