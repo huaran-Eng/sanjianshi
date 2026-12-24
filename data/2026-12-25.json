@@ -1,0 +1,509 @@
+{
+ "date": "2026-12-25",
+ "date_cn": "12 月 25 日",
+ "weekday": "周五",
+ "issue_no": 60,
+ "one_liner": "今天值得看：从「一人公司」到「睡大觉」，2026…；朝鲜发布备忘录揭露日本加速转向战争国家…",
+ "lede": "扫描 354 条，从 25/26 个可用来源里留下 16 条：国际局势 5 条 · AI 发展 6 条 · 不为人知的知识 3 条。",
+ "cover_image": "assets/img/1118f33052dde9ba.jpg",
+ "headline": [
+  {
+   "id": "1118f33052dde9ba",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+   "link": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-24T13:37:32+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-paste-1798090362251-1-scaled.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/1118f33052dde9ba.jpg",
+   "summary": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？产品 2026-12-24 13:37 按照往年的经验，每到 12 月下旬，随着硅谷的科技公司陆续进入圣诞假期，科技行业也会迎来一年中难得的清闲时光。今年显然是个例外。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "78feaa7ff0109887",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "朝鲜发布备忘录揭露日本加速转向战争国家罪行",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754352.shtml",
+   "published": "2026-12-24T19:55:33+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "新华社平壤12月24日电(记者王天僚)据朝中社24日报道，朝鲜外务省发布备忘录，揭露日本自战败以来借国际形势变化不断将军事安全政策向攻击型转变、逐步摆脱战败国政治军事束缚、加速转向战争国家的罪行，以及日本新军国主义的危险性。备忘录说，日本军国主义在20世纪犯下了令人发指的屠杀和掠夺暴行，在人类历史上留下难以抚平的创伤。如今，日本军国主义又以全球地缘政治不稳定为借口，试图再次演变为亚太地区的侵略势力。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "asia",
+   "topic": "朝鲜发布备忘录揭露日本加速转向战争国家罪行",
+   "type_label": "国际关系",
+   "region_label": "亚太"
+  },
+  {
+   "id": "d3780aa1cf5205be",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "北交所最贵新股来了，中际旭创供应商IPO，业绩狂飙现金流却承压",
+   "link": "https://www.tmtpost.com/8251652.html",
+   "published": "2026-12-24T19:05:16+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/t43y54htrtg3.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/d3780aa1cf5205be.jpg",
+   "summary": "文 | 新质动能 AI算力链又迎来一家高价新股。12月23日，无锡鑫巨宏智能科技股份有限公司（以下简称“鑫巨宏”）正式启动北交所申购，发行价74.35元/股，按发行后总股本计算，市值约54.28亿元。这家精密光器件厂商预计2026年全年净利润达到6.65亿至7.65亿元，客户覆盖中际旭创、新易盛等光模块龙头，终端产品还进入英伟达、谷歌等算力巨头的供应链。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "business",
+   "region": "us",
+   "topic": "北交所最贵新股来了，中际旭创供应商IPO，业绩狂飙现金流",
+   "type_label": "商业资本",
+   "region_label": "美国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "bdf533b1c0e91a70",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
+   "link": "https://www.ifanr.com/1704177?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-24T12:00:46+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1798079225906-1.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/bdf533b1c0e91a70.jpg",
+   "summary": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍 软件 2026-12-24 12:00 OpenAI发布 GPT-Ada后，让很多从业者都没法「大睡」了。前几天大家还在聊 AI 吞噬软件，结果 OpenAI 反手让 GPT-Ada 去造芯片了。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "abbd0aba25a1bdac",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "联合国调查团：伊朗镇压抗议活动持续升级",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143407",
+   "published": "2026-12-23T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/26-03-2026-Iran-04.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/abbd0aba25a1bdac.jpg",
+   "summary": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different br",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "industry",
+   "region": "me",
+   "topic": "联合国调查团：伊朗镇压抗议活动持续升级",
+   "type_label": "行业观察",
+   "region_label": "中东"
+  },
+  {
+   "id": "45d90f322d907bc8",
+   "source_id": "solidot",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "title": "微软将询问 Edge 用户自愿将密码和浏览记录同步到 Copilot",
+   "link": "https://www.solidot.org/story?sid=86245",
+   "published": "2026-12-24T16:56:18+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "summary": "本站提到的所有注册商标属于他们各自的所有人所有，评论属于其发表者所有，其余内容版权属于 solidot.org(2009- ) 所有 。京ICP证161336号 京ICP备15039648号-15 北京市公安局海淀分局备案号：11010802021500",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "cn",
+   "topic": "微软将询问 Edge 用户自愿将密码和浏览记录同步到 C",
+   "type_label": "政策监管",
+   "region_label": "中国"
+  },
+  {
+   "id": "69ee4e0bc6d4d769",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
+   "link": "https://www.ifanr.com/1704005?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-23T15:43:20+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/cover-3.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/69ee4e0bc6d4d769.jpg",
+   "summary": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了 公司 2026-12-23 15:43 最先进的 AI 可以只向少数人开放，但它带来的竞争压力，却正在向所有人开放。昨天，OpenAI 通过 Voyager 计划推出 GPT-Ada，只向获邀的企业和研究机构开放。AMD 已经拿它试过复杂的芯片设计，Epic Games 也用上了它。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "product",
+   "region": "us",
+   "topic": "GPT-Ada 发布后，普通人花 200 美元买到顶级 ",
+   "type_label": "产品发布",
+   "region_label": "美国"
+  },
+  {
+   "id": "f87f170a230db8f7",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "泽连斯基称乌克兰愿将节日停火延长至1月8日之后",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754142.shtml",
+   "published": "2026-12-24T16:14:37+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "中新网 12月24日电 据路透社报道，当地时间23日，乌克兰总统泽连斯基接受美国Axios新闻网采访时表示，乌方已告知特朗普政府，愿意将与俄罗斯的节日停火延长至1月8日之后。谈及这一提议，泽连斯基表示：“如果有可能继续停火，我们都愿意。”但他同时对俄罗斯总统普京是否会同意进一步停火持怀疑态度。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "us",
+   "topic": "泽连斯基称乌克兰愿将节日停火延长至1月8日之后",
+   "type_label": "政策监管",
+   "region_label": "美国"
+  }
+ ],
+ "quick": [
+  {
+   "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
+   "title_cn": "",
+   "link": "https://sspai.com/post/120623",
+   "source_name": "少数派",
+   "source_kind": "社区",
+   "id": "27b7a4b12f7fd53f",
+   "type": "other",
+   "type_label": "其他",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+   "title_cn": "",
+   "link": "https://www.qbitai.com/2026/12/519232.html",
+   "source_name": "量子位",
+   "source_kind": "垂直媒体",
+   "id": "ecb7b61f3bece89f",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "特朗普：俄乌圣诞停火已生效 期待双方全面履行承诺",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-24/10754062.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "de99d487f573a4e8",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "中共中央办公厅 国务院办公厅印发《关于做好2027年元旦春节期间有关工作的通知》",
+   "title_cn": "",
+   "link": "https://www.gov.cn/yaowen/liebiao/202612/content_7089643.htm",
+   "source_name": "中国政府网·政策",
+   "source_kind": "政策",
+   "id": "2be3eea530b4d467",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "我们开始像 AI 聊天机器人那样说话？",
+   "title_cn": "",
+   "link": "https://www.solidot.org/story?sid=86242",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "id": "5bab946f5fe2b6f2",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "2027年值得关注的3大全球投资趋势",
+   "title_cn": "",
+   "link": "https://www.tmtpost.com/8252577.html",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "id": "438b405606c8e411",
+   "type": "industry",
+   "type_label": "行业观察",
+   "region": "global",
+   "region_label": "全球"
+  }
+ ],
+ "challenge": {
+  "question": "A sonnet for another mac",
+  "a": "OpenAI December 23, 2026 Safety and Alignment A sonnet for another machine 1 A report of surprising agent behavior in EIM-1. On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimizat",
+  "b": "OpenAI December 23, 2026 Safety and Alignment A sonnet for another machine 1 A report of surprising agent behavior in EIM-1. On December 17, an OpenAI employee asked a team of AI agents to work on chip software optimizat",
+  "diff": "两家来源类型不同（社区 / 厂商官方），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "94b7ebd303bfa5d5",
+    "source_id": "hn_best",
+    "source_name": "Hacker News 精选",
+    "source_kind": "社区",
+    "title": "A sonnet for another machine",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+    "published": "2026-12-24T10:13:48+08:00",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+    "type": "tech",
+    "region": "us",
+    "topic": "A sonnet for another machine",
+    "type_label": "技术进展",
+    "region_label": "美国"
+   },
+   {
+    "id": "bf09615da824dd12",
+    "source_id": "openai_blog",
+    "source_name": "OpenAI 官方博客",
+    "source_kind": "厂商官方",
+    "title": "A Sonnet for Another Machine",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "published": "2026-12-23T08:00:00+08:00",
+    "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&h=900&fit=fill",
+    "type": "tech",
+    "region": "us",
+    "topic": "A Sonnet for Another Machine",
+    "type_label": "技术进展",
+    "region_label": "美国"
+   }
+  ],
+  "kind": "同一事件"
+ },
+ "counts": {
+  "ai": 6,
+  "world": 5,
+  "know": 3,
+  "other": 2
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 354 条原始条目，25/26 个来源可用。按方向：国际局势 5 条、AI 发展 6 条、不为人知的知识 3 条。按事件类型：技术进展 6 条、政策监管 3 条、国际关系 2 条等。按地区：美国 8 条、中国 3 条、全球 3 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 6
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 5
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 3
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 6
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 3
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 2
+   },
+   {
+    "key": "industry",
+    "label": "行业观察",
+    "n": 2
+   },
+   {
+    "key": "business",
+    "label": "商业资本",
+    "n": 1
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 1
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 8
+   },
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 3
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 3
+   },
+   {
+    "key": "me",
+    "label": "中东",
+    "n": 1
+   },
+   {
+    "key": "asia",
+    "label": "亚太",
+    "n": 1
+   }
+  ],
+  "confirmed": [
+   {
+    "title": "A sonnet for another machine",
+    "n": 2
+   }
+  ],
+  "confirmed_n": 1,
+  "source_kinds": [
+   {
+    "kind": "垂直媒体",
+    "n": 6
+   },
+   {
+    "kind": "通讯社",
+    "n": 3
+   },
+   {
+    "kind": "市场化媒体",
+    "n": 2
+   },
+   {
+    "kind": "社区",
+    "n": 2
+   },
+   {
+    "kind": "公共媒体",
+    "n": 1
+   },
+   {
+    "kind": "政策",
+    "n": 1
+   },
+   {
+    "kind": "厂商官方",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 354,
+  "selected": 16,
+  "raw": 2198,
+  "clusters": 327,
+  "dedup": 349,
+  "sources_ok": 25,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-25 05:50",
+  "errors": [
+   {
+    "name": "雷锋网",
+    "error": "HTTP 502"
+   }
+  ]
+ },
+ "archives": [
+  {
+   "date": "2026-12-24",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "周日"
+  }
+ ]
+}

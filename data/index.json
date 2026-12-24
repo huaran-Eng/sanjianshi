@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-23 21:49",
+ "updated": "2026-12-24 21:50",
  "issues": [
+  {
+   "date": "2026-12-25",
+   "weekday": "周五",
+   "issue_no": 60,
+   "one_liner": "今天值得看：从「一人公司」到「睡大觉」，2026…；朝鲜发布备忘录揭露日本加速转向战争国家…",
+   "selected": 16,
+   "sources_ok": 25,
+   "groups": {
+    "ai": 6,
+    "world": 5,
+    "know": 3,
+    "other": 2
+   },
+   "types": {
+    "tech": 6,
+    "policy": 3,
+    "world": 2,
+    "industry": 2,
+    "business": 1,
+    "product": 1,
+    "other": 1
+   },
+   "regions": {
+    "us": 8,
+    "cn": 3,
+    "global": 3,
+    "me": 1,
+    "asia": 1
+   },
+   "head": "本期入选 16 条，扫描 354 条原始条目，25/26 个来源可用。按方向：国际局势 5 条、AI 发展 6 条、不为人知的知识 3 条。"
+  },
   {
    "date": "2026-12-24",
    "weekday": "周四",
@@ -1759,50 +1790,50 @@
   }
  ],
  "aggregate": {
-  "issues": 59,
-  "items": 944,
+  "issues": 60,
+  "items": 960,
   "first": "2026-10-26",
-  "last": "2026-12-24",
+  "last": "2026-12-25",
   "types": [
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 205
+    "n": 211
    },
    {
     "key": "world",
     "label": "国际关系",
-    "n": 200
+    "n": 202
    },
    {
     "key": "product",
     "label": "产品发布",
-    "n": 134
+    "n": 135
    },
    {
     "key": "business",
     "label": "商业资本",
-    "n": 83
+    "n": 84
    },
    {
     "key": "other",
     "label": "其他",
-    "n": 81
+    "n": 82
+   },
+   {
+    "key": "industry",
+    "label": "行业观察",
+    "n": 61
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 60
    },
    {
     "key": "research",
     "label": "研究进展",
     "n": 60
-   },
-   {
-    "key": "industry",
-    "label": "行业观察",
-    "n": 59
-   },
-   {
-    "key": "policy",
-    "label": "政策监管",
-    "n": 57
    },
    {
     "key": "society",
@@ -1819,22 +1850,22 @@
    {
     "key": "cn",
     "label": "中国",
-    "n": 268
-   },
-   {
-    "key": "global",
-    "label": "全球",
-    "n": 244
+    "n": 271
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 242
+    "n": 250
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 247
    },
    {
     "key": "me",
     "label": "中东",
-    "n": 90
+    "n": 91
    },
    {
     "key": "eu",
@@ -1844,7 +1875,7 @@
    {
     "key": "asia",
     "label": "亚太",
-    "n": 35
+    "n": 36
    }
   ]
  }
