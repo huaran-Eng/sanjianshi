@@ -1,0 +1,492 @@
+{
+ "date": "2026-12-26",
+ "date_cn": "12 月 26 日",
+ "weekday": "周六",
+ "issue_no": 61,
+ "one_liner": "今天值得看：从「一人公司」到「睡大觉」，2026…；俄外交部发言人：日本企图篡改历史为加速…",
+ "lede": "扫描 324 条，从 25/26 个可用来源里留下 16 条：国际局势 5 条 · AI 发展 8 条 · 不为人知的知识 3 条。",
+ "cover_image": "assets/img/1118f33052dde9ba.jpg",
+ "headline": [
+  {
+   "id": "1118f33052dde9ba",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+   "link": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-24T13:37:32+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-paste-1798090362251-1-scaled.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/1118f33052dde9ba.jpg",
+   "summary": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？产品 2026-12-24 13:37 按照往年的经验，每到 12 月下旬，随着硅谷的科技公司陆续进入圣诞假期，科技行业也会迎来一年中难得的清闲时光。今年显然是个例外。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "766ec567864128bc",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "俄外交部发言人：日本企图篡改历史为加速“再军事化”找借口",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754788.shtml",
+   "published": "2026-12-25T16:21:09+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "俄外交部发言人：日本企图篡改历史为加速“再军事化”找借口-中新网 即时 时政 财经 同心 东西问 国际 社会 理论·评论 中国侨网 大湾区 文娱 体育 教育 法治 健康 生活 铸牢中华民族共同体意识 宗教 一带一路 中国—东盟商贸资讯平台 中国新闻周刊 国是直通车 创意 直播 视频 图片 专栏 各地 安徽 | 北京 | 重庆 | 福建 | 甘肃 | 贵州 | 广东 | 广西 | 海南 | 河北 | 河南 | 湖北 | 湖南 | 黑龙江 ",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "cn",
+   "topic": "俄外交部发言人：日本企图篡改历史为加速“再军事化”找借口",
+   "type_label": "国际关系",
+   "region_label": "中国"
+  },
+  {
+   "id": "c8fe0b91a9be16fd",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "压力又一次给到了姚顺雨",
+   "link": "https://www.tmtpost.com/8253215.html",
+   "published": "2026-12-25T19:06:55+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/25/e4ed3cd3faae56290a8a6e53f5f1634f_1798184021_0c7f7162.jpeg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/c8fe0b91a9be16fd.jpg",
+   "summary": "文 | 山农下山 12月24日，平安夜，字节跳动传出消息，吴永辉要离职了。这位前Google DeepMind研究副总裁，在谷歌工作了近17年。距离他加入字节跳动，过去了约22个月。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "research",
+   "region": "cn",
+   "topic": "压力又一次给到了姚顺雨",
+   "type_label": "研究进展",
+   "region_label": "中国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "bdf533b1c0e91a70",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍",
+   "link": "https://www.ifanr.com/1704177?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-24T12:00:46+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/lark2pad-1798079225906-1.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/bdf533b1c0e91a70.jpg",
+   "summary": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞上的仿真南墙，被它提速 1000 倍 软件 2026-12-24 12:00 OpenAI发布 GPT-Ada后，让很多从业者都没法「大睡」了。前几天大家还在聊 AI 吞噬软件，结果 OpenAI 反手让 GPT-Ada 去造芯片了。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "刚刚，国产 AI 甩出造硬件最强外挂！OpenAI 刚撞",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "aa4f9191e1aa208f",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "【世界进行时】2026年12月25日",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143416",
+   "published": "2026-12-25T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Graphics%20Library/24-00009ag_UNWeekly_YouTube_thumbnail_1280x720px_C.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/aa4f9191e1aa208f.jpg",
+   "summary": "本期要点：联合国大会任命凯瑟琳·波拉德为代理秘书长；强厄尔尼诺现象预计明年1月达到峰值；联合国警告乌克兰平民和儿童面临日益严重的袭击威胁；",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "other",
+   "region": "global",
+   "topic": "【世界进行时】2026年12月25日",
+   "type_label": "其他",
+   "region_label": "全球"
+  },
+  {
+   "id": "45d90f322d907bc8",
+   "source_id": "solidot",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "title": "微软将询问 Edge 用户自愿将密码和浏览记录同步到 Copilot",
+   "link": "https://www.solidot.org/story?sid=86245",
+   "published": "2026-12-24T16:56:18+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "summary": "本站提到的所有注册商标属于他们各自的所有人所有，评论属于其发表者所有，其余内容版权属于 solidot.org(2009- ) 所有 。京ICP证161336号 京ICP备15039648号-15 北京市公安局海淀分局备案号：11010802021500",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "cn",
+   "topic": "微软将询问 Edge 用户自愿将密码和浏览记录同步到 C",
+   "type_label": "政策监管",
+   "region_label": "中国"
+  },
+  {
+   "id": "839c75987e2a1fc1",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "不卷基模的AI公司，凭什么留在牌桌上？",
+   "link": "https://www.tmtpost.com/8253063.html",
+   "published": "2026-12-25T18:19:14+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/d1bf2106f3c8ce9e1e436d29d5879af8_1798193958.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/839c75987e2a1fc1.jpg",
+   "summary": "2026年的最后一个月，AI行业没有要休战的意思，而且战线不止一条。大语言模型端，OpenAI发布的GPT-6.3 Astra首次加入原生音视频理解，MiniMax M4、阶跃星辰Step-5等国产新旗舰密集落地；视频生成端，阿里上线HappyWan把单次生成拉到45秒直出，可灵发布4.5并将1080P会员价打到0.57元/秒，字节以Seedance 2.6收官；",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "product",
+   "region": "cn",
+   "topic": "不卷基模的AI公司，凭什么留在牌桌上？",
+   "type_label": "产品发布",
+   "region_label": "中国"
+  },
+  {
+   "id": "e49df3f2fd21620e",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "俄乌圣诞停火首日互指对方违规：乌方记录俄方超百次，俄方称乌方违规346次",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-25/10754637.shtml",
+   "published": "2026-12-25T11:21:07+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "中新网 12月25日电 综合外媒报道，当地时间12月24日，俄罗斯与乌克兰为期48小时的圣诞停火正式生效。尽管第一轮停火期间前线大部分地区局势相对平静，但双方均指责对方在此期间违反停火协议多达百次。乌克兰总统泽连斯基当天在社交媒体上发文称，前线大部分地区局势相对平静，但乌方仍记录到俄方实施无人机袭击、炮击、无人机投掷弹药以及使用轻武器等违规行为，并已造成人员伤亡。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "global",
+   "topic": "俄乌圣诞停火首日互指对方违规：乌方记录俄方超百次，俄方称",
+   "type_label": "国际关系",
+   "region_label": "全球"
+  }
+ ],
+ "quick": [
+  {
+   "title": "在眼睛上装一个「阳光闹钟」，我终于不用被刺耳的铃声吵醒了",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1704444?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "ede801bb30bec0fe",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+   "title_cn": "",
+   "link": "https://www.qbitai.com/2026/12/519436.html",
+   "source_name": "量子位",
+   "source_kind": "垂直媒体",
+   "id": "8b67155c9fd9a79b",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-25/10755095.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "6160c80130f963c3",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "asia",
+   "region_label": "亚太"
+  },
+  {
+   "title": "芬兰称俄“巡航导弹”或无意进入其领空",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15490893.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "969444639f6e5635",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "eu",
+   "region_label": "欧洲"
+  },
+  {
+   "title": "界面快评｜Anthropic过河拆桥，AI发展不能靠技术霸权",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15490099.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "c7477d2496c011b9",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "人权高专呼吁美国停止驱逐索马里难民计划",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143410",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "3bf072270674806b",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "global",
+   "region_label": "全球"
+  }
+ ],
+ "challenge": {
+  "question": "Christmas truce between ",
+  "a": "By Raffi Berg Published 34 minutes ago A two-day Christmas ceasefire between Russia and Ukraine has ended, with neither side reporting major strikes - although both have accused the other of repeated violations. The temp",
+  "b": "A rescuer works at the site of an apartment building hit by a Russian missile strike in Kyiv, Ukraine, on Wednesday.",
+  "diff": "两家来源类型不同（公共媒体 / 市场化媒体），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "8af188f36d391d10",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "source_kind": "公共媒体",
+    "title": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-26T05:14:34+08:00",
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "global",
+    "topic": "Christmas truce between Russ",
+    "type_label": "技术进展",
+    "region_label": "全球"
+   },
+   {
+    "id": "108be366badae978",
+    "source_id": "nyt_world",
+    "source_name": "NYT World",
+    "source_kind": "市场化媒体",
+    "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+    "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+    "published": "2026-12-24T16:58:13+08:00",
+    "image_url": "https://static01.nyt.com/images/2026/12/23/multimedia/23int-ukraine-strikes-01-cjzm/23int-ukraine-strikes-01-cjzm-mediumSquareAt3X.jpg",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "global",
+    "topic": "Russia Attacks Ukraine Ahead",
+    "type_label": "技术进展",
+    "region_label": "全球"
+   }
+  ],
+  "kind": "两个视角"
+ },
+ "counts": {
+  "ai": 8,
+  "world": 5,
+  "know": 3
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 324 条原始条目，25/26 个来源可用。按方向：国际局势 5 条、AI 发展 8 条、不为人知的知识 3 条。按事件类型：技术进展 6 条、政策监管 3 条、产品发布 3 条等。按地区：中国 6 条、全球 6 条、美国 2 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 8
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 5
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 3
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 6
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 3
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 3
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 2
+   },
+   {
+    "key": "research",
+    "label": "研究进展",
+    "n": 1
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 6
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 6
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 2
+   },
+   {
+    "key": "eu",
+    "label": "欧洲",
+    "n": 1
+   },
+   {
+    "key": "asia",
+    "label": "亚太",
+    "n": 1
+   }
+  ],
+  "confirmed": [],
+  "confirmed_n": 0,
+  "source_kinds": [
+   {
+    "kind": "垂直媒体",
+    "n": 5
+   },
+   {
+    "kind": "市场化媒体",
+    "n": 5
+   },
+   {
+    "kind": "通讯社",
+    "n": 3
+   },
+   {
+    "kind": "公共媒体",
+    "n": 3
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 324,
+  "selected": 16,
+  "raw": 2195,
+  "clusters": 307,
+  "dedup": 323,
+  "sources_ok": 25,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-26 05:49",
+  "errors": [
+   {
+    "name": "雷锋网",
+    "error": "HTTP 502"
+   }
+  ]
+ },
+ "archives": [
+  {
+   "date": "2026-12-25",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "周一"
+  }
+ ]
+}
