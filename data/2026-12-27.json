@@ -1,0 +1,493 @@
+{
+ "date": "2026-12-27",
+ "date_cn": "12 月 27 日",
+ "weekday": "周日",
+ "issue_no": 62,
+ "one_liner": "今天值得看：AI圈发起“反Anthropic”运动…；【世界进行时】2026年12月25日",
+ "lede": "扫描 281 条，从 25/26 个可用来源里留下 16 条：国际局势 5 条 · AI 发展 8 条 · 不为人知的知识 3 条。",
+ "cover_image": "assets/img/a0973a3891c69c55.jpg",
+ "headline": [
+  {
+   "id": "a0973a3891c69c55",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "AI圈发起“反Anthropic”运动，中国公司也下场了",
+   "link": "https://www.tmtpost.com/8253935.html",
+   "published": "2026-12-26T16:17:30+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/73e66d51254364b2652ef162973663dc_1798273052.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/a0973a3891c69c55.jpg",
+   "summary": "图片来源：unsplash 自12月18日Anthropic宣布将拦截外部用户借助Claude开展大模型预训练研究以来，行业抵制愈演愈烈。虽然Anthropic方面称此举主要是安全考虑，避免AI发展过快带来的风险。但反对者普遍认为，Anthropic及旗下Claude系列模型一直享受着全球开发者开放协作的红利，并快速成长为领先者，如今却反过来限制外部研究者继续探索AI技术，“双标”举动无益于AI发展，更有损开源生态。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "AI圈发起“反Anthropic”运动，中国公司也下场了",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "aa4f9191e1aa208f",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "【世界进行时】2026年12月25日",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143416",
+   "published": "2026-12-25T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Graphics%20Library/24-00009ag_UNWeekly_YouTube_thumbnail_1280x720px_C.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/aa4f9191e1aa208f.jpg",
+   "summary": "本期要点：联合国大会任命凯瑟琳·波拉德为代理秘书长；强厄尔尼诺现象预计明年1月达到峰值；联合国警告乌克兰平民和儿童面临日益严重的袭击威胁；",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "other",
+   "region": "global",
+   "topic": "【世界进行时】2026年12月25日",
+   "type_label": "其他",
+   "region_label": "全球"
+  },
+  {
+   "id": "44aef36d9068f61a",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "日本新版“安保三文件”的三重危险转向（环球热点）",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755302.shtml",
+   "published": "2026-12-26T17:36:11+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "12月18日，日本政府内阁会议正式通过新版“安保三文件”(下称新版三文件)，即《国家安全保障战略》《国家防卫战略》及《防卫力量整备计划》，将防卫费增幅提到战后最高，强化进攻性军事力量，并称将研究引进核动力潜艇，引发日本国内舆论及国际各方高度警惕与强烈反对。未来5年防卫费较现行计划增加约54% “安保三文件”是日本安保领域的纲领性文件。日本政府于2022年12月通过上一版“安保三文件”。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "cn",
+   "topic": "日本新版“安保三文件”的三重危险转向（环球热点）",
+   "type_label": "政策监管",
+   "region_label": "中国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "ba5ba0ff0dfa299f",
+   "source_id": "solidot",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "title": "大语言模型会在患者抵触时放弃安全医疗建议",
+   "link": "https://www.solidot.org/story?sid=86253",
+   "published": "2026-12-25T15:10:33+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "本站提到的所有注册商标属于他们各自的所有人所有，评论属于其发表者所有，其余内容版权属于 solidot.org(2009- ) 所有 。京ICP证161336号 京ICP备15039648号-15 北京市公安局海淀分局备案号：11010802021500",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "cn",
+   "topic": "大语言模型会在患者抵触时放弃安全医疗建议",
+   "type_label": "政策监管",
+   "region_label": "中国"
+  },
+  {
+   "id": "6160c80130f963c3",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文件”扯下了谁的遮羞布？",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-25/10755095.shtml",
+   "published": "2026-12-25T22:53:49+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "近期，日本政府召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”。新版“安保三文件”名为“安保”实为扩军，扯下日本自我标榜的“和平国家”、“被动防卫”、“安全红利”三层遮羞布，暴露出高市内阁突破“专守防卫”、加速再军事化、冲击地区稳定的危险行径。日本又改“安保三文件”。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "asia",
+   "topic": "【国际3分钟】名为“安保”，实为扩军：日本新版“安保三文",
+   "type_label": "政策监管",
+   "region_label": "亚太"
+  },
+  {
+   "id": "377df8d81a5ed857",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "造模型的人在劝大家睡大觉",
+   "link": "https://www.tmtpost.com/8250663.html",
+   "published": "2026-12-26T14:27:04+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/1684ce8d1fbed57e73fc4321cab143fa_1798266427.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "img": "assets/img/377df8d81a5ed857.jpg",
+   "summary": "作者 | 表象之下，编辑 | 苏见微 技术省下的时间归谁支配，是每一轮效率提升之后人类都要重新思考的问题。今年冬天流行起来的“大睡理论”，把这个问题用一句玩笑话提了出来，随后造模型的人、企业战略负责人和研究就业的学者陆续加入，讨论很快从养生话题转入工作、岗位与注意力的分配。劝人睡大觉的人，正在造模型 起点是游戏科学创始人、《黑神话：悟空》制作人冯骥体验新模型后写下的一段话，他用“惨绝人寰”形容能力落差，给出六条被自己称作“暴论”的判断，",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "research",
+   "region": "global",
+   "topic": "造模型的人在劝大家睡大觉",
+   "type_label": "研究进展",
+   "region_label": "全球"
+  },
+  {
+   "id": "503de61b5727d160",
+   "source_id": "solidot",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "title": "Anthropic 新模型拒绝回答数学问题",
+   "link": "https://www.solidot.org/story?sid=86251",
+   "published": "2026-12-25T00:22:35+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "本站提到的所有注册商标属于他们各自的所有人所有，评论属于其发表者所有，其余内容版权属于 solidot.org(2009- ) 所有 。京ICP证161336号 京ICP备15039648号-15 北京市公安局海淀分局备案号：11010802021500",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "cn",
+   "topic": "Anthropic 新模型拒绝回答数学问题",
+   "type_label": "政策监管",
+   "region_label": "中国"
+  },
+  {
+   "id": "743120007b647572",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "伊拉克与伊朗两国外长通话，强调避免局势升级",
+   "link": "https://www.jiemian.com/article/15491922.html",
+   "published": "2026-12-26T22:51:34+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "当地时间12月26日，据伊拉克外交部声明，伊拉克外长侯赛因当天与伊朗外长阿拉格齐通电话。阿拉格齐在通话中对巴格达当前局势及事态发展表示关切，强调伊朗致力于避免局势升级，随时准备向伊拉克方面提供帮助。侯赛因对伊朗外长来电表示感谢，并强调伊拉克政府致力于避免局势升级和流血事件发生。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "me",
+   "topic": "伊拉克与伊朗两国外长通话，强调避免局势升级",
+   "type_label": "政策监管",
+   "region_label": "中东"
+  }
+ ],
+ "quick": [
+  {
+   "title": "厄瓜多尔北部沿海遭强降雨已致8人死亡",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755126.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "fca628fc8a88b903",
+   "type": "society",
+   "type_label": "社会民生",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "从矿山到反应釜，高纯石英砂的第二条路线值得重看吗？",
+   "title_cn": "",
+   "link": "https://www.tmtpost.com/8253947.html",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "id": "2b5c7ca467367cad",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "印尼否认将从土耳其接手俄制防空系统",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15491848.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "f735bfba0d5a1883",
+   "type": "other",
+   "type_label": "其他",
+   "region": "asia",
+   "region_label": "亚太"
+  },
+  {
+   "title": "城市漫步指南：如果在神户悠闲地「生活」一天",
+   "title_cn": "",
+   "link": "https://sspai.com/post/121353",
+   "source_name": "少数派",
+   "source_kind": "社区",
+   "id": "0bb7dbbf08472f21",
+   "type": "other",
+   "type_label": "其他",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "Can the US block China’s access to AI chips?",
+   "title_cn": "",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
+   "source_name": "Al Jazeera",
+   "source_kind": "通讯社",
+   "id": "8b1b95b5561bb766",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "title_cn": "",
+   "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "source_name": "Simon Willison",
+   "source_kind": "个人",
+   "id": "f2c00cd6b63fe608",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  }
+ ],
+ "challenge": {
+  "question": "In defense of OpenAI’s a",
+  "a": "Just hours before many of us log out of work for the year, OpenAI has released a 31,000-word report on a recent incident in which 17 AI agents tasked with working on chip software optimization ended up composing a suite ",
+  "b": "Over the weekend, OpenAI raised the alarm bells over “unexpected goal drift” of its experimental EIM-1 AI model. The details were salacious. In a blog post , the Sam Altman-led company spun an astonishing tale of a swarm",
+  "diff": "两家来源类型不同（垂直媒体 / 社区），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "6fa45fc9fc8eb6b2",
+    "source_id": "techcrunch",
+    "source_name": "TechCrunch",
+    "source_kind": "垂直媒体",
+    "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "published": "2026-12-25T06:32:42+08:00",
+    "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=860",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "us",
+    "topic": "In defense of OpenAI’s anti-",
+    "type_label": "技术进展",
+    "region_label": "美国"
+   },
+   {
+    "id": "9196726812c719d5",
+    "source_id": "hn_best",
+    "source_name": "Hacker News 精选",
+    "source_kind": "社区",
+    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+    "link": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "published": "2026-12-26T23:20:23+08:00",
+    "image_url": "https://futurism.com/wp-content/uploads/2026/12/story-openai-going-rogue-daughter-bologna.jpg?w=1200",
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "us",
+    "topic": "Turns out OpenAI's agents go",
+    "type_label": "技术进展",
+    "region_label": "美国"
+   }
+  ],
+  "kind": "两个视角"
+ },
+ "counts": {
+  "ai": 8,
+  "world": 5,
+  "know": 3
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 281 条原始条目，25/26 个来源可用。按方向：国际局势 5 条、AI 发展 8 条、不为人知的知识 3 条。按事件类型：技术进展 6 条、政策监管 5 条、其他 3 条等。按地区：中国 5 条、全球 5 条、美国 3 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 8
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 5
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 3
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 6
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 5
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 3
+   },
+   {
+    "key": "research",
+    "label": "研究进展",
+    "n": 1
+   },
+   {
+    "key": "society",
+    "label": "社会民生",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 5
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 5
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 3
+   },
+   {
+    "key": "asia",
+    "label": "亚太",
+    "n": 2
+   },
+   {
+    "key": "me",
+    "label": "中东",
+    "n": 1
+   }
+  ],
+  "confirmed": [],
+  "confirmed_n": 0,
+  "source_kinds": [
+   {
+    "kind": "市场化媒体",
+    "n": 5
+   },
+   {
+    "kind": "通讯社",
+    "n": 4
+   },
+   {
+    "kind": "垂直媒体",
+    "n": 3
+   },
+   {
+    "kind": "社区",
+    "n": 2
+   },
+   {
+    "kind": "公共媒体",
+    "n": 1
+   },
+   {
+    "kind": "个人",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 281,
+  "selected": 16,
+  "raw": 2200,
+  "clusters": 263,
+  "dedup": 277,
+  "sources_ok": 25,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-27 04:38",
+  "errors": [
+   {
+    "name": "雷锋网",
+    "error": "HTTP 403"
+   }
+  ]
+ },
+ "archives": [
+  {
+   "date": "2026-12-26",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "周二"
+  }
+ ]
+}
