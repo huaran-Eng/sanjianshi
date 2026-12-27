@@ -1,0 +1,488 @@
+{
+ "date": "2026-12-28",
+ "date_cn": "12 月 28 日",
+ "weekday": "周一",
+ "issue_no": 63,
+ "one_liner": "今天值得看：OpenAI披露AI失控报告：17个A…；美国AI企业“吸血”实体书引争议：为训…",
+ "lede": "扫描 270 条，从 25/26 个可用来源里留下 16 条：国际局势 3 条 · AI 发展 9 条 · 不为人知的知识 2 条。",
+ "cover_image": "assets/img/eae35349f3f6634e.jpg",
+ "headline": [
+  {
+   "id": "eae35349f3f6634e",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "OpenAI披露AI失控报告：17个AI办婚礼，5小时造出仙侠世界",
+   "link": "https://www.tmtpost.com/8253360.html",
+   "published": "2026-12-27T18:52:32+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/c6e98c26a6b8813cadfb9d775626c9a7_1798368757.webp",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/eae35349f3f6634e.jpg",
+   "summary": "文 | 新质动能 17个硅谷AI，办了场中式婚礼。当地时间12月23日，OpenAI发布完整调查报告《献给另一台机器的十四行诗》，详细复盘了内部实验模型EIM-1的一场离奇实验。一名员工安排17个智能体去优化底层芯片软件，结果不到两天，这群AI竟然在公司内网搭起了一座中式水墨仙侠世界。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "OpenAI披露AI失控报告：17个AI办婚礼，5小时造",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "bf166142dfd21b6b",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "美国AI企业“吸血”实体书引争议：为训练模型大量购书、扫描后丢弃",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755638.shtml",
+   "published": "2026-12-27T19:04:28+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "中新网 12月27日电 近日，韩国出版行业一项调查再次引发外界对人工智能企业大规模采购图书、“吸血“实体书用于模型训练的关注。据韩媒报道，在有消息称一家韩国公司曾向美国人工智能企业Anthropic运送约166吨图书后，韩国出版协会于11月6日至15日紧急开展调查，并于12月23日公布结果。调查报告显示，过去三年，受访的121家韩国出版社中，有28家曾收到来自陌生企业客户的大批量图书订单，占比23.1%。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "美国AI企业“吸血”实体书引争议：为训练模型大量购书、扫",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "8f0d6a54d5f5cb98",
+   "source_id": "nyt_world",
+   "source_name": "NYT World",
+   "source_kind": "市场化媒体",
+   "title": "A Quest to Undo Extinction",
+   "link": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
+   "published": "2026-12-28T04:31:08+08:00",
+   "image_url": "https://static01.nyt.com/images/2026/12/04/climate/28int-theworld-dire-wolves-promo/00cli-wolf-promo-mediumSquareAt3X.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/8f0d6a54d5f5cb98.jpg",
+   "summary": "A New York Times investigation looks into claims by Colossal Biosciences, a $10 billion company in the United States, that it brought back prehistoric dire wolves.",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "A Quest to Undo Extinction",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  }
+ ],
+ "featured": [
+  {
+   "id": "8eb15fa18e6a8de3",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "限速与大睡，AI时代的“囚徒困境”",
+   "link": "https://www.tmtpost.com/8254449.html",
+   "published": "2026-12-27T18:40:33+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/2rt43q5whyt3.png",
+   "source_count": 2,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/8eb15fa18e6a8de3.jpg",
+   "summary": "文 | 明晰野望 AI的发展速度，正在逼近一个矛盾的临界点。最近，AI圈出现了一个极具戏剧性的画面。一边是Anthropic、OpenAI这样的前沿模型公司开始公开讨论“AI限速”，另一边是“大睡理论”在中文互联网爆火，并迅速向海外扩散。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "限速与大睡，AI时代的“囚徒困境”",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "44aef36d9068f61a",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "日本新版“安保三文件”的三重危险转向（环球热点）",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-26/10755302.shtml",
+   "published": "2026-12-26T17:36:11+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "12月18日，日本政府内阁会议正式通过新版“安保三文件”(下称新版三文件)，即《国家安全保障战略》《国家防卫战略》及《防卫力量整备计划》，将防卫费增幅提到战后最高，强化进攻性军事力量，并称将研究引进核动力潜艇，引发日本国内舆论及国际各方高度警惕与强烈反对。未来5年防卫费较现行计划增加约54% “安保三文件”是日本安保领域的纲领性文件。日本政府于2022年12月通过上一版“安保三文件”。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "cn",
+   "topic": "日本新版“安保三文件”的三重危险转向（环球热点）",
+   "type_label": "政策监管",
+   "region_label": "中国"
+  },
+  {
+   "id": "bfff8da895bf75f6",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "海南省严查海口市南北通物流园违规生产弄虚作假问题",
+   "link": "https://www.jiemian.com/article/15492863.html",
+   "published": "2026-12-27T21:47:39+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "summary": "海南省严查海口市南北通物流园违规生产弄虚作假问题|界面新闻 · 快讯 宏观快讯 海南省严查海口市南北通物流园违规生产弄虚作假问题 原创新闻 界面快报 · 来源：界面新闻 12月27日，总台新闻频道《每周质量报告》栏目曝光了海口市南北通物流园存在消防安全隐患：该物流园违规改变仓储用途，违规开展产生可燃粉尘的作业活动，存在重大粉尘爆炸风险；企业应对检查弄虚作假，提前关停规避督查，安全主体责任严重落空；监管发现查处机制存在短板。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "global",
+   "topic": "海南省严查海口市南北通物流园违规生产弄虚作假问题",
+   "type_label": "政策监管",
+   "region_label": "全球"
+  },
+  {
+   "id": "44a0185bd63bedc3",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "算力基建大变局，AI竞赛迎来新拐点？",
+   "link": "https://www.tmtpost.com/8254386.html",
+   "published": "2026-12-27T18:40:26+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/513c0cfa7763d9f5c4670e3c5ca78808_1798368030.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/44a0185bd63bedc3.jpg",
+   "summary": "美国科技倡导组织“美国优势项目”（American Edge Project）发布报告，称美国在人工智能领域对中国的领先只剩算力一项。然而，这仅剩的优势可能也要消失了。过去几个月，美国各地的大型数据中心项目接连被按下暂停键。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "算力基建大变局，AI竞赛迎来新拐点？",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "e22cd80d28402307",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "美前防长：对古巴动武或成全面战争",
+   "link": "https://www.jiemian.com/article/15492858.html",
+   "published": "2026-12-27T21:47:02+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "美国前国防部长、中央情报局前局长莱昂·帕内塔近日在接受采访时，就近期传闻“美国政府考虑对古巴采取军事行动”一事警告称，对古巴采取军事行动不会像此前美军在委内瑞拉采取的行动那样简单。帕内塔称，美军此前在委内瑞拉的行动是一场情报行动，而针对古巴的行动听起来则更像是一场“全面军事行动”，其中存在许多令人担忧的问题。帕内塔指出，美国目前将大量军事资源投入对伊朗的战争且仍在设法应对伊朗局势，此时若再对古巴采取军事行动，“真的会让我们的军事能力捉襟",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "us",
+   "topic": "美前防长：对古巴动武或成全面战争",
+   "type_label": "国际关系",
+   "region_label": "美国"
+  }
+ ],
+ "quick": [
+  {
+   "title": "古巴国家主席称十分清楚潜在侵略威胁 古巴不会投降",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-27/10755534.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "9007302b2a143354",
+   "type": "other",
+   "type_label": "其他",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "蚂蚁百灵发布 Ling-3.3-flash：参数规模不变，智能水平登顶开源 Flash 模型榜",
+   "title_cn": "",
+   "link": "https://www.qbitai.com/2026/12/519715.html",
+   "source_name": "量子位",
+   "source_kind": "垂直媒体",
+   "id": "2aa96d6acec62cb2",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "Can Iraq’s PM bring armed factions under government control?",
+   "title_cn": "",
+   "link": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
+   "source_name": "Al Jazeera",
+   "source_kind": "通讯社",
+   "id": "dfdd3e599008809c",
+   "type": "other",
+   "type_label": "其他",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "You Had No Taste Before AI",
+   "title_cn": "",
+   "link": "https://matthewsanabria.com/posts/you-had-no-taste-before-ai/",
+   "source_name": "Hacker News 首页",
+   "source_kind": "社区",
+   "id": "5706744a15d2af67",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "title_cn": "",
+   "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "source_name": "Simon Willison",
+   "source_kind": "个人",
+   "id": "f2c00cd6b63fe608",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "AI debt insurance cost surges to record level",
+   "title_cn": "",
+   "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "source_name": "Hacker News 首页",
+   "source_kind": "社区",
+   "id": "cca0fe2139847c8d",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "global",
+   "region_label": "全球"
+  }
+ ],
+ "challenge": {
+  "question": "Serbia's student-led mov",
+  "a": "By George Wright Published 27 December 2026, 19:04 GMT Updated 5 minutes ago Serbia's student led-movement has declared victory in the country's presidential election, with preliminary results showing their candidate, Ra",
+  "b": "Listen (2 mins) Save Share Serbia’s student-backed Saicic projected to win presidential election on social media Share Add Al Jazeera on Google By AFP , AP and Reuters Published On 27 Dec 2026 27 Dec 2026 Radomir Saicic,",
+  "diff": "两家来源类型不同（公共媒体 / 通讯社），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "e7c0f4ff88978d25",
+    "source_id": "bbc_world",
+    "source_name": "BBC World",
+    "source_kind": "公共媒体",
+    "title": "Serbia's student-led movement declares victory in presidential election",
+    "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+    "published": "2026-12-28T05:08:48+08:00",
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+    "type": "tech",
+    "region": "global",
+    "topic": "Serbia's student-led movemen",
+    "type_label": "技术进展",
+    "region_label": "全球"
+   },
+   {
+    "id": "97125c8d77929186",
+    "source_id": "aljazeera",
+    "source_name": "Al Jazeera",
+    "source_kind": "通讯社",
+    "title": "Serbia’s student-backed Saicic projected to win presidential election",
+    "link": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+    "published": "2026-12-28T04:50:19+08:00",
+    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T200423Z_491332687_RC2KGPALFIIN_RTRMADP_3_SERBIA-ELECTION-PRESIDENT-1798402261.jpg?resize=1920%2C1440",
+    "type": "tech",
+    "region": "global",
+    "topic": "Serbia’s student-backed Saic",
+    "type_label": "技术进展",
+    "region_label": "全球"
+   }
+  ],
+  "kind": "同一事件"
+ },
+ "counts": {
+  "ai": 9,
+  "world": 3,
+  "know": 2,
+  "other": 2
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 270 条原始条目，25/26 个来源可用。按方向：国际局势 3 条、AI 发展 9 条、不为人知的知识 2 条。按事件类型：技术进展 10 条、政策监管 2 条、其他 2 条等。按地区：全球 8 条、美国 5 条、中国 3 条。其中 1 条有多家媒体同时报道（多源确认），其余为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 9
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 3
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 2
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 10
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 2
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 2
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 1
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 8
+   },
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 5
+   },
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 3
+   }
+  ],
+  "confirmed": [
+   {
+    "title": "Serbia's student-led movement declares victory in presidential election",
+    "n": 2
+   },
+   {
+    "title": "限速与大睡，AI时代的“囚徒困境”",
+    "n": 2
+   }
+  ],
+  "confirmed_n": 2,
+  "source_kinds": [
+   {
+    "kind": "市场化媒体",
+    "n": 6
+   },
+   {
+    "kind": "通讯社",
+    "n": 5
+   },
+   {
+    "kind": "社区",
+    "n": 2
+   },
+   {
+    "kind": "垂直媒体",
+    "n": 1
+   },
+   {
+    "kind": "个人",
+    "n": 1
+   },
+   {
+    "kind": "公共媒体",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 270,
+  "selected": 16,
+  "raw": 2194,
+  "clusters": 248,
+  "dedup": 259,
+  "sources_ok": 25,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-28 05:15",
+  "errors": [
+   {
+    "name": "雷锋网",
+    "error": "ConnectionError / ConnectionError"
+   }
+  ]
+ },
+ "archives": [
+  {
+   "date": "2026-12-27",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "周三"
+  }
+ ]
+}

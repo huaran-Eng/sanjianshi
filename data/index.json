@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-26 20:38",
+ "updated": "2026-12-27 21:15",
  "issues": [
+  {
+   "date": "2026-12-28",
+   "weekday": "周一",
+   "issue_no": 63,
+   "one_liner": "今天值得看：OpenAI披露AI失控报告：17个A…；美国AI企业“吸血”实体书引争议：为训…",
+   "selected": 16,
+   "sources_ok": 25,
+   "groups": {
+    "ai": 9,
+    "world": 3,
+    "know": 2,
+    "other": 2
+   },
+   "types": {
+    "tech": 10,
+    "policy": 2,
+    "other": 2,
+    "product": 1,
+    "world": 1
+   },
+   "regions": {
+    "global": 8,
+    "us": 5,
+    "cn": 3
+   },
+   "head": "本期入选 16 条，扫描 270 条原始条目，25/26 个来源可用。按方向：国际局势 3 条、AI 发展 9 条、不为人知的知识 2 条。"
+  },
   {
    "date": "2026-12-27",
    "weekday": "周日",
@@ -1847,30 +1874,30 @@
   }
  ],
  "aggregate": {
-  "issues": 62,
-  "items": 992,
+  "issues": 63,
+  "items": 1008,
   "first": "2026-10-26",
-  "last": "2026-12-27",
+  "last": "2026-12-28",
   "types": [
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 223
+    "n": 233
    },
    {
     "key": "world",
     "label": "国际关系",
-    "n": 204
+    "n": 205
    },
    {
     "key": "product",
     "label": "产品发布",
-    "n": 138
+    "n": 139
    },
    {
     "key": "other",
     "label": "其他",
-    "n": 86
+    "n": 88
    },
    {
     "key": "business",
@@ -1880,7 +1907,7 @@
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 68
+    "n": 70
    },
    {
     "key": "research",
@@ -1907,17 +1934,17 @@
    {
     "key": "cn",
     "label": "中国",
-    "n": 282
+    "n": 285
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 258
+    "n": 266
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 255
+    "n": 260
    },
    {
     "key": "me",
