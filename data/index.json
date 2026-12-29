@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-29 00:51",
+ "updated": "2026-12-29 22:34",
  "issues": [
+  {
+   "date": "2026-12-30",
+   "weekday": "周三",
+   "issue_no": 65,
+   "one_liner": "今天值得看：美国AI公司Anthropic遭全球开…；安理会紧急审议美对古巴发动军事打击 古…",
+   "selected": 16,
+   "sources_ok": 25,
+   "groups": {
+    "ai": 6,
+    "world": 6,
+    "know": 2,
+    "other": 2
+   },
+   "types": {
+    "world": 5,
+    "tech": 5,
+    "other": 3,
+    "policy": 1,
+    "business": 1,
+    "research": 1
+   },
+   "regions": {
+    "us": 7,
+    "global": 7,
+    "cn": 2
+   },
+   "head": "本期入选 16 条，扫描 350 条原始条目，25/26 个来源可用。按方向：国际局势 6 条、AI 发展 6 条、不为人知的知识 2 条。"
+  },
   {
    "date": "2026-12-29",
    "weekday": "周二",
@@ -1905,20 +1933,20 @@
   }
  ],
  "aggregate": {
-  "issues": 64,
-  "items": 1024,
+  "issues": 65,
+  "items": 1040,
   "first": "2026-10-26",
-  "last": "2026-12-29",
+  "last": "2026-12-30",
   "types": [
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 236
+    "n": 241
    },
    {
     "key": "world",
     "label": "国际关系",
-    "n": 210
+    "n": 215
    },
    {
     "key": "product",
@@ -1928,22 +1956,22 @@
    {
     "key": "other",
     "label": "其他",
-    "n": 91
+    "n": 94
    },
    {
     "key": "business",
     "label": "商业资本",
-    "n": 84
+    "n": 85
    },
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 72
+    "n": 73
    },
    {
     "key": "research",
     "label": "研究进展",
-    "n": 63
+    "n": 64
    },
    {
     "key": "industry",
@@ -1965,17 +1993,17 @@
    {
     "key": "cn",
     "label": "中国",
-    "n": 288
+    "n": 290
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 271
+    "n": 278
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 266
+    "n": 273
    },
    {
     "key": "me",

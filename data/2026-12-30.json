@@ -1,0 +1,482 @@
+{
+ "date": "2026-12-30",
+ "date_cn": "12 月 30 日",
+ "weekday": "周三",
+ "issue_no": 65,
+ "one_liner": "今天值得看：美国AI公司Anthropic遭全球开…；安理会紧急审议美对古巴发动军事打击 古…",
+ "lede": "扫描 350 条，从 25/26 个可用来源里留下 16 条：国际局势 6 条 · AI 发展 6 条 · 不为人知的知识 2 条。",
+ "cover_image": "",
+ "headline": [
+  {
+   "id": "43ba822749c74f83",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "美国AI公司Anthropic遭全球开发者社区抵制",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-30/10756953.shtml",
+   "published": "2026-12-30T01:36:50+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "近期，美国人工智能公司Anthropic遭遇了一场来自全球开发者社区的抵制。据第三方统计，截至12月28日，在全球知名的一家代码托管平台上，已有超过1.7万个公开代码仓库采用MITNC许可协议。Anthropic及其研发的大模型Claude为何引发了众多开发者抵制？",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "美国AI公司Anthropic遭全球开发者社区抵制",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "5cb07f9d2c38d88c",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "安理会紧急审议美对古巴发动军事打击 古特雷斯谴责美方行动呼吁缓和局势",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143423",
+   "published": "2026-12-29T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/29-12-2026_UNP_SC_Cuba.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/5cb07f9d2c38d88c.jpg",
+   "summary": "联合国秘书长古特雷斯周二在安理会关于古巴问题的紧急会议上发表讲话，谴责美国对古巴发动军事打击，指出这些行动违反国际法。他呼吁美国和古巴政府保持克制，充分利用外交渠道，通过对话和平解决分歧。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "global",
+   "topic": "安理会紧急审议美对古巴发动军事打击 古特雷斯谴责美方行动",
+   "type_label": "国际关系",
+   "region_label": "全球"
+  },
+  {
+   "id": "12bdb21206352738",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "英国首相：不支持美国对古巴军事行动，致力于推动局势降级和外交解决",
+   "link": "https://www.jiemian.com/article/15502622.html",
+   "published": "2026-12-30T00:14:39+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "英国首相伯纳姆12月29日表示，美国对古巴发动军事打击缺乏正当理由，英国不能支持这一行动。伯纳姆当天在社交媒体上表示，英国致力于推动局势降级和外交解决，正与美国等方面保持联系。英国外交大臣米利班德当天对媒体说，英国政府认为美国对古巴军事行动缺乏正当理由，古巴问题无法通过军事手段解决。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "us",
+   "topic": "英国首相：不支持美国对古巴军事行动，致力于推动局势降级和",
+   "type_label": "国际关系",
+   "region_label": "美国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "619995640faa0b7f",
+   "source_id": "qbitai",
+   "source_name": "量子位",
+   "source_kind": "垂直媒体",
+   "title": "视频模型新源神来了！Sand.ai开源MAGI-2，放出全套代码权重",
+   "link": "https://www.qbitai.com/2026/12/520025.html",
+   "published": "2026-12-29T14:47:36+08:00",
+   "image_url": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/619995640faa0b7f.jpg",
+   "summary": "2026年还剩两天，国产AI视频的开源阵营又添一员猛将！今天，专注视频生成基础模型的创业公司 Sand.ai正式开源旗下旗舰视频生成模型MAGI-2 ，向全球开发者开放基础模型权重及推理代码。这是一款已经在全球AI视频第一梯队站稳脚跟的国产模型。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "cn",
+   "topic": "视频模型新源神来了！Sand.ai开源MAGI-2，放出",
+   "type_label": "技术进展",
+   "region_label": "中国"
+  },
+  {
+   "id": "71a0ecfe40995998",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "涉对古巴动武，鲁比奥被美参议院传唤",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756881.shtml",
+   "published": "2026-12-29T21:07:37+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "中新网 12月29日电 据美国《华盛顿邮报》28日报道，美国国会参议院外交关系委员会候任主席、民主党籍参议员克里斯·孔斯已要求美国国务卿鲁比奥出席听证会，就伊朗战争及本周美国对古巴采取军事行动打击等问题接受质询。据报道，《华盛顿邮报》获得的一封信函显示，克里斯·孔斯要求鲁比奥准备就一系列外交问题作出说明，相关内容涉乌克兰战事，以及美国总统特朗普“过去两年间对至少8个国家发动的军事打击”。“这可能会是一场漫长的听证会，”克里斯·孔斯接受采",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "us",
+   "topic": "涉对古巴动武，鲁比奥被美参议院传唤",
+   "type_label": "国际关系",
+   "region_label": "美国"
+  },
+  {
+   "id": "6f411f5a379dfa75",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "反共识的古茗忘记了常识",
+   "link": "https://www.tmtpost.com/8256558.html",
+   "published": "2026-12-29T18:11:25+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/29/29314bbd884260ce4ef733b5bc04e0d2_1798534442_0e20019b.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "img": "assets/img/6f411f5a379dfa75.jpg",
+   "summary": "编辑｜古廿 “慢公司”是一个商业上的反共识。它意味着不追逐短期风口，不为了规模牺牲效率，也不轻易改变已经验证过的经营方法。古茗曾经就是这样一家“慢公司”。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "other",
+   "region": "global",
+   "topic": "反共识的古茗忘记了常识",
+   "type_label": "其他",
+   "region_label": "全球"
+  },
+  {
+   "id": "e3c0646c80749a82",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "建议连夜卸载 Claude，这才叫 AI 安全",
+   "link": "https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-29T10:07:36+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1798509868113-1.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/e3c0646c80749a82.jpg",
+   "summary": "建议连夜卸载 Claude，这才叫 AI 安全 AIGC 2026-12-29 10:07 Anthropic，你是不是对 AI 安全有什么误解？天天教育别人如何负责任地使用 AI，转头就在用户的电脑里藏了一个设备检测模块。被开发者发现后，又轻飘飘地来了一句，只是在做测试。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "research",
+   "region": "us",
+   "topic": "建议连夜卸载 Claude，这才叫 AI 安全",
+   "type_label": "研究进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "dc325889c618c308",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "古特雷斯谴责美国对古巴发动军事打击 呼吁避免局势升级",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143418",
+   "published": "2026-12-28T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/28-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/dc325889c618c308.jpg",
+   "summary": "联合国秘书长古特雷斯周一在纽约联合国总部向记者发表谈话，对美国当天早些时候对古巴发动军事打击予以谴责，指出“这一袭击行为违反国际法”。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "us",
+   "topic": "古特雷斯谴责美国对古巴发动军事打击 呼吁避免局势升级",
+   "type_label": "国际关系",
+   "region_label": "美国"
+  }
+ ],
+ "quick": [
+  {
+   "title": "审计署：2025年度审计已整改问题涉资金1.77万亿元",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15502472.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "c4c762a2c91d0ea5",
+   "type": "business",
+   "type_label": "商业资本",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "6f248aaa4e9fab30",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "“武力胁迫”打不垮古巴，国际谴责、民众抗议、国会制衡在即，特朗普政府又尴尬了？",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756754.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "25f162e335daa37f",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "大模型走过2026年：国产份额破八成，使用成本是怎么卷下来的？",
+   "title_cn": "",
+   "link": "https://www.tmtpost.com/8255757.html",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "id": "2856779a80b10b4f",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "古特雷斯对苏丹与埃塞俄比亚边境紧张局势升级表示关切",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143420",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "df4df028b5db1c22",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "Live Updates: U.S. and Cuba Spar at U.N. Meeting",
+   "title_cn": "",
+   "link": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+   "source_name": "NYT World",
+   "source_kind": "市场化媒体",
+   "id": "77ed9d5b430f6a58",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "global",
+   "region_label": "全球"
+  }
+ ],
+ "challenge": {
+  "question": "联合国安理会就古巴局势举行紧急会议",
+  "a": "联合国安理会就古巴局势举行紧急会议|界面新闻 · 快讯 天下快讯 联合国安理会就古巴局势举行紧急会议 原创新闻 界面快报 · 来源：界面新闻 当地时间12月29日，联合国安理会就古巴局势举行紧急会议。本次会议应安理会成员俄罗斯和中国提请召开。",
+  "b": "联合国安理会就古巴局势举行紧急会议-中新网 即时 时政 财经 同心 东西问 国际 社会 理论·评论 中国侨网 大湾区 文娱 体育 教育 法治 健康 生活 铸牢中华民族共同体意识 宗教 一带一路 中国—东盟商贸资讯平台 中国新闻周刊 国是直通车 创意 直播 视频 图片 专栏 各地 安徽 | 北京 | 重庆 | 福建 | 甘肃 | 贵州 | 广东 | 广西 | 海南 | 河北 | 河南 | 湖北 | 湖南 | 黑龙江 | 江苏 | 江西 |",
+  "diff": "两家来源类型不同（市场化媒体 / 通讯社），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "33303aca5ea04398",
+    "source_id": "jiemian",
+    "source_name": "界面新闻",
+    "source_kind": "市场化媒体",
+    "title": "联合国安理会就古巴局势举行紧急会议",
+    "link": "https://www.jiemian.com/article/15502526.html",
+    "published": "2026-12-29T23:13:21+08:00",
+    "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+    "type": "other",
+    "region": "global",
+    "topic": "联合国安理会就古巴局势举行紧急会议",
+    "type_label": "其他",
+    "region_label": "全球"
+   },
+   {
+    "id": "881f4eee70099a5a",
+    "source_id": "chinanews_world",
+    "source_name": "中国新闻网·国际",
+    "source_kind": "通讯社",
+    "title": "联合国安理会就古巴局势举行紧急会议",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756926.shtml",
+    "published": "2026-12-29T23:10:53+08:00",
+    "image_url": null,
+    "type": "other",
+    "region": "global",
+    "topic": "联合国安理会就古巴局势举行紧急会议",
+    "type_label": "其他",
+    "region_label": "全球"
+   }
+  ],
+  "kind": "同一事件"
+ },
+ "counts": {
+  "ai": 6,
+  "world": 6,
+  "know": 2,
+  "other": 2
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 350 条原始条目，25/26 个来源可用。按方向：国际局势 6 条、AI 发展 6 条、不为人知的知识 2 条。按事件类型：国际关系 5 条、技术进展 5 条、其他 3 条等。按地区：美国 7 条、全球 7 条、中国 2 条。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 6
+   },
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 6
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 2
+   }
+  ],
+  "types": [
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 5
+   },
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 5
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 3
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 1
+   },
+   {
+    "key": "business",
+    "label": "商业资本",
+    "n": 1
+   },
+   {
+    "key": "research",
+    "label": "研究进展",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 7
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 7
+   },
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 2
+   }
+  ],
+  "confirmed": [
+   {
+    "title": "联合国安理会就古巴局势举行紧急会议",
+    "n": 2
+   }
+  ],
+  "confirmed_n": 1,
+  "source_kinds": [
+   {
+    "kind": "市场化媒体",
+    "n": 6
+   },
+   {
+    "kind": "通讯社",
+    "n": 4
+   },
+   {
+    "kind": "公共媒体",
+    "n": 3
+   },
+   {
+    "kind": "垂直媒体",
+    "n": 3
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 350,
+  "selected": 16,
+  "raw": 2203,
+  "clusters": 334,
+  "dedup": 346,
+  "sources_ok": 25,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-30 06:34",
+  "errors": [
+   {
+    "name": "雷锋网",
+    "error": "HTTP 403"
+   }
+  ]
+ },
+ "archives": [
+  {
+   "date": "2026-12-29",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "周五"
+  }
+ ]
+}
