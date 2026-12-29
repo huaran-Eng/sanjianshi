@@ -1,0 +1,496 @@
+{
+ "date": "2026-12-29",
+ "date_cn": "12 月 29 日",
+ "weekday": "周二",
+ "issue_no": 64,
+ "one_liner": "今天值得看：巴西总统卢拉谴责美国对古巴采取军事行动…；欧盟呼吁迅速缓和古巴局势避免军事行动进…",
+ "lede": "扫描 324 条，从 25/26 个可用来源里留下 16 条：国际局势 7 条 · AI 发展 6 条 · 不为人知的知识 1 条。",
+ "cover_image": "",
+ "headline": [
+  {
+   "id": "1fb1a043aa19e613",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "巴西总统卢拉谴责美国对古巴采取军事行动，呼吁安理会召开会议",
+   "link": "https://www.jiemian.com/article/15497844.html",
+   "published": "2026-12-29T07:40:20+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "当地时间12月28日，巴西总统卢拉向联合国安理会常任理事国发表公开信，谴责美国当天对古巴采取的军事行动，称令人无法接受，并呼吁联合国安理会紧急召开会议。卢拉表示，美国对古巴采取的军事行动破坏了拉丁美洲和加勒比地区作为和平区的地位，并再次对联合国安理会构成挑战。他指出，继伊拉克、利比亚、乌克兰、加沙和伊朗发生的悲剧之后，这是大国为自身利益歪曲事实的又一例证。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "me",
+   "topic": "巴西总统卢拉谴责美国对古巴采取军事行动，呼吁安理会召开会",
+   "type_label": "国际关系",
+   "region_label": "中东"
+  },
+  {
+   "id": "dc4428f8f72b15d4",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "欧盟呼吁迅速缓和古巴局势避免军事行动进一步升级",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756340.shtml",
+   "published": "2026-12-29T06:32:36+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "中新社 布鲁塞尔12月28日电 (记者 德永健)在美国对古巴发动军事打击后，欧盟28日呼吁迅速缓和局势，避免军事行动进一步升级。欧盟委员会主席冯德莱恩当日在一份简短声明中称，欧盟正在密切关注古巴局势，呼吁各方保持最大程度克制，迅速缓和局势，尊重包括《联合国宪章》在内的国际法。声明称，欧盟敦促各方避免军事行动进一步升级，应寻求通过外交途径解决问题。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "eu",
+   "topic": "欧盟呼吁迅速缓和古巴局势避免军事行动进一步升级",
+   "type_label": "国际关系",
+   "region_label": "欧洲"
+  },
+  {
+   "id": "5e215648ada16272",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "十个月增至9倍，Anthropic背了9009亿美元算力账",
+   "link": "https://www.tmtpost.com/8254939.html",
+   "published": "2026-12-28T19:40:33+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/28/31c5bef53a7cf63db9534b64f881b7c9_1798425897_64e620e4.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/5e215648ada16272.jpg",
+   "summary": "文 | 财华社 随着西方圣诞节到来，预示着一年一度的年终盘点季正式拉开帷幕。对于AI行业而言，2026年注定是不平凡的一年，算力军备竞赛的烈度远超预期，而Anthropic这份高达9009亿美元的算力账单，则让整个行业为之侧目。从年初的百亿级投入，到如今逼近万亿规模的承诺，这家被视为OpenAI最强对手的明星公司，正经历着从技术先锋到资本巨兽的艰难蜕变。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "industry",
+   "region": "us",
+   "topic": "十个月增至9倍，Anthropic背了9009亿美元算力",
+   "type_label": "行业观察",
+   "region_label": "美国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "fcfe47e8cba8427d",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "Claude Opus 5.6 来了，剪辑师的饭碗还保得住吗？",
+   "link": "https://www.tmtpost.com/8255175.html",
+   "published": "2026-12-28T19:40:20+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/28/6fa2f7a5d841fac530f133b947efef24_1798438239_3253e9c2.jpeg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/fcfe47e8cba8427d.jpg",
+   "summary": "12月21日，Anthropic 发布了 Claude Opus 5.6。比起写代码和做分析的进步，更让我们这些做内容的人感到惊讶的是，Claude 现在已经能用代码做视频了。它并非专门训练来生成视频的模型，却能从一组数据出发，做出带有动态画面的讲解视频。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "Claude Opus 5.6 来了，剪辑师的饭碗还保得",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "8db47125af5f9d68",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "加拿大、巴西、墨西哥三国外长发表联合声明，呼吁美古保持克制",
+   "link": "https://www.jiemian.com/article/15497922.html",
+   "published": "2026-12-29T08:17:52+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "加拿大、巴西、墨西哥三国外长发表联合声明，呼吁美古保持克制|界面新闻 · 快讯 天下快讯 加拿大、巴西、墨西哥三国外长发表联合声明，呼吁美古保持克制 原创新闻 界面快报 · 来源：界面新闻 当地时间12月28日，加拿大、巴西和墨西哥三国外长发表联合声明，就美国当天对古巴发动军事打击后的局势“深表关切”。声明重申各国应履行《联合国宪章》第二条规定的义务，不得对任何国家的领土完整使用武力或以武力相威胁，强调必须充分尊重古巴的主权、领土完整和",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "global",
+   "topic": "加拿大、巴西、墨西哥三国外长发表联合声明，呼吁美古保持克",
+   "type_label": "国际关系",
+   "region_label": "全球"
+  },
+  {
+   "id": "9cf887df27bbfb7a",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "《学习与研究》杂志刊发财政部党组书记、部长蓝佛安署名文章：大力加强财政科学管理",
+   "link": "https://www.jiemian.com/article/15497901.html",
+   "published": "2026-12-29T08:08:00+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664251748738900_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "summary": "据财政部网站消息，《学习与研究》杂志刊发财政部党组书记、部长蓝佛安署名文章：大力加强财政科学管理。全文如下： 习近平总书记指出，财政是国家治理的基础和重要支柱。党的二十届三中全会明确要求深化财税体制改革，四中全会提出加强财政科学管理。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "research",
+   "region": "global",
+   "topic": "《学习与研究》杂志刊发财政部党组书记、部长蓝佛安署名文章",
+   "type_label": "研究进展",
+   "region_label": "全球"
+  },
+  {
+   "id": "6f248aaa4e9fab30",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频",
+   "link": "https://www.ifanr.com/1704965?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-28T19:50:33+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/opus56-01.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/6f248aaa4e9fab30.jpg",
+   "summary": "一手实测 Claude Opus 5.6，我让它拍了一条史上「AI 味」最冲的视频 公司 2026-12-28 19:50 从昨晚到现在，AI 圈已经「瘫坐」一整天了。OpenAI 突袭发布 GPT-Ada， Claude Opus 5.6 和 Sonnet 5.6 双王炸登场，中间还夹着李飞飞的新世界模型。熬夜的人还没缓过来，Kimi 又端上来一个 K3.2 Flash，AI 圈没到 2027 就开启了 10 倍速。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "一手实测 Claude Opus 5.6，我让它拍了一条",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "dc325889c618c308",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "古特雷斯谴责美国对古巴发动军事打击 呼吁避免局势升级",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143418",
+   "published": "2026-12-28T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/28-12-2026-UN-Photo-Guterres.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/dc325889c618c308.jpg",
+   "summary": "联合国秘书长古特雷斯周一在纽约联合国总部向记者发表谈话，对美国当天早些时候对古巴发动军事打击予以谴责，指出“这一袭击行为违反国际法”。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "us",
+   "topic": "古特雷斯谴责美国对古巴发动军事打击 呼吁避免局势升级",
+   "type_label": "国际关系",
+   "region_label": "美国"
+  }
+ ],
+ "quick": [
+  {
+   "title": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "c9d552b3cdf29cdd",
+   "type": "product",
+   "type_label": "产品发布",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "美国对古巴动武引发国内反弹！国会民主党人喊话：明年第一件事就是弹劾总统",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756360.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "3ed281279fd49785",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "Why did the US attack Cuba?",
+   "title_cn": "",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-did-the-us-attack-cuba?traffic_source=rss",
+   "source_name": "Al Jazeera",
+   "source_kind": "通讯社",
+   "id": "55b966cd301824f1",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "特朗普回怼马克龙：少管古巴，先管好法国！",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756359.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "f529faf6c6f3a266",
+   "type": "other",
+   "type_label": "其他",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "【钛晨报】2027年1月1日起中国调整部分商品关税税率税目；据报OpenAI Q4业绩未达自身设定的目标；财政部、税务总局发布《关于明确契税有关事项的公告》",
+   "title_cn": "",
+   "link": "https://www.tmtpost.com/8255807.html",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "id": "50e4f5853cab8441",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "古特雷斯对苏丹与埃塞俄比亚边境紧张局势升级表示关切",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143420",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "df4df028b5db1c22",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "global",
+   "region_label": "全球"
+  }
+ ],
+ "challenge": {
+  "question": "联合国秘书长谴责美国袭击古巴",
+  "a": "中新社 联合国12月28日电 联合国秘书长古特雷斯28日在纽约联合国总部谴责美国当天早些时候袭击古巴，呼吁各方保持最大限度克制。古特雷斯举行记者会说，美国对古巴进行军事打击的行为违反国际法。",
+  "b": "联合国秘书长谴责美袭击古巴|界面新闻 · 快讯 天下快讯 联合国秘书长谴责美袭击古巴 原创新闻 界面快报 · 来源：界面新闻 当地时间12月28日，联合国秘书长古特雷斯在纽约联合国总部谴责美国对古巴发动军事打击，明确指出这一袭击违反国际法，并呼吁各方避免局势进一步升级。古特雷斯强调，《联合国宪章》禁止对任何国家的领土完整或政治独立进行武力威胁或使用武力。",
+  "diff": "两家来源类型不同（通讯社 / 市场化媒体），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "70daf6763fd26219",
+    "source_id": "chinanews_world",
+    "source_name": "中国新闻网·国际",
+    "source_kind": "通讯社",
+    "title": "联合国秘书长谴责美国袭击古巴",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-29/10756338.shtml",
+    "published": "2026-12-29T06:27:00+08:00",
+    "image_url": null,
+    "type": "other",
+    "region": "us",
+    "topic": "联合国秘书长谴责美国袭击古巴",
+    "type_label": "其他",
+    "region_label": "美国"
+   },
+   {
+    "id": "70fb2c161239c1a1",
+    "source_id": "jiemian",
+    "source_name": "界面新闻",
+    "source_kind": "市场化媒体",
+    "title": "联合国秘书长谴责美袭击古巴",
+    "link": "https://www.jiemian.com/article/15497847.html",
+    "published": "2026-12-29T07:41:38+08:00",
+    "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+    "type": "other",
+    "region": "global",
+    "topic": "联合国秘书长谴责美袭击古巴",
+    "type_label": "其他",
+    "region_label": "全球"
+   }
+  ],
+  "kind": "同一事件"
+ },
+ "counts": {
+  "world": 7,
+  "ai": 6,
+  "know": 1,
+  "other": 2
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 324 条原始条目，25/26 个来源可用。按方向：国际局势 7 条、AI 发展 6 条、不为人知的知识 1 条。按事件类型：国际关系 5 条、技术进展 3 条、其他 3 条等。按地区：美国 6 条、全球 5 条、中国 3 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 7
+   },
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 6
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 1
+   }
+  ],
+  "types": [
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 5
+   },
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 3
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 3
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 2
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 1
+   },
+   {
+    "key": "research",
+    "label": "研究进展",
+    "n": 1
+   },
+   {
+    "key": "industry",
+    "label": "行业观察",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 6
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 5
+   },
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 3
+   },
+   {
+    "key": "eu",
+    "label": "欧洲",
+    "n": 1
+   },
+   {
+    "key": "me",
+    "label": "中东",
+    "n": 1
+   }
+  ],
+  "confirmed": [
+   {
+    "title": "联合国秘书长谴责美国袭击古巴",
+    "n": 2
+   }
+  ],
+  "confirmed_n": 1,
+  "source_kinds": [
+   {
+    "kind": "市场化媒体",
+    "n": 7
+   },
+   {
+    "kind": "通讯社",
+    "n": 5
+   },
+   {
+    "kind": "垂直媒体",
+    "n": 2
+   },
+   {
+    "kind": "公共媒体",
+    "n": 2
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 324,
+  "selected": 16,
+  "raw": 2195,
+  "clusters": 304,
+  "dedup": 318,
+  "sources_ok": 25,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-29 08:51",
+  "errors": [
+   {
+    "name": "雷锋网",
+    "error": "HTTP 403"
+   }
+  ]
+ },
+ "archives": [
+  {
+   "date": "2026-12-28",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "周四"
+  }
+ ]
+}

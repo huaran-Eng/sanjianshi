@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-27 21:15",
+ "updated": "2026-12-29 00:51",
  "issues": [
+  {
+   "date": "2026-12-29",
+   "weekday": "周二",
+   "issue_no": 64,
+   "one_liner": "今天值得看：巴西总统卢拉谴责美国对古巴采取军事行动…；欧盟呼吁迅速缓和古巴局势避免军事行动进…",
+   "selected": 16,
+   "sources_ok": 25,
+   "groups": {
+    "world": 7,
+    "ai": 6,
+    "know": 1,
+    "other": 2
+   },
+   "types": {
+    "world": 5,
+    "tech": 3,
+    "other": 3,
+    "policy": 2,
+    "product": 1,
+    "research": 1,
+    "industry": 1
+   },
+   "regions": {
+    "us": 6,
+    "global": 5,
+    "cn": 3,
+    "eu": 1,
+    "me": 1
+   },
+   "head": "本期入选 16 条，扫描 324 条原始条目，25/26 个来源可用。按方向：国际局势 7 条、AI 发展 6 条、不为人知的知识 1 条。"
+  },
   {
    "date": "2026-12-28",
    "weekday": "周一",
@@ -1874,30 +1905,30 @@
   }
  ],
  "aggregate": {
-  "issues": 63,
-  "items": 1008,
+  "issues": 64,
+  "items": 1024,
   "first": "2026-10-26",
-  "last": "2026-12-28",
+  "last": "2026-12-29",
   "types": [
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 233
+    "n": 236
    },
    {
     "key": "world",
     "label": "国际关系",
-    "n": 205
+    "n": 210
    },
    {
     "key": "product",
     "label": "产品发布",
-    "n": 139
+    "n": 140
    },
    {
     "key": "other",
     "label": "其他",
-    "n": 88
+    "n": 91
    },
    {
     "key": "business",
@@ -1907,17 +1938,17 @@
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 70
+    "n": 72
    },
    {
     "key": "research",
     "label": "研究进展",
-    "n": 62
+    "n": 63
    },
    {
     "key": "industry",
     "label": "行业观察",
-    "n": 61
+    "n": 62
    },
    {
     "key": "society",
@@ -1934,27 +1965,27 @@
    {
     "key": "cn",
     "label": "中国",
-    "n": 285
+    "n": 288
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 266
+    "n": 271
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 260
+    "n": 266
    },
    {
     "key": "me",
     "label": "中东",
-    "n": 92
+    "n": 93
    },
    {
     "key": "eu",
     "label": "欧洲",
-    "n": 66
+    "n": 67
    },
    {
     "key": "asia",
