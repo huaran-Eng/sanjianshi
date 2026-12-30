@@ -1,0 +1,504 @@
+{
+ "date": "2026-12-31",
+ "date_cn": "12 月 31 日",
+ "weekday": "周四",
+ "issue_no": 66,
+ "one_liner": "今天值得看：96GB 显存！摩尔线程发布新游戏显卡…；【钛晨报】外卖补贴“十条”落地，平台不…",
+ "lede": "扫描 351 条，从 25/26 个可用来源里留下 16 条：国际局势 7 条 · AI 发展 6 条 · 不为人知的知识 3 条。",
+ "cover_image": "assets/img/dc8c94ad407c35a3.jpg",
+ "headline": [
+  {
+   "id": "dc8c94ad407c35a3",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI",
+   "link": "https://www.ifanr.com/1705261?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-29T15:00:11+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/1-12.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/dc8c94ad407c35a3.jpg",
+   "summary": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI 产品 2026-12-29 15:00 现在没有玩不了的游戏，只有还没出来的游戏。放完一段《黑神话：悟空》《赛博朋克 2077》等游戏的集锦，摩尔线程创始人张建中给自家新显卡下了这么个结论。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "product",
+   "region": "global",
+   "topic": "96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 A",
+   "type_label": "产品发布",
+   "region_label": "全球"
+  },
+  {
+   "id": "c7585722f0a20d13",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "【钛晨报】外卖补贴“十条”落地，平台不得强制商家骑手承担补贴成本；中国诚通、中国国新已累计增持约1300亿元；SpaceX和特斯拉据悉已无法使用人工智能公司Anthropic的AI模型",
+   "link": "https://www.tmtpost.com/8258632.html",
+   "published": "2026-12-31T07:20:00+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/a340e34ed6c3479715a1be2232ba47f2_1798654329.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/c7585722f0a20d13.jpg",
+   "summary": "作者 | 钛媒体官方账号 【钛媒体综合】据央视新闻，12月30日，从市场监管总局了解到，外卖平台“拼补贴、拼价格、控流量”问题损害平台内经营者、外卖骑手、消费者利益，挤压实体经济，加剧行业非理性竞争。为规范外卖平台补贴行为（指外卖平台为促进外卖商品交易，通过红包、满减、价款减免、返现等方式降低实际交易价格的行为），促进形成优质优价、良性竞争的市场秩序，推动行业创新和健康发展，市场监管总局发布《外卖平台补贴行为规范十条》。一、外卖平台开展",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "【钛晨报】外卖补贴“十条”落地，平台不得强制商家骑手承担",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "0d0818e538609dd9",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "俄国防部宣布新年期间特别军事行动全线临时停火",
+   "link": "https://www.jiemian.com/article/15507662.html",
+   "published": "2026-12-31T07:21:33+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "俄国防部宣布新年期间特别军事行动全线临时停火|界面新闻 · 快讯 天下快讯 俄国防部宣布新年期间特别军事行动全线临时停火 原创新闻 界面快报 · 来源：界面新闻 俄罗斯国防部12月31日凌晨通报说，自当天零时1分至2027年1月2日零时1分，俄军在特别军事行动的整条交火线上实施临时停火。停火期间，俄武装力量将在乌克兰全境停止一切炮击、导弹袭击、空袭，停止使用各类远程高精度武器和无人机。通报还说，如果乌克兰武装力量在特别军事行动区域内违反",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "global",
+   "topic": "俄国防部宣布新年期间特别军事行动全线临时停火",
+   "type_label": "国际关系",
+   "region_label": "全球"
+  }
+ ],
+ "featured": [
+  {
+   "id": "1fdf9c1556668f7e",
+   "source_id": "qbitai",
+   "source_name": "量子位",
+   "source_kind": "垂直媒体",
+   "title": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码",
+   "link": "https://www.qbitai.com/2026/12/520043.html",
+   "published": "2026-12-29T15:58:20+08:00",
+   "image_url": "https://www.qbitai.com/wp-content/uploads/imgs/qbitai-logo-1.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/1fdf9c1556668f7e.jpg",
+   "summary": "具身智能的行业明灯OpenAI，又来语不惊人死不休了。大圣诞的，OpenAI副总裁、消费级硬件负责人、早期机器人研究负责人Peter Welinder还不忘上网扔炸弹： 这话什么意思呢？简单来说就是，过去十年，具身社区之所以大举转向基于学习 （Learning-based） 的机器人范式，很大程度上是因为传统机器人学难以泛化。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "OpenAI 初代机器人负责人“倒戈”：端到端学习十年，",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "aced274daa21b792",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "古巴常驻联合国代表否认古方与美国存在任何谈判",
+   "link": "https://www.jiemian.com/article/15507579.html",
+   "published": "2026-12-31T07:03:58+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "古巴常驻联合国代表否认古方与美国存在任何谈判|界面新闻 · 快讯 天下快讯 古巴常驻联合国代表否认古方与美国存在任何谈判 原创新闻 界面快报 · 来源：界面新闻 当地时间12月30日，古巴常驻联合国代表索韦龙·古斯曼明确否认与美国存在任何谈判。索韦龙·古斯曼还表示，古巴不会在压力下谈判。有分析认为，索韦龙·古斯曼的表态直接回应了美国总统特朗普关于美国务卿鲁比奥“正在与古巴官员对话”的说法。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "us",
+   "topic": "古巴常驻联合国代表否认古方与美国存在任何谈判",
+   "type_label": "国际关系",
+   "region_label": "美国"
+  },
+  {
+   "id": "866589eef11fa238",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "胡塞武装呼吁民众立即撤离沙特利雅得马吉杜尔商业大厦",
+   "link": "https://www.jiemian.com/article/15507628.html",
+   "published": "2026-12-31T07:09:55+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "summary": "胡塞武装呼吁民众立即撤离沙特利雅得马吉杜尔商业大厦|界面新闻 · 快讯 天下快讯 胡塞武装呼吁民众立即撤离沙特利雅得马吉杜尔商业大厦 原创新闻 界面快报 · 来源：界面新闻 当地时间12月31日，也门胡塞武装发言人叶海亚·萨雷亚发表声明，呼吁民众立即撤离沙特阿拉伯首都利雅得的马吉杜尔商业大厦，并要求大厦内所有工作人员及附近民众尽快撤离。声明称，该大厦已成为也门胡塞武装的打击目标。胡塞武装表示，此举是为了回应沙特方面对也门工厂、学校、住宅",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "other",
+   "region": "me",
+   "topic": "胡塞武装呼吁民众立即撤离沙特利雅得马吉杜尔商业大厦",
+   "type_label": "其他",
+   "region_label": "中东"
+  },
+  {
+   "id": "22b2db77c8d17f5b",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
+   "link": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-30T17:41:53+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/mianbi.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/22b2db77c8d17f5b.jpg",
+   "summary": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5 公司 2026-12-30 17:41 如果把 OpenAI 最新发布的 Skydive 和 GPT-Live-1.2 合在一起，再装进一部手机里，会是什么体验？我们可以像给朋友打视频电话一样，随时和 AI 分享眼前看到的东西。聊到感兴趣的话题，顺口让它查查资料，做个网页，甚至安排几个不同的 Agent 分头干活。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "253180c579ef9b9a",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "金正恩：2027年要更加重视发展同中国的关系",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10757630.shtml",
+   "published": "2026-12-31T07:00:15+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "据朝鲜方面30日消息，朝鲜劳动党总书记、国务委员长金正恩29日说，2027年要更加重视发展同中国的关系，使之成为更加健康、不断发展的国家间关系。朝鲜第十五届最高人民会议第二次会议28日至29日在平壤举行。金正恩在会议期间发表施政演说时作出上述表态。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "other",
+   "region": "cn",
+   "topic": "金正恩：2027年要更加重视发展同中国的关系",
+   "type_label": "其他",
+   "region_label": "中国"
+  }
+ ],
+ "quick": [
+  {
+   "title": "国务院关于做好自由贸易试验区第八批改革试点经验复制推广工作的通知",
+   "title_cn": "",
+   "link": "https://www.gov.cn/zhengce/content/202612/content_7090028.htm",
+   "source_name": "中国政府网·政策",
+   "source_kind": "政策",
+   "id": "f873342cdbbfe0d8",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
+   "title_cn": "",
+   "link": "https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "id": "5992bc7604fe7d1a",
+   "type": "security",
+   "type_label": "安全事件",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "乌官员称乌俄预计1月7日再交换被俘人员",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757618.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "8b19f2965b64650f",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+   "title_cn": "",
+   "link": "https://sspai.com/post/121517",
+   "source_name": "少数派",
+   "source_kind": "社区",
+   "id": "d4025476b7d246ea",
+   "type": "research",
+   "type_label": "研究进展",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+   "title_cn": "",
+   "link": "https://www.qbitai.com/2026/12/520099.html",
+   "source_name": "量子位",
+   "source_kind": "垂直媒体",
+   "id": "1894223a4a62934c",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "全球林产品贸易结束下滑，市场逐步回稳",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143424",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "df7911ad7c33e3da",
+   "type": "business",
+   "type_label": "商业资本",
+   "region": "global",
+   "region_label": "全球"
+  }
+ ],
+ "challenge": {
+  "question": "安理会紧急审议美对古巴发动军事打击 古特雷斯谴责",
+  "a": "联合国秘书长古特雷斯周二在安理会关于古巴问题的紧急会议上发表讲话，谴责美国对古巴发动军事打击，指出这些行动违反国际法。他呼吁美国和古巴政府保持克制，充分利用外交渠道，通过对话和平解决分歧。",
+  "b": "中新网 12月30日电(魏晨曦)“不要对古巴动武！”“帝国主义不会得逞！",
+  "diff": "两家来源类型不同（公共媒体 / 通讯社），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "5cb07f9d2c38d88c",
+    "source_id": "un_news_zh",
+    "source_name": "联合国新闻·中文",
+    "source_kind": "公共媒体",
+    "title": "安理会紧急审议美对古巴发动军事打击 古特雷斯谴责美方行动呼吁缓和局势",
+    "link": "https://news.un.org/feed/view/zh/story/2026/12/1143423",
+    "published": "2026-12-29T20:00:00+08:00",
+    "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/29-12-2026_UNP_SC_Cuba.jpg/image560x340cropped.jpg",
+    "source_count": 1,
+    "pr": 0,
+    "group": "world",
+    "type": "world",
+    "region": "global",
+    "topic": "安理会紧急审议美对古巴发动军事打击 古特雷斯谴责美方行动",
+    "type_label": "国际关系",
+    "region_label": "全球"
+   },
+   {
+    "id": "adb9b6b5a3b9b8a3",
+    "source_id": "chinanews_world",
+    "source_name": "中国新闻网·国际",
+    "source_kind": "通讯社",
+    "title": "“不要对古巴动武！”多国民众走上街头，抗议美国军事行动",
+    "link": "https://www.chinanews.com.cn/gj/2026/12-30/10757256.shtml",
+    "published": "2026-12-30T15:02:13+08:00",
+    "image_url": null,
+    "source_count": 1,
+    "pr": 0,
+    "group": "world",
+    "type": "world",
+    "region": "us",
+    "topic": "“不要对古巴动武！”多国民众走上街头，抗议美国军事行动",
+    "type_label": "国际关系",
+    "region_label": "美国"
+   }
+  ],
+  "kind": "两个视角"
+ },
+ "counts": {
+  "ai": 6,
+  "world": 7,
+  "know": 3
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 351 条原始条目，25/26 个来源可用。按方向：国际局势 7 条、AI 发展 6 条、不为人知的知识 3 条。按事件类型：国际关系 5 条、技术进展 4 条、其他 2 条等。按地区：美国 6 条、全球 6 条、中国 3 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 7
+   },
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 6
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 3
+   }
+  ],
+  "types": [
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 5
+   },
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 4
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 2
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 1
+   },
+   {
+    "key": "business",
+    "label": "商业资本",
+    "n": 1
+   },
+   {
+    "key": "product",
+    "label": "产品发布",
+    "n": 1
+   },
+   {
+    "key": "research",
+    "label": "研究进展",
+    "n": 1
+   },
+   {
+    "key": "security",
+    "label": "安全事件",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 6
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 6
+   },
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 3
+   },
+   {
+    "key": "me",
+    "label": "中东",
+    "n": 1
+   }
+  ],
+  "confirmed": [],
+  "confirmed_n": 0,
+  "source_kinds": [
+   {
+    "kind": "垂直媒体",
+    "n": 5
+   },
+   {
+    "kind": "市场化媒体",
+    "n": 4
+   },
+   {
+    "kind": "通讯社",
+    "n": 3
+   },
+   {
+    "kind": "公共媒体",
+    "n": 2
+   },
+   {
+    "kind": "政策",
+    "n": 1
+   },
+   {
+    "kind": "社区",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 351,
+  "selected": 16,
+  "raw": 2199,
+  "clusters": 335,
+  "dedup": 348,
+  "sources_ok": 25,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2026-12-31 07:42",
+  "errors": [
+   {
+    "name": "雷锋网",
+    "error": "HTTP 403"
+   }
+  ]
+ },
+ "archives": [
+  {
+   "date": "2026-12-30",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "周六"
+  }
+ ]
+}

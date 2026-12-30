@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-29 22:34",
+ "updated": "2026-12-30 23:42",
  "issues": [
+  {
+   "date": "2026-12-31",
+   "weekday": "周四",
+   "issue_no": 66,
+   "one_liner": "今天值得看：96GB 显存！摩尔线程发布新游戏显卡…；【钛晨报】外卖补贴“十条”落地，平台不…",
+   "selected": 16,
+   "sources_ok": 25,
+   "groups": {
+    "ai": 6,
+    "world": 7,
+    "know": 3
+   },
+   "types": {
+    "world": 5,
+    "tech": 4,
+    "other": 2,
+    "policy": 1,
+    "business": 1,
+    "product": 1,
+    "research": 1,
+    "security": 1
+   },
+   "regions": {
+    "us": 6,
+    "global": 6,
+    "cn": 3,
+    "me": 1
+   },
+   "head": "本期入选 16 条，扫描 351 条原始条目，25/26 个来源可用。按方向：国际局势 7 条、AI 发展 6 条、不为人知的知识 3 条。"
+  },
   {
    "date": "2026-12-30",
    "weekday": "周三",
@@ -1933,45 +1963,45 @@
   }
  ],
  "aggregate": {
-  "issues": 65,
-  "items": 1040,
+  "issues": 66,
+  "items": 1056,
   "first": "2026-10-26",
-  "last": "2026-12-30",
+  "last": "2026-12-31",
   "types": [
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 241
+    "n": 245
    },
    {
     "key": "world",
     "label": "国际关系",
-    "n": 215
+    "n": 220
    },
    {
     "key": "product",
     "label": "产品发布",
-    "n": 140
+    "n": 141
    },
    {
     "key": "other",
     "label": "其他",
-    "n": 94
+    "n": 96
    },
    {
     "key": "business",
     "label": "商业资本",
-    "n": 85
+    "n": 86
    },
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 73
+    "n": 74
    },
    {
     "key": "research",
     "label": "研究进展",
-    "n": 64
+    "n": 65
    },
    {
     "key": "industry",
@@ -1986,29 +2016,29 @@
    {
     "key": "security",
     "label": "安全事件",
-    "n": 27
+    "n": 28
    }
   ],
   "regions": [
    {
     "key": "cn",
     "label": "中国",
-    "n": 290
+    "n": 293
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 278
+    "n": 284
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 273
+    "n": 279
    },
    {
     "key": "me",
     "label": "中东",
-    "n": 93
+    "n": 94
    },
    {
     "key": "eu",
