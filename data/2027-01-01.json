@@ -1,0 +1,506 @@
+{
+ "date": "2027-01-01",
+ "date_cn": "1 月 1 日",
+ "weekday": "周五",
+ "issue_no": 67,
+ "one_liner": "今天值得看：打着安全旗号筑技术壁垒 美国AI巨头霸…；后Astra时代，视触觉如何撬动机器人…",
+ "lede": "扫描 369 条，从 25/26 个可用来源里留下 16 条：国际局势 4 条 · AI 发展 9 条 · 不为人知的知识 3 条。",
+ "cover_image": "",
+ "headline": [
+  {
+   "id": "5506740f7f57d2d2",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "打着安全旗号筑技术壁垒 美国AI巨头霸权行径遭遇开源浪潮抵制",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10758249.shtml",
+   "published": "2026-12-31T22:04:16+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "中国日报网12月31日电 一家科技公司张口闭口谈论“人工智能(AI)安全”，转头却忙着给自己构筑技术护城河，这样的矛盾大戏正在美国AI巨头安特罗匹克(Anthropic)身上上演。近期，该公司宣布下一代Claude Opus模型将限制外部用户开展大模型预训练、前沿生物、密码学等方向研究，但这套“禁令”并不适用于其内部模型。如此明显的双标操作，在全球AI圈掀起巨大争议，也撕下了所谓“人类守护者”的虚伪面具。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "打着安全旗号筑技术壁垒 美国AI巨头霸权行径遭遇开源浪潮",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "b23a900158cf986f",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "后Astra时代，视触觉如何撬动机器人数据的下个千万小时？",
+   "link": "https://www.tmtpost.com/8259191.html",
+   "published": "2026-12-31T18:21:14+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2026/12/31/fbba41195a44752c55a969f9c53c539d_1798697471_ca9e06f2.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/b23a900158cf986f.jpg",
+   "summary": "文 | 硅谷101 2026年年底，硅谷的前沿机器人行业出现了一场非常有意思的技术交锋。12月11日，OpenAI发布了GPT-6.3 Astra，在不到三个月的时间里，仅通过升级通用大模型，机器人的操作成功率就从25.6%提升到了66.7%。三天之后，OpenAI又发布了Skydive，让人工智能操作电脑的响应速度提升了十倍以上。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "后Astra时代，视触觉如何撬动机器人数据的下个千万小时",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "a8436959bea54ee3",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
+   "link": "https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-31T14:27:24+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/PixPin_2026-12-31_13-40-21-scaled.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/a8436959bea54ee3.jpg",
+   "summary": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画 公司 2026-12-31 14:27 赶在 2026 年结束之前，Sand.ai 正式发布了 MAGI-2.5，这大概也是我们今年体验到的最后一个新视频生成模型。距离上一代 MAGI-2 发布，其实才过去一个多月。凭借最长 30 秒的原生有声视频生成、较强的指令遵循能力，以及相当有竞争力的价格，MAGI-2 在不少 AI 视频创作者中收获了好评。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  }
+ ],
+ "featured": [
+  {
+   "id": "22b2db77c8d17f5b",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5",
+   "link": "https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-30T17:41:53+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/mianbi.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/22b2db77c8d17f5b.jpg",
+   "summary": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5 公司 2026-12-30 17:41 如果把 OpenAI 最新发布的 Skydive 和 GPT-Live-1.2 合在一起，再装进一部手机里，会是什么体验？我们可以像给朋友打视频电话一样，随时和 AI 分享眼前看到的东西。聊到感兴趣的话题，顺口让它查查资料，做个网页，甚至安排几个不同的 Agent 分头干活。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "边看、边听、边说，还能边干活，实时交互 AI 又有了新玩",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "38dfc1915eaa7d78",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "从产业韧性到创新驱动 欧媒赞中国高质量发展为欧中合作开辟新空间",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10758000.shtml",
+   "published": "2026-12-31T16:43:16+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "国际在线专稿：欧洲媒体《欧盟记者》近日刊发题为《2026年的中国经济：韧性、创新与高质量发展新时代》的评论文章，作者为该刊总编辑科林·史蒂文斯。他在文章中指出，2026年，中国经济展现出显著韧性，科技创新持续取得新进展，国际竞争力不断提升。从先进制造、科技创新、绿色转型到国际贸易，中国经济多领域变革不仅为自身高质量发展注入源源不断的新动能，也为深化欧中经贸合作、拓展互利共赢空间创造了重要机遇。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "business",
+   "region": "eu",
+   "topic": "从产业韧性到创新驱动 欧媒赞中国高质量发展为欧中合作开辟",
+   "type_label": "商业资本",
+   "region_label": "欧洲"
+  },
+  {
+   "id": "f873342cdbbfe0d8",
+   "source_id": "gov_cn",
+   "source_name": "中国政府网·政策",
+   "source_kind": "政策",
+   "title": "国务院关于做好自由贸易试验区第八批改革试点经验复制推广工作的通知",
+   "link": "https://www.gov.cn/zhengce/content/202612/content_7090028.htm",
+   "published": "2026-12-31T01:00:00+08:00",
+   "image_url": "https://www.gov.cn/images/150.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "img": "assets/img/f873342cdbbfe0d8.jpg",
+   "summary": "国务院关于做好自由贸易试验区第八批 改革试点经验复制推广工作的通知 国函〔2026〕130号 各省、自治区、直辖市人民政府，国务院各部委、各直属机构： 建设自由贸易试验区（以下简称自贸试验区）是党中央、国务院在新时代推进改革开放的重要战略举措。按照党中央、国务院决策部署，各自贸试验区立足功能定位和自身特色，深入开展首创性、集成式、差别化改革探索，形成了自贸试验区第八批改革试点经验，将在全国范围内复制推广。现就有关事项通知如下： 一、复制",
+   "why": "属于你关注的「国际局势、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "cn",
+   "topic": "国务院关于做好自由贸易试验区第八批改革试点经验复制推广工",
+   "type_label": "政策监管",
+   "region_label": "中国"
+  },
+  {
+   "id": "5992bc7604fe7d1a",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾",
+   "link": "https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-30T09:04:43+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/1-13.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/5992bc7604fe7d1a.jpg",
+   "summary": "最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾 AIGC 2026-12-30 09:04 圣诞节期间，有黑客给自己准备了一份来自谷歌的「圣诞礼物」——两款 Gemini 模型的代码。谷歌昨晚发布公告，证实其托管 Gemini 模型的一个独立云端测试环境遭到入侵，涉及 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两款已经公开发布的 AI 模型。攻击发生在当地时间 12 月 24 日和 ",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "security",
+   "region": "us",
+   "topic": "真闹心！最强 Gemini 被「零元购」了，2026 年",
+   "type_label": "安全事件",
+   "region_label": "美国"
+  },
+  {
+   "id": "3c3e855a5b471b3b",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "联合国人权高专敦促俄乌双方全面遵守新年停火协议",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143438",
+   "published": "2026-12-31T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/14-12-2026-Ukraine-UNICEF.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/3c3e855a5b471b3b.jpg",
+   "summary": "联合国人权事务高级专员蒂尔克周四敦促俄罗斯和乌克兰充分遵守于前一晚深夜生效的新年停火协议，确保协议为平民带来迫切需要的喘息之机。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "global",
+   "topic": "联合国人权高专敦促俄乌双方全面遵守新年停火协议",
+   "type_label": "国际关系",
+   "region_label": "全球"
+  }
+ ],
+ "quick": [
+  {
+   "title": "抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道",
+   "title_cn": "",
+   "link": "https://sspai.com/post/121517",
+   "source_name": "少数派",
+   "source_kind": "社区",
+   "id": "d4025476b7d246ea",
+   "type": "research",
+   "type_label": "研究进展",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "全球媒体聚焦|外媒热议中国AI发展路径与竞争优势",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10758007.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "59786f37767e8ee7",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "人权高专警告苏丹与埃塞俄比亚边境战事加剧冲突向地区蔓延",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143437",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "567e9278ffee0c5d",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "global",
+   "region_label": "全球"
+  },
+  {
+   "title": "原昌宏从围棋中获得 QR 码的灵感",
+   "title_cn": "",
+   "link": "https://www.solidot.org/story?sid=86296",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "id": "01c12673e7e1a3da",
+   "type": "research",
+   "type_label": "研究进展",
+   "region": "asia",
+   "region_label": "亚太"
+  },
+  {
+   "title": "小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型",
+   "title_cn": "",
+   "link": "https://www.qbitai.com/2026/12/520099.html",
+   "source_name": "量子位",
+   "source_kind": "垂直媒体",
+   "id": "1894223a4a62934c",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "New Year’s 2027: Celebrations Around the World",
+   "title_cn": "",
+   "link": "https://www.nytimes.com/2026/12/31/world/new-years-2027-celebrations-photos.html",
+   "source_name": "NYT World",
+   "source_kind": "市场化媒体",
+   "id": "d5452b98a9cb73ed",
+   "type": "other",
+   "type_label": "其他",
+   "region": "global",
+   "region_label": "全球"
+  }
+ ],
+ "challenge": {
+  "question": "SpaceX 利用 Anthropic 蒸馏训练",
+  "a": "本站提到的所有注册商标属于他们各自的所有人所有，评论属于其发表者所有，其余内容版权属于 solidot.org(2009- ) 所有 。京ICP证161336号 京ICP备15039648号-15 北京市公安局海淀分局备案号：11010802021500",
+  "b": "https://archive.ph/G6gAj , https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-... https://www.reuters.com/business/media-telecom/spacex-covert... Comments URL: https://news.ycombinator.com/item?id=51121955 Point",
+  "diff": "两家来源类型不同（垂直媒体 / 社区），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "e39e1b200a446b5c",
+    "source_id": "solidot",
+    "source_name": "奇客 Solidot",
+    "source_kind": "垂直媒体",
+    "title": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
+    "link": "https://www.solidot.org/story?sid=86303",
+    "published": "2026-12-31T15:14:19+08:00",
+    "image_url": null,
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "us",
+    "topic": "SpaceX 利用 Anthropic 蒸馏训练 Gro",
+    "type_label": "技术进展",
+    "region_label": "美国"
+   },
+   {
+    "id": "4f829529f04f22bf",
+    "source_id": "hn_best",
+    "source_name": "Hacker News 精选",
+    "source_kind": "社区",
+    "title": "SpaceX used Anthropic AI to train Grok",
+    "link": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "published": "2026-12-31T02:09:34+08:00",
+    "image_url": null,
+    "source_count": 1,
+    "pr": 0,
+    "group": "ai",
+    "type": "tech",
+    "region": "us",
+    "topic": "SpaceX used Anthropic AI to ",
+    "type_label": "技术进展",
+    "region_label": "美国"
+   }
+  ],
+  "kind": "两个视角"
+ },
+ "counts": {
+  "ai": 9,
+  "world": 4,
+  "know": 3
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 369 条原始条目，25/26 个来源可用。按方向：国际局势 4 条、AI 发展 9 条、不为人知的知识 3 条。按事件类型：技术进展 8 条、研究进展 2 条、国际关系 2 条等。按地区：美国 6 条、全球 6 条、中国 2 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 9
+   },
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 4
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 3
+   }
+  ],
+  "types": [
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 8
+   },
+   {
+    "key": "research",
+    "label": "研究进展",
+    "n": 2
+   },
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 2
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 1
+   },
+   {
+    "key": "business",
+    "label": "商业资本",
+    "n": 1
+   },
+   {
+    "key": "security",
+    "label": "安全事件",
+    "n": 1
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 1
+   }
+  ],
+  "regions": [
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 6
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 6
+   },
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 2
+   },
+   {
+    "key": "eu",
+    "label": "欧洲",
+    "n": 1
+   },
+   {
+    "key": "asia",
+    "label": "亚太",
+    "n": 1
+   }
+  ],
+  "confirmed": [],
+  "confirmed_n": 0,
+  "source_kinds": [
+   {
+    "kind": "垂直媒体",
+    "n": 6
+   },
+   {
+    "kind": "通讯社",
+    "n": 3
+   },
+   {
+    "kind": "市场化媒体",
+    "n": 2
+   },
+   {
+    "kind": "公共媒体",
+    "n": 2
+   },
+   {
+    "kind": "社区",
+    "n": 2
+   },
+   {
+    "kind": "政策",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 369,
+  "selected": 16,
+  "raw": 2211,
+  "clusters": 352,
+  "dedup": 361,
+  "sources_ok": 25,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2027-01-01 06:28",
+  "errors": [
+   {
+    "name": "雷锋网",
+    "error": "HTTP 403"
+   }
+  ]
+ },
+ "archives": [
+  {
+   "date": "2026-12-31",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "周日"
+  }
+ ]
+}

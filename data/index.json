@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-30 23:42",
+ "updated": "2026-12-31 22:28",
  "issues": [
+  {
+   "date": "2027-01-01",
+   "weekday": "周五",
+   "issue_no": 67,
+   "one_liner": "今天值得看：打着安全旗号筑技术壁垒 美国AI巨头霸…；后Astra时代，视触觉如何撬动机器人…",
+   "selected": 16,
+   "sources_ok": 25,
+   "groups": {
+    "ai": 9,
+    "world": 4,
+    "know": 3
+   },
+   "types": {
+    "tech": 8,
+    "research": 2,
+    "world": 2,
+    "policy": 1,
+    "business": 1,
+    "security": 1,
+    "other": 1
+   },
+   "regions": {
+    "us": 6,
+    "global": 6,
+    "cn": 2,
+    "eu": 1,
+    "asia": 1
+   },
+   "head": "本期入选 16 条，扫描 369 条原始条目，25/26 个来源可用。按方向：国际局势 4 条、AI 发展 9 条、不为人知的知识 3 条。"
+  },
   {
    "date": "2026-12-31",
    "weekday": "周四",
@@ -1963,20 +1993,20 @@
   }
  ],
  "aggregate": {
-  "issues": 66,
-  "items": 1056,
+  "issues": 67,
+  "items": 1072,
   "first": "2026-10-26",
-  "last": "2026-12-31",
+  "last": "2027-01-01",
   "types": [
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 245
+    "n": 253
    },
    {
     "key": "world",
     "label": "国际关系",
-    "n": 220
+    "n": 222
    },
    {
     "key": "product",
@@ -1986,22 +2016,22 @@
    {
     "key": "other",
     "label": "其他",
-    "n": 96
+    "n": 97
    },
    {
     "key": "business",
     "label": "商业资本",
-    "n": 86
+    "n": 87
    },
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 74
+    "n": 75
    },
    {
     "key": "research",
     "label": "研究进展",
-    "n": 65
+    "n": 67
    },
    {
     "key": "industry",
@@ -2016,24 +2046,24 @@
    {
     "key": "security",
     "label": "安全事件",
-    "n": 28
+    "n": 29
    }
   ],
   "regions": [
    {
     "key": "cn",
     "label": "中国",
-    "n": 293
+    "n": 295
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 284
+    "n": 290
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 279
+    "n": 285
    },
    {
     "key": "me",
@@ -2043,12 +2073,12 @@
    {
     "key": "eu",
     "label": "欧洲",
-    "n": 67
+    "n": 68
    },
    {
     "key": "asia",
     "label": "亚太",
-    "n": 39
+    "n": 40
    }
   ]
  }
