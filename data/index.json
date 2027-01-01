@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-31 22:28",
+ "updated": "2027-01-01 22:32",
  "issues": [
+  {
+   "date": "2027-01-02",
+   "weekday": "周六",
+   "issue_no": 68,
+   "one_liner": "今天值得看：打着安全旗号筑技术壁垒 美国AI巨头霸…；伊朗否认向古巴提供无人机和进攻性武器",
+   "selected": 16,
+   "sources_ok": 25,
+   "groups": {
+    "ai": 6,
+    "world": 7,
+    "know": 3
+   },
+   "types": {
+    "world": 4,
+    "tech": 4,
+    "policy": 3,
+    "other": 3,
+    "business": 2
+   },
+   "regions": {
+    "us": 5,
+    "cn": 4,
+    "global": 4,
+    "eu": 1,
+    "me": 1,
+    "asia": 1
+   },
+   "head": "本期入选 16 条，扫描 335 条原始条目，25/26 个来源可用。按方向：国际局势 7 条、AI 发展 6 条、不为人知的知识 3 条。"
+  },
   {
    "date": "2027-01-01",
    "weekday": "周五",
@@ -1993,20 +2022,20 @@
   }
  ],
  "aggregate": {
-  "issues": 67,
-  "items": 1072,
+  "issues": 68,
+  "items": 1088,
   "first": "2026-10-26",
-  "last": "2027-01-01",
+  "last": "2027-01-02",
   "types": [
    {
     "key": "tech",
     "label": "技术进展",
-    "n": 253
+    "n": 257
    },
    {
     "key": "world",
     "label": "国际关系",
-    "n": 222
+    "n": 226
    },
    {
     "key": "product",
@@ -2016,17 +2045,17 @@
    {
     "key": "other",
     "label": "其他",
-    "n": 97
+    "n": 100
    },
    {
     "key": "business",
     "label": "商业资本",
-    "n": 87
+    "n": 89
    },
    {
     "key": "policy",
     "label": "政策监管",
-    "n": 75
+    "n": 78
    },
    {
     "key": "research",
@@ -2053,32 +2082,32 @@
    {
     "key": "cn",
     "label": "中国",
-    "n": 295
+    "n": 299
    },
    {
     "key": "global",
     "label": "全球",
-    "n": 290
+    "n": 294
    },
    {
     "key": "us",
     "label": "美国",
-    "n": 285
+    "n": 290
    },
    {
     "key": "me",
     "label": "中东",
-    "n": 94
+    "n": 95
    },
    {
     "key": "eu",
     "label": "欧洲",
-    "n": 68
+    "n": 69
    },
    {
     "key": "asia",
     "label": "亚太",
-    "n": 40
+    "n": 41
    }
   ]
  }

@@ -1,0 +1,495 @@
+{
+ "date": "2027-01-02",
+ "date_cn": "1 月 2 日",
+ "weekday": "周六",
+ "issue_no": 68,
+ "one_liner": "今天值得看：打着安全旗号筑技术壁垒 美国AI巨头霸…；伊朗否认向古巴提供无人机和进攻性武器",
+ "lede": "扫描 335 条，从 25/26 个可用来源里留下 16 条：国际局势 7 条 · AI 发展 6 条 · 不为人知的知识 3 条。",
+ "cover_image": "",
+ "headline": [
+  {
+   "id": "5506740f7f57d2d2",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "打着安全旗号筑技术壁垒 美国AI巨头霸权行径遭遇开源浪潮抵制",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10758249.shtml",
+   "published": "2026-12-31T22:04:16+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "中国日报网12月31日电 一家科技公司张口闭口谈论“人工智能(AI)安全”，转头却忙着给自己构筑技术护城河，这样的矛盾大戏正在美国AI巨头安特罗匹克(Anthropic)身上上演。近期，该公司宣布下一代Claude Opus模型将限制外部用户开展大模型预训练、前沿生物、密码学等方向研究，但这套“禁令”并不适用于其内部模型。如此明显的双标操作，在全球AI圈掀起巨大争议，也撕下了所谓“人类守护者”的虚伪面具。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "us",
+   "topic": "打着安全旗号筑技术壁垒 美国AI巨头霸权行径遭遇开源浪潮",
+   "type_label": "技术进展",
+   "region_label": "美国"
+  },
+  {
+   "id": "87b790bf9a4ca583",
+   "source_id": "jiemian",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "title": "伊朗否认向古巴提供无人机和进攻性武器",
+   "link": "https://www.jiemian.com/article/15513705.html",
+   "published": "2027-01-01T18:54:32+08:00",
+   "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "伊朗外交部发言人巴加埃2026年12月31日接受伊朗伊斯兰共和国广播电视台采访时，否认有关伊朗向古巴提供无人机和进攻性武器的说法，称相关指控“完全是谎言”。巴加埃表示，以色列向美国散布虚假信息，美方重复这些谎言，并以此作为袭击古巴的借口。这一借口毫无国际法依据，实质上是在为侵略行径和罪行辩护。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "me",
+   "topic": "伊朗否认向古巴提供无人机和进攻性武器",
+   "type_label": "国际关系",
+   "region_label": "中东"
+  },
+  {
+   "id": "a6e7909983f42c52",
+   "source_id": "tmtpost",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "title": "今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”",
+   "link": "https://www.tmtpost.com/8259641.html",
+   "published": "2027-01-01T10:06:00+08:00",
+   "image_url": "https://images.tmtpost.com/uploads/images/2023/tkrss/2r3t43gret3.png",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/a6e7909983f42c52.jpg",
+   "summary": "产联资本论 汤臣倍健又出手了！2026年12月下旬，汤臣倍健公告称，以7000万元认购月之暗面F轮股份。加上此前两轮投资，汤臣倍健及子公司累计投资月之暗面约1.75亿元，成为Kimi背后的产业资本投资人之一。",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "business",
+   "region": "cn",
+   "topic": "今年投资超7亿元！汤臣倍健，悄悄变身AI圈“隐形金主”",
+   "type_label": "商业资本",
+   "region_label": "中国"
+  }
+ ],
+ "featured": [
+  {
+   "id": "a8436959bea54ee3",
+   "source_id": "ifanr",
+   "source_name": "爱范儿",
+   "source_kind": "垂直媒体",
+   "title": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画",
+   "link": "https://www.ifanr.com/1705670?utm_source=rss&utm_medium=rss&utm_campaign",
+   "published": "2026-12-31T14:27:24+08:00",
+   "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/PixPin_2026-12-31_13-40-21-scaled.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "img": "assets/img/a8436959bea54ee3.jpg",
+   "summary": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当导演拍了部跨年动画 公司 2026-12-31 14:27 赶在 2026 年结束之前，Sand.ai 正式发布了 MAGI-2.5，这大概也是我们今年体验到的最后一个新视频生成模型。距离上一代 MAGI-2 发布，其实才过去一个多月。凭借最长 30 秒的原生有声视频生成、较强的指令遵循能力，以及相当有竞争力的价格，MAGI-2 在不少 AI 视频创作者中收获了好评。",
+   "why": "属于你关注的「AI 发展」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "tech",
+   "region": "global",
+   "topic": "实测 MAGI-2.5：连创意都省了，我让 AI 自己当",
+   "type_label": "技术进展",
+   "region_label": "全球"
+  },
+  {
+   "id": "6f9f80b468ad2d93",
+   "source_id": "chinanews_world",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "title": "2027年度前瞻：聚焦国际时事“五大看点”，世界将向何处去？",
+   "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758301.shtml",
+   "published": "2027-01-01T08:29:21+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "summary": "中新网 1月1日电(管娜 甘甜)过去一年，世界多地硝烟四起，动荡不断。美国总统特朗普下令对伊朗、古巴等8个国家实施军事行动；全球超1亿人仍处于离开家园、流离失所的状态；",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "global",
+   "topic": "2027年度前瞻：聚焦国际时事“五大看点”，世界将向何处",
+   "type_label": "国际关系",
+   "region_label": "全球"
+  },
+  {
+   "id": "f873342cdbbfe0d8",
+   "source_id": "gov_cn",
+   "source_name": "中国政府网·政策",
+   "source_kind": "政策",
+   "title": "国务院关于做好自由贸易试验区第八批改革试点经验复制推广工作的通知",
+   "link": "https://www.gov.cn/zhengce/content/202612/content_7090028.htm",
+   "published": "2026-12-31T01:00:00+08:00",
+   "image_url": "https://www.gov.cn/images/150.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "know",
+   "img": "assets/img/f873342cdbbfe0d8.jpg",
+   "summary": "国务院关于做好自由贸易试验区第八批 改革试点经验复制推广工作的通知 国函〔2026〕130号 各省、自治区、直辖市人民政府，国务院各部委、各直属机构： 建设自由贸易试验区（以下简称自贸试验区）是党中央、国务院在新时代推进改革开放的重要战略举措。按照党中央、国务院决策部署，各自贸试验区立足功能定位和自身特色，深入开展首创性、集成式、差别化改革探索，形成了自贸试验区第八批改革试点经验，将在全国范围内复制推广。现就有关事项通知如下： 一、复制",
+   "why": "属于你关注的「国际局势、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "cn",
+   "topic": "国务院关于做好自由贸易试验区第八批改革试点经验复制推广工",
+   "type_label": "政策监管",
+   "region_label": "中国"
+  },
+  {
+   "id": "6ca1c679b93c20cc",
+   "source_id": "solidot",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "title": "2026 年可能是程序员停止手写代码的第一年",
+   "link": "https://www.solidot.org/story?sid=86317",
+   "published": "2027-01-01T23:07:41+08:00",
+   "image_url": null,
+   "source_count": 1,
+   "pr": 0,
+   "group": "ai",
+   "summary": "本站提到的所有注册商标属于他们各自的所有人所有，评论属于其发表者所有，其余内容版权属于 solidot.org(2009- ) 所有 。京ICP证161336号 京ICP备15039648号-15 北京市公安局海淀分局备案号：11010802021500",
+   "why": "属于你关注的「AI 发展、不为人知的知识」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "policy",
+   "region": "cn",
+   "topic": "2026 年可能是程序员停止手写代码的第一年",
+   "type_label": "政策监管",
+   "region_label": "中国"
+  },
+  {
+   "id": "ae74227f185f5655",
+   "source_id": "un_news_zh",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "title": "【世界进行时】2026年12月31日",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143441",
+   "published": "2026-12-31T20:00:00+08:00",
+   "image_url": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Graphics%20Library/24-00009ag_UNWeekly_YouTube_thumbnail_1280x720px_C.jpg/image560x340cropped.jpg",
+   "source_count": 1,
+   "pr": 0,
+   "group": "world",
+   "img": "assets/img/ae74227f185f5655.jpg",
+   "summary": "本期要点：联合国安理会紧急审议美国对古巴发动军事打击；古特雷斯秘书长结束十年任期，正式告别联合国；乌克兰、苏丹等地冲突持续，联合国就平民保护、人道主义危机和全球公共卫生问题发出警告。",
+   "why": "属于你关注的「国际局势」。",
+   "tags": [],
+   "summary_mode": "extractive",
+   "type": "world",
+   "region": "global",
+   "topic": "【世界进行时】2026年12月31日",
+   "type_label": "国际关系",
+   "region_label": "全球"
+  }
+ ],
+ "quick": [
+  {
+   "title": "日本东京一金店新年首日发生抢劫事件",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15513822.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "af743b8df80a37f0",
+   "type": "other",
+   "type_label": "其他",
+   "region": "asia",
+   "region_label": "亚太"
+  },
+  {
+   "title": "SpaceX 利用 Anthropic 蒸馏训练 Grok",
+   "title_cn": "",
+   "link": "https://www.solidot.org/story?sid=86303",
+   "source_name": "奇客 Solidot",
+   "source_kind": "垂直媒体",
+   "id": "e39e1b200a446b5c",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "从产业韧性到创新驱动 欧媒赞中国高质量发展为欧中合作开辟新空间",
+   "title_cn": "",
+   "link": "https://www.chinanews.com.cn/gj/2026/12-31/10758000.shtml",
+   "source_name": "中国新闻网·国际",
+   "source_kind": "通讯社",
+   "id": "38dfc1915eaa7d78",
+   "type": "business",
+   "type_label": "商业资本",
+   "region": "eu",
+   "region_label": "欧洲"
+  },
+  {
+   "title": "刘国中在北京调研农业普查工作时强调，精心组织开展现场登记，高质量完成农业普查任务",
+   "title_cn": "",
+   "link": "https://www.jiemian.com/article/15513676.html",
+   "source_name": "界面新闻",
+   "source_kind": "市场化媒体",
+   "id": "96abb5580c3073df",
+   "type": "policy",
+   "type_label": "政策监管",
+   "region": "cn",
+   "region_label": "中国"
+  },
+  {
+   "title": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
+   "title_cn": "",
+   "link": "https://www.tmtpost.com/8259885.html",
+   "source_name": "钛媒体",
+   "source_kind": "市场化媒体",
+   "id": "6796e25592079281",
+   "type": "tech",
+   "type_label": "技术进展",
+   "region": "us",
+   "region_label": "美国"
+  },
+  {
+   "title": "联合国人权高专敦促俄乌双方全面遵守新年停火协议",
+   "title_cn": "",
+   "link": "https://news.un.org/feed/view/zh/story/2026/12/1143438",
+   "source_name": "联合国新闻·中文",
+   "source_kind": "公共媒体",
+   "id": "3c3e855a5b471b3b",
+   "type": "world",
+   "type_label": "国际关系",
+   "region": "global",
+   "region_label": "全球"
+  }
+ ],
+ "challenge": {
+  "question": "特朗普回应是否向古巴派地面部队",
+  "a": "特朗普回应是否向古巴派地面部队|界面新闻 · 快讯 天下快讯 特朗普回应是否向古巴派地面部队 原创新闻 界面快报 · 来源：界面新闻 据美国有线电视新闻网（CNN）记者今天（1月1日）在社交媒体平台发文称，美国总统特朗普在当地时间2026年12月31日的海湖庄园晚宴期间谈及古巴问题时表示“所有选项都摆在桌面上”。据这名记者称，她当时问特朗普“是否认为可以在不派遣地面部队的情况下实现其所谓‘自由古巴’的目标”。",
+  "b": "特朗普称在古巴问题上不排除任何选项 包括派遣地面部队-中新网 即时 时政 财经 同心 东西问 国际 社会 理论·评论 中国侨网 大湾区 文娱 体育 教育 法治 健康 生活 铸牢中华民族共同体意识 宗教 一带一路 中国—东盟商贸资讯平台 中国新闻周刊 国是直通车 创意 直播 视频 图片 专栏 各地 安徽 | 北京 | 重庆 | 福建 | 甘肃 | 贵州 | 广东 | 广西 | 海南 | 河北 | 河南 | 湖北 | 湖南 | 黑龙江 | ",
+  "diff": "两家来源类型不同（市场化媒体 / 通讯社），原文表述不一致之处需要对照阅读。",
+  "mode": "extractive",
+  "pair": [
+   {
+    "id": "5894f455710fa020",
+    "source_id": "jiemian",
+    "source_name": "界面新闻",
+    "source_kind": "市场化媒体",
+    "title": "特朗普回应是否向古巴派地面部队",
+    "link": "https://www.jiemian.com/article/15513832.html",
+    "published": "2027-01-01T21:57:26+08:00",
+    "image_url": "https:https://img.jiemian.com/101/original/20220307/164664253426029700_a580x330.png",
+    "source_count": 1,
+    "pr": 0,
+    "group": "world",
+    "type": "other",
+    "region": "us",
+    "topic": "特朗普回应是否向古巴派地面部队",
+    "type_label": "其他",
+    "region_label": "美国"
+   },
+   {
+    "id": "d2a5ec5a9eeb800c",
+    "source_id": "chinanews_world",
+    "source_name": "中国新闻网·国际",
+    "source_kind": "通讯社",
+    "title": "特朗普称在古巴问题上不排除任何选项 包括派遣地面部队",
+    "link": "https://www.chinanews.com.cn/gj/2027/01-01/10758788.shtml",
+    "published": "2027-01-01T23:32:54+08:00",
+    "image_url": null,
+    "source_count": 1,
+    "pr": 0,
+    "group": "world",
+    "type": "other",
+    "region": "us",
+    "topic": "特朗普称在古巴问题上不排除任何选项 包括派遣地面部队",
+    "type_label": "其他",
+    "region_label": "美国"
+   }
+  ],
+  "kind": "两个视角"
+ },
+ "counts": {
+  "ai": 6,
+  "world": 7,
+  "know": 3
+ },
+ "report": {
+  "mode": "code",
+  "overview": "本期入选 16 条，扫描 335 条原始条目，25/26 个来源可用。按方向：国际局势 7 条、AI 发展 6 条、不为人知的知识 3 条。按事件类型：国际关系 4 条、技术进展 4 条、政策监管 3 条等。按地区：美国 5 条、中国 4 条、全球 4 条等。本期没有多家媒体同时报道的条目，全部为单一来源。",
+  "signals": [],
+  "groups": [
+   {
+    "key": "world",
+    "label": "国际局势",
+    "n": 7
+   },
+   {
+    "key": "ai",
+    "label": "AI 发展",
+    "n": 6
+   },
+   {
+    "key": "know",
+    "label": "不为人知的知识",
+    "n": 3
+   }
+  ],
+  "types": [
+   {
+    "key": "world",
+    "label": "国际关系",
+    "n": 4
+   },
+   {
+    "key": "tech",
+    "label": "技术进展",
+    "n": 4
+   },
+   {
+    "key": "policy",
+    "label": "政策监管",
+    "n": 3
+   },
+   {
+    "key": "other",
+    "label": "其他",
+    "n": 3
+   },
+   {
+    "key": "business",
+    "label": "商业资本",
+    "n": 2
+   }
+  ],
+  "regions": [
+   {
+    "key": "us",
+    "label": "美国",
+    "n": 5
+   },
+   {
+    "key": "cn",
+    "label": "中国",
+    "n": 4
+   },
+   {
+    "key": "global",
+    "label": "全球",
+    "n": 4
+   },
+   {
+    "key": "eu",
+    "label": "欧洲",
+    "n": 1
+   },
+   {
+    "key": "me",
+    "label": "中东",
+    "n": 1
+   },
+   {
+    "key": "asia",
+    "label": "亚太",
+    "n": 1
+   }
+  ],
+  "confirmed": [],
+  "confirmed_n": 0,
+  "source_kinds": [
+   {
+    "kind": "市场化媒体",
+    "n": 6
+   },
+   {
+    "kind": "通讯社",
+    "n": 4
+   },
+   {
+    "kind": "垂直媒体",
+    "n": 3
+   },
+   {
+    "kind": "公共媒体",
+    "n": 2
+   },
+   {
+    "kind": "政策",
+    "n": 1
+   }
+  ],
+  "note": "数字由程序统计；类型/地区标签来自模型或关键词规则；「归纳判断」是编辑视角的概括，不是事实，每条都附原文链接可核对。"
+ },
+ "stats": {
+  "scanned": 335,
+  "selected": 16,
+  "raw": 2209,
+  "clusters": 321,
+  "dedup": 332,
+  "sources_ok": 25,
+  "sources_total": 26,
+  "lookback_hours": 48,
+  "llm_mode": "llm",
+  "model": "deepseek-flash",
+  "llm_calls": 0,
+  "cost": 0.0,
+  "generated_at": "2027-01-02 06:32",
+  "errors": [
+   {
+    "name": "雷锋网",
+    "error": "HTTP 403"
+   }
+  ]
+ },
+ "archives": [
+  {
+   "date": "2027-01-01",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "周一"
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "周日"
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "周六"
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "周五"
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "周四"
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "周三"
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "周二"
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "周一"
+  }
+ ]
+}
